@@ -24,6 +24,10 @@ last release under `## Unreleased`, and changes nothing else. A release
 renames that heading to its version and date. A pull request into `main`
 fails CI until this file has a section for its version.
 
+## 2.0.1 — 2027-01-01
+
+- **New:** First signed Cathode 2.0 release with Wake-on-LAN, HDMI-CEC, Share-to-TV, Display/Overscan/DPI tuner, `.cathode` Time Machine profiles, Couch-Lock, Routines, Bluetooth/USB manager, Health X-Ray, Logcat & telemetry audit, Button Rescue remapper, Screen Peek, Quick Settings tile, Home widget, and Obsidian/Signal Orange UI.
+
 ## 0.18.0 — 2026-12-15
 
 - **New:** The Remote shows what's playing, with a full player and search. [#497](../../pull/497), [#505](../../pull/505), [#510](../../pull/510), [#520](../../pull/520)
