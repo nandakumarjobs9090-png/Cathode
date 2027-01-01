@@ -27,10 +27,14 @@ import app.tellyscope.adb.AdbSession
 import app.tellyscope.adb.ConnectionPrompt
 import app.tellyscope.adb.ConnectionRequest
 import app.tellyscope.adb.BluetoothDeviceInfo
+import app.tellyscope.adb.ButtonRemapper
 import app.tellyscope.adb.Connector
 import app.tellyscope.adb.CouchLock
 import app.tellyscope.adb.DeviceLink
 import app.tellyscope.adb.HardwareManager
+import app.tellyscope.adb.PeekFrame
+import app.tellyscope.adb.RemapTrigger
+import app.tellyscope.adb.ReverseCast
 import app.tellyscope.adb.TvHealth
 import app.tellyscope.adb.TvHealthReport
 import app.tellyscope.adb.UsbVolume
@@ -1365,6 +1369,15 @@ class AdbDeviceSource(
 
     override suspend fun logcatTail(deviceId: String, lines: Int): String =
         session(deviceId).shell("logcat -d -t $lines 2>/dev/null").output
+
+    override suspend fun captureButtonTrigger(deviceId: String): RemapTrigger? =
+        ButtonRemapper.captureNextTrigger(session(deviceId))
+
+    override suspend fun foregroundPackage(deviceId: String): String? =
+        ButtonRemapper.currentForegroundPackage(session(deviceId))
+
+    override suspend fun peekFrame(deviceId: String): PeekFrame? =
+        ReverseCast.captureFrame(session(deviceId))
 
 
     override suspend fun screen(deviceId: String, on: Boolean) = busy(deviceId) { remote(deviceId).screen(on) }

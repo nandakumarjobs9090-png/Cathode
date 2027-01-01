@@ -172,6 +172,9 @@ import app.tellyscope.data.StreamingService
 import app.tellyscope.adb.GamepadReport
 import app.tellyscope.adb.HdmiInput
 import app.tellyscope.adb.HidDevice
+import app.tellyscope.adb.PeekFrame
+import app.tellyscope.adb.RemapTrigger
+import app.tellyscope.data.ButtonRemap
 import app.tellyscope.adb.NowPlaying
 import app.tellyscope.adb.RemoteKey
 import app.tellyscope.data.RemotePad
@@ -271,6 +274,15 @@ data class RemoteActions(
     val cecOneTouchPlay: () -> Unit = {},
     /** Read TV primary clipboard text when available. */
     val readClipboard: suspend () -> String? = { null },
+    /** Phase 4: Reverse Cast Screen Peek & Button Rescue Remapper. */
+    val peekFrame: suspend () -> PeekFrame? = { null },
+    val remapRules: () -> List<ButtonRemap> = { emptyList() },
+    val remapWatching: Boolean = false,
+    val setRemapWatching: (Boolean) -> Unit = {},
+    val captureButtonTrigger: suspend () -> RemapTrigger? = { null },
+    val saveRemap: (ButtonRemap) -> Unit = {},
+    val deleteRemap: (String) -> Unit = {},
+    val toggleRemap: (String, Boolean) -> Unit = { _, _ -> },
 )
 
 /** A held key repeats after this, then every [REPEAT_EVERY_MS], or slower if the TV is slower. */
@@ -1097,6 +1109,8 @@ private fun RestartDialog(restart: Restart, now: Long, tvName: String, onHide: (
 @Composable
 private fun HeaderMenu(screenControl: Boolean, off: Boolean, live: Boolean, showTip: Boolean, actions: RemoteActions, onRestart: () -> Unit, onButtons: () -> Unit) {
     var open by remember { mutableStateOf(false) }
+    var showPeek by remember { mutableStateOf(false) }
+    var showRemapper by remember { mutableStateOf(false) }
     val tip = rememberTooltipState(isPersistent = true)
     LaunchedEffect(showTip, screenControl) {
         if (showTip && screenControl) {
@@ -1187,7 +1201,37 @@ private fun HeaderMenu(screenControl: Boolean, off: Boolean, live: Boolean, show
                 enabled = live,
                 onClick = { open = false; actions.cecOneTouchPlay() },
             )
+            HorizontalDivider(Modifier.padding(vertical = 4.dp))
+            DropdownMenuItem(
+                text = { Text("Screen Peek (TV → Phone)") },
+                enabled = live,
+                onClick = { open = false; showPeek = true },
+            )
+            DropdownMenuItem(
+                text = { Text("Button rescue & remapper") },
+                enabled = live,
+                onClick = { open = false; showRemapper = true },
+            )
         }
+    }
+    if (showPeek) {
+        ReverseCastPeekDialog(
+            peekFrame = actions.peekFrame,
+            onMuteTv = { actions.press(RemoteKey.MUTE) },
+            onDismiss = { showPeek = false },
+        )
+    }
+    if (showRemapper) {
+        ButtonRemapperDialog(
+            rules = actions.remapRules,
+            watching = actions.remapWatching,
+            onSetWatching = actions.setRemapWatching,
+            onCapture = actions.captureButtonTrigger,
+            onSave = actions.saveRemap,
+            onDelete = actions.deleteRemap,
+            onToggle = actions.toggleRemap,
+            onDismiss = { showRemapper = false },
+        )
     }
 }
 

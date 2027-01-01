@@ -52,6 +52,7 @@ import app.tellyscope.data.DeviceState
 import app.tellyscope.data.FakeDeviceSource
 import app.tellyscope.data.FoldBook
 import app.tellyscope.data.ProfilePlan
+import app.tellyscope.data.RemapBook
 import app.tellyscope.data.RoutineBook
 import app.tellyscope.data.SeenBook
 import app.tellyscope.data.UiText
@@ -155,6 +156,7 @@ class MainActivity : ComponentActivity() {
                                         launcherDownload = if (scenario != null) null else launcherPick(applicationContext),
                                         couchLockBook = CouchLockBook(File(filesDir, "couchlock.properties")),
                                         routineBook = RoutineBook(File(filesDir, "routines.json")),
+                                        remapBook = RemapBook(File(filesDir, "remaps.json")),
                                     )
                                 }
                             },
@@ -623,6 +625,14 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
                     switchInput = vm::switchInput,
                     cecOneTouchPlay = vm::cecOneTouchPlay,
                     readClipboard = vm::readTvClipboard,
+                    peekFrame = vm::peekFrame,
+                    remapRules = vm::remaps,
+                    remapWatching = vm.remapWatching.collectAsStateWithLifecycle().value,
+                    setRemapWatching = vm::setRemapWatcher,
+                    captureButtonTrigger = vm::captureButtonTrigger,
+                    saveRemap = vm::saveRemap,
+                    deleteRemap = vm::deleteRemap,
+                    toggleRemap = vm::setRemapEnabled,
                 ),
             )
         }

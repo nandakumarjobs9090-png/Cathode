@@ -8,6 +8,8 @@ import app.tellyscope.adb.ConnectionRequest
 import app.tellyscope.adb.BluetoothDeviceInfo
 import app.tellyscope.adb.CouchLock
 import app.tellyscope.adb.DisplayState
+import app.tellyscope.adb.PeekFrame
+import app.tellyscope.adb.RemapTrigger
 import app.tellyscope.adb.TvHealthReport
 import app.tellyscope.adb.UsbVolume
 import app.tellyscope.adb.GamepadReport
@@ -323,6 +325,11 @@ interface DeviceSource {
     suspend fun unmountUsb(deviceId: String, volumeId: String): Boolean = false
     suspend fun tvHealth(deviceId: String): TvHealthReport? = null
     suspend fun logcatTail(deviceId: String, lines: Int = 120): String = ""
+
+    /** Phase 4: Button Remapper & Reverse Cast ("Peek & Listen"). */
+    suspend fun captureButtonTrigger(deviceId: String): RemapTrigger? = null
+    suspend fun foregroundPackage(deviceId: String): String? = null
+    suspend fun peekFrame(deviceId: String): PeekFrame? = null
 
     /** Types into the focused box on the TV. The caller checks [app.tellyscope.adb.Remote.sendable] first. */
     suspend fun type(deviceId: String, text: String): Boolean

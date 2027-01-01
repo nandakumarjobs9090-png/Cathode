@@ -15,6 +15,8 @@ import app.tellyscope.adb.DisplayState
 import app.tellyscope.adb.HdmiInput
 import app.tellyscope.adb.InstallKind
 import app.tellyscope.adb.Overscan
+import app.tellyscope.adb.PeekFrame
+import app.tellyscope.adb.RemapTrigger
 import app.tellyscope.adb.TvHealthReport
 import app.tellyscope.adb.UsbVolume
 import app.tellyscope.adb.StatsProfile
@@ -39,6 +41,7 @@ import app.tellyscope.data.Action
 import app.tellyscope.data.ActionFailed
 import app.tellyscope.data.AppInfo
 import app.tellyscope.data.AppNames
+import app.tellyscope.data.ButtonRemap
 import app.tellyscope.data.Changelog
 import app.tellyscope.data.ConnectResult
 import app.tellyscope.data.CouchLockBook
@@ -50,6 +53,8 @@ import app.tellyscope.data.Docked
 import app.tellyscope.data.HistoryEntry
 import app.tellyscope.data.KeyHaptics
 import app.tellyscope.data.ProfilePlan
+import app.tellyscope.data.RemapBook
+import app.tellyscope.data.RemapTarget
 import app.tellyscope.data.RemotePad
 import app.tellyscope.data.Routine
 import app.tellyscope.data.RoutineBook
@@ -581,6 +586,7 @@ class TellyscopeViewModel(
     private val unverified: () -> String? = { SharedLists.unverified },
     private val couchLockBook: CouchLockBook = CouchLockBook(),
     private val routineBook: RoutineBook = RoutineBook(),
+    private val remapBook: RemapBook = RemapBook(),
 ) : ViewModel() {
 
     private val _state = MutableStateFlow(UiState(now = clock()))
@@ -3378,6 +3384,71 @@ class TellyscopeViewModel(
     suspend fun loadLogcatTail(): String {
         val id = _state.value.selectedId ?: return ""
         return runCatching { source.logcatTail(id, 120) }.getOrDefault("")
+    }
+
+    // --- Phase 4: Button Remapper & Reverse Cast ("Peek & Listen") ---
+
+    private var remapWatchJob: kotlinx.coroutines.Job? = null
+    private val _remapWatching = MutableStateFlow(false)
+    val remapWatching: StateFlow<Boolean> = _remapWatching.asStateFlow()
+
+    fun remaps(): List<ButtonRemap> = remapBook.all()
+
+    fun saveRemap(remap: ButtonRemap) = remapBook.save(remap)
+
+    fun deleteRemap(id: String) = remapBook.delete(id)
+
+    fun setRemapEnabled(id: String, enabled: Boolean) = remapBook.setEnabled(id, enabled)
+
+    suspend fun captureButtonTrigger(): RemapTrigger? {
+        val id = _state.value.selectedId ?: return null
+        return runCatching { source.captureButtonTrigger(id) }.getOrNull()
+    }
+
+    fun setRemapWatcher(enabled: Boolean) {
+        remapWatchJob?.cancel()
+        remapWatchJob = null
+        _remapWatching.value = enabled
+        if (!enabled) return
+        val id = _state.value.selectedId ?: return
+        remapWatchJob = viewModelScope.launch {
+            var lastPkg: String? = null
+            while (true) {
+                val pkg = runCatching { source.foregroundPackage(id) }.getOrNull()
+                if (pkg != null && pkg != lastPkg) {
+                    val rule = remapBook.matchPackage(pkg)
+                    if (rule != null) {
+                        executeRemapTarget(id, rule.target)
+                        _notice.value = UiText.Raw("Remapped ${rule.triggerLabel} → ${rule.target.label}")
+                    }
+                }
+                lastPkg = pkg
+                kotlinx.coroutines.delay(1_200L)
+            }
+        }
+    }
+
+    private suspend fun executeRemapTarget(deviceId: String, target: RemapTarget) {
+        when (target) {
+            is RemapTarget.OpenApp -> runCatching { source.launch(deviceId, target.packageName) }
+            is RemapTarget.SwitchInput -> runCatching { source.switchInput(deviceId, target.input) }
+            is RemapTarget.PressKey -> runCatching { source.press(deviceId, target.key) }
+            is RemapTarget.ToggleAdBlockDns -> {
+                val cur = _state.value.device.tweaks?.dnsHost
+                val next = if (cur == target.host) null else target.host
+                runCatching {
+                    source.change(deviceId, Tweak.PRIVATE_DNS, mapOf("private_dns_mode" to if (next != null) "hostname" else null, "private_dns_specifier" to next))
+                }
+            }
+            is RemapTarget.RunRoutine -> {
+                routineBook.all().firstOrNull { it.id == target.routineId }?.let { runRoutine(it, deviceId) }
+            }
+        }
+    }
+
+    suspend fun peekFrame(): PeekFrame? {
+        val id = _state.value.selectedId ?: return null
+        return runCatching { source.peekFrame(id) }.getOrNull()
     }
 
     /** The dock's add, swap, remove and reorder all land here, saved per TV. */

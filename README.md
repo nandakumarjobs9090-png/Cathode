@@ -74,7 +74,7 @@ Dynamic wallpaper coloring is off by default so Cathode keeps its signature stud
 - [x] **Phase 2** — `.cathode` Time Machine profiles, Couch-Lock, TV Routines, Multi-TV broadcast
 - [x] **Phase 3** — Bluetooth & USB storage manager, TV Health X-Ray, Logcat snapshot
 - [x] **Visual Refresh** — Cathode CRT icon set, Obsidian & Signal Orange theme, custom README
-- [ ] **Phase 4** — Reverse Cast (*Peek & Listen*: TV → Phone audio & screen) and physical remote button remapper
+- [x] **Phase 4** — Reverse Cast (*Screen Peek*: TV → Phone preview) and remote button rescue & remapper
 - [ ] **Polish** — Home screen widgets, Quick Settings tiles, live logcat filtering, and scheduled maintenance
 
 ---
