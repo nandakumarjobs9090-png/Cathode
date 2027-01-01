@@ -30,11 +30,13 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularWavyProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -46,9 +48,11 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -83,6 +87,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import app.tellyscope.R
+import app.tellyscope.adb.BluetoothDeviceInfo
+import app.tellyscope.adb.TvHealthReport
+import app.tellyscope.adb.UsbVolume
 import app.tellyscope.data.AppInfo
 import app.tellyscope.data.AppNames
 import app.tellyscope.data.AppTraffic
@@ -99,13 +106,23 @@ import kotlinx.coroutines.launch
  * Everything with a number in it, kept off the TV's page, on four tabs: This TV (the stats and the
  * TV's facts), then CPU, RAM and Network, each a summary card over its apps.
  */
-@OptIn(ExperimentalMaterial3Api::class)
+data class DiagnosticsActions(
+    val loadBluetooth: suspend () -> List<BluetoothDeviceInfo> = { emptyList() },
+    val toggleBluetooth: suspend (String, Boolean) -> Boolean = { _, _ -> false },
+    val loadUsbVolumes: suspend () -> List<UsbVolume> = { emptyList() },
+    val unmountUsb: suspend (String) -> Boolean = { false },
+    val loadTvHealth: suspend () -> TvHealthReport? = { null },
+    val loadLogcat: suspend () -> String = { "" },
+)
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun AdvancedScreen(
     state: UiState,
     back: () -> Unit,
     terminal: ShellTerminal? = null,
     snackbar: SnackbarHostState = remember { SnackbarHostState() },
+    diagnostics: DiagnosticsActions? = null,
 ) {
     val device = state.selected ?: return
     val ui = state.device
@@ -117,6 +134,9 @@ fun AdvancedScreen(
     var sheet by rememberSaveable { mutableStateOf<String?>(null) }
     var shellOpen by rememberSaveable { mutableStateOf(false) }
     var shellFrom by remember { mutableStateOf(Offset.Zero) }
+    var showHealth by rememberSaveable { mutableStateOf(false) }
+    var showHardware by rememberSaveable { mutableStateOf(false) }
+    var showLogcat by rememberSaveable { mutableStateOf(false) }
     // Offline: the last stats this phone saw, greyed and dated, rather than blanks.
     val staleSince = if (offline) state.clock() else null
 
@@ -156,7 +176,23 @@ fun AdvancedScreen(
                         }
                     }
                     when (tab) {
-                        0 -> thisTv(device, snap, ui.recent, staleSince, rows, ui.network, onCpu = { tab = 1 }, onRam = { tab = 2 }, onNetwork = { tab = 3 }, onApp = { sheet = it })
+                        0 -> {
+                            thisTv(device, snap, ui.recent, staleSince, rows, ui.network, onCpu = { tab = 1 }, onRam = { tab = 2 }, onNetwork = { tab = 3 }, onApp = { sheet = it })
+                            if (!offline && diagnostics != null) {
+                                item(key = "cathode-diag") {
+                                    AppCard {
+                                        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                            Text("Diagnostics & Hardware", style = MaterialTheme.typography.titleMedium)
+                                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                                FilledTonalButton(onClick = { showHealth = true }) { Text("Health X-Ray") }
+                                                FilledTonalButton(onClick = { showHardware = true }) { Text("BT & USB") }
+                                                FilledTonalButton(onClick = { showLogcat = true }) { Text("Logcat") }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
                         1 -> snap?.let { cpuTab(it, ui.recent, staleSince, rows, onApp = { n -> sheet = n }) }
                         2 -> snap?.let { ramTab(it, ui.recent, staleSince, rows, onApp = { n -> sheet = n }) }
                         else -> networkTab(snap, ui.recent, staleSince, rows, ui.network, onApp = { sheet = it })
@@ -166,7 +202,118 @@ fun AdvancedScreen(
         }
         rows.firstOrNull { it.name == sheet }?.let { AppSheet(it, onClose = { sheet = null }) }
         terminal?.let { t -> ShellOverlay(shellOpen, shellFrom, device, !offline, t, onClose = { shellOpen = false }) }
+        if (showHealth && diagnostics != null) {
+            HealthDialog(diagnostics) { showHealth = false }
+        }
+        if (showHardware && diagnostics != null) {
+            HardwareDialog(diagnostics) { showHardware = false }
+        }
+        if (showLogcat && diagnostics != null) {
+            LogcatDialog(diagnostics) { showLogcat = false }
+        }
     }
+}
+
+@Composable
+private fun HealthDialog(diagnostics: DiagnosticsActions, onDismiss: () -> Unit) {
+    var report by remember { mutableStateOf<TvHealthReport?>(null) }
+    LaunchedEffect(Unit) { report = diagnostics.loadTvHealth() }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("TV Health X-Ray") },
+        text = {
+            val r = report
+            if (r == null) {
+                Text("Inspecting thermals & frame pacing…")
+            } else {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text("Thermal status: ${r.thermalStatus ?: "Unknown"}", style = MaterialTheme.typography.bodyMedium)
+                    Text("Max temperature: ${r.maxTempCelsius?.let { "%.1f°C".format(it) } ?: "—"}", style = MaterialTheme.typography.bodyMedium)
+                    r.findings.forEach { f ->
+                        Text("• $f", style = MaterialTheme.typography.bodyMedium)
+                    }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text("Close") } },
+    )
+}
+
+@Composable
+private fun HardwareDialog(diagnostics: DiagnosticsActions, onDismiss: () -> Unit) {
+    val scope = rememberCoroutineScope()
+    var bt by remember { mutableStateOf<List<BluetoothDeviceInfo>?>(null) }
+    var usb by remember { mutableStateOf<List<UsbVolume>?>(null) }
+    suspend fun refresh() {
+        bt = diagnostics.loadBluetooth()
+        usb = diagnostics.loadUsbVolumes()
+    }
+    LaunchedEffect(Unit) { refresh() }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Bluetooth & USB Storage") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text("Bluetooth", style = MaterialTheme.typography.labelLarge)
+                val btList = bt
+                if (btList == null) Text("Loading…")
+                else if (btList.isEmpty()) Text("No bonded Bluetooth devices.", style = MaterialTheme.typography.bodySmall)
+                else btList.forEach { d ->
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text(d.name, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(if (d.connected) "Connected" else "Paired", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                        FilledTonalButton(onClick = {
+                            scope.launch {
+                                diagnostics.toggleBluetooth(d.address, !d.connected)
+                                refresh()
+                            }
+                        }) { Text(if (d.connected) "Disconnect" else "Connect") }
+                    }
+                }
+                HorizontalDivider()
+                Text("USB Storage", style = MaterialTheme.typography.labelLarge)
+                val usbList = usb
+                if (usbList == null) Text("Loading…")
+                else if (usbList.isEmpty()) Text("No external USB drives mounted.", style = MaterialTheme.typography.bodySmall)
+                else usbList.forEach { v ->
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text(v.label, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(v.state, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                        FilledTonalButton(onClick = {
+                            scope.launch {
+                                diagnostics.unmountUsb(v.id)
+                                refresh()
+                            }
+                        }) { Text("Eject") }
+                    }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text("Close") } },
+    )
+}
+
+@Composable
+private fun LogcatDialog(diagnostics: DiagnosticsActions, onDismiss: () -> Unit) {
+    var log by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(Unit) { log = diagnostics.loadLogcat() }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Recent Logcat (last 120 lines)") },
+        text = {
+            Box(Modifier.heightIn(max = 320.dp)) {
+                Text(
+                    log?.ifBlank { "No logcat output returned." } ?: "Reading logcat…",
+                    style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
+                )
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text("Close") } },
+    )
 }
 
 /** One app on the CPU, RAM and Network tabs: its processes, connections and data used. */

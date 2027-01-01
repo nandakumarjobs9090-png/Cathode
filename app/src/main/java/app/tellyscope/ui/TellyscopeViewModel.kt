@@ -9,11 +9,14 @@ import androidx.lifecycle.viewModelScope
 import app.tellyscope.BuildConfig
 import app.tellyscope.R
 import app.tellyscope.adb.AppFacts
+import app.tellyscope.adb.BluetoothDeviceInfo
 import app.tellyscope.adb.ConnectionRequest
 import app.tellyscope.adb.DisplayState
 import app.tellyscope.adb.HdmiInput
 import app.tellyscope.adb.InstallKind
 import app.tellyscope.adb.Overscan
+import app.tellyscope.adb.TvHealthReport
+import app.tellyscope.adb.UsbVolume
 import app.tellyscope.adb.StatsProfile
 import app.tellyscope.adb.InstallResult
 import app.tellyscope.adb.InstalledVersion
@@ -38,6 +41,7 @@ import app.tellyscope.data.AppInfo
 import app.tellyscope.data.AppNames
 import app.tellyscope.data.Changelog
 import app.tellyscope.data.ConnectResult
+import app.tellyscope.data.CouchLockBook
 import app.tellyscope.data.Device
 import app.tellyscope.data.DeviceSource
 import app.tellyscope.data.DeviceState
@@ -45,7 +49,12 @@ import app.tellyscope.data.Dock
 import app.tellyscope.data.Docked
 import app.tellyscope.data.HistoryEntry
 import app.tellyscope.data.KeyHaptics
+import app.tellyscope.data.ProfilePlan
 import app.tellyscope.data.RemotePad
+import app.tellyscope.data.Routine
+import app.tellyscope.data.RoutineBook
+import app.tellyscope.data.RoutineStep
+import app.tellyscope.data.TvProfileCodec
 import app.tellyscope.data.KnownLauncher
 import app.tellyscope.data.LauncherDownload
 import app.tellyscope.data.LauncherPick
@@ -570,6 +579,8 @@ class TellyscopeViewModel(
     private val launcherDownload: LauncherPick? = null,
     /** `data/`'s address while the launcher list fails its check, or null once it passes. */
     private val unverified: () -> String? = { SharedLists.unverified },
+    private val couchLockBook: CouchLockBook = CouchLockBook(),
+    private val routineBook: RoutineBook = RoutineBook(),
 ) : ViewModel() {
 
     private val _state = MutableStateFlow(UiState(now = clock()))
@@ -3204,6 +3215,169 @@ class TellyscopeViewModel(
     suspend fun resetDisplayAll(): Boolean {
         val id = _state.value.selectedId ?: return false
         return runCatching { source.resetDisplayAll(id) }.getOrDefault(false)
+    }
+
+    // --- Phase 2: .cathode Time Machine Profiles ---
+
+    fun exportProfileJson(): String? {
+        val s = _state.value
+        val dev = s.selected ?: return null
+        return TvProfileCodec.encode(TvProfileCodec.snapshot(dev, s.device.apps, s.device.tweaks, clock()))
+    }
+
+    fun planProfile(json: String): ProfilePlan? {
+        val profile = TvProfileCodec.decode(json) ?: return null
+        val devUi = _state.value.device
+        return TvProfileCodec.plan(profile, devUi.apps, devUi.tweaks)
+    }
+
+    fun applyProfile(plan: ProfilePlan) {
+        val id = _state.value.selectedId ?: return
+        viewModelScope.launch {
+            var changed = 0
+            for (app in plan.toDisable) {
+                runCatching { source.act(id, Action.Disable, app.packageName) }.onSuccess { changed++ }
+            }
+            if (plan.dnsDiffers) {
+                runCatching { source.change(id, Tweak.PRIVATE_DNS, mapOf("private_dns_mode" to if (plan.dnsTarget != null) "hostname" else null, "private_dns_specifier" to plan.dnsTarget)) }.onSuccess { changed++ }
+            }
+            if (plan.animationDiffers) {
+                val scale = plan.animationTarget
+                runCatching { source.change(id, Tweak.ANIMATIONS, mapOf("window_animation_scale" to scale, "transition_animation_scale" to scale, "animator_duration_scale" to scale)) }.onSuccess { changed++ }
+            }
+            _notice.value = UiText.Raw(
+                if (changed > 0) "Applied profile ($changed changes)" else "TV already matches profile"
+            )
+        }
+    }
+
+    // --- Phase 2: Couch-Lock (Kid & Guest Mode) ---
+
+    fun couchLockPackages(deviceId: String? = _state.value.selectedId): List<String> =
+        deviceId?.let { couchLockBook.locked(it) } ?: emptyList()
+
+    fun isCouchLocked(deviceId: String? = _state.value.selectedId): Boolean =
+        deviceId != null && couchLockBook.isLocked(deviceId)
+
+    fun engageCouchLock(packages: List<String>) {
+        val id = _state.value.selectedId ?: return
+        if (packages.isEmpty()) return
+        viewModelScope.launch {
+            val locked = runCatching { source.suspendPackages(id, packages) }.getOrDefault(emptyList())
+            if (locked.isNotEmpty()) {
+                val combined = (couchLockBook.locked(id) + locked).distinct()
+                couchLockBook.setLocked(id, combined)
+                _notice.value = UiText.Raw("Couch-Lock enabled (${locked.size} apps locked)")
+            } else {
+                _notice.value = UiText.Raw("TV didn't allow suspending those apps")
+            }
+        }
+    }
+
+    fun releaseCouchLock() {
+        val id = _state.value.selectedId ?: return
+        val locked = couchLockBook.locked(id)
+        if (locked.isEmpty()) return
+        viewModelScope.launch {
+            val unlocked = runCatching { source.unsuspendPackages(id, locked) }.getOrDefault(emptyList())
+            val remaining = locked - unlocked.toSet()
+            couchLockBook.setLocked(id, remaining)
+            _notice.value = UiText.Raw(
+                if (remaining.isEmpty()) "Couch-Lock unlocked" else "Unlocked ${unlocked.size} apps (${remaining.size} still locked)"
+            )
+        }
+    }
+
+    // --- Phase 2: TV Routines & Multi-TV Broadcast ---
+
+    fun routines(): List<Routine> = routineBook.all()
+
+    fun saveRoutine(routine: Routine) = routineBook.saveRoutine(routine)
+
+    fun deleteRoutine(id: String) = routineBook.deleteRoutine(id)
+
+    fun runRoutine(routine: Routine, targetId: String? = null) {
+        val id = targetId ?: _state.value.selectedId ?: return
+        viewModelScope.launch {
+            _notice.value = UiText.Raw("Running ${routine.name}…")
+            for (step in routine.steps) {
+                when (step) {
+                    RoutineStep.ClearCaches -> runCatching { source.clearCaches(id) }
+                    is RoutineStep.FastAnimations -> {
+                        val scale = if (step.fast) TvSettings.FAST else null
+                        runCatching {
+                            source.change(id, Tweak.ANIMATIONS, mapOf("window_animation_scale" to scale, "transition_animation_scale" to scale, "animator_duration_scale" to scale))
+                        }
+                    }
+                    is RoutineStep.SetDns -> runCatching {
+                        source.change(id, Tweak.PRIVATE_DNS, mapOf("private_dns_mode" to if (step.host != null) "hostname" else null, "private_dns_specifier" to step.host))
+                    }
+                    is RoutineStep.OpenApp -> runCatching { source.launch(id, step.packageName) }
+                    is RoutineStep.PressKey -> runCatching { source.press(id, step.key) }
+                    is RoutineStep.ScreenOff -> runCatching { source.screen(id, step.off) }
+                    is RoutineStep.DelayMinutes -> kotlinx.coroutines.delay(step.minutes * 60_000L)
+                }
+            }
+            _notice.value = UiText.Raw("Finished ${routine.name}")
+        }
+    }
+
+    fun broadcastClearCaches(deviceIds: List<String>) {
+        if (deviceIds.isEmpty()) return
+        viewModelScope.launch {
+            var ok = 0
+            for (id in deviceIds) {
+                runCatching { source.clearCaches(id) }.onSuccess { ok++ }
+            }
+            _notice.value = UiText.Raw("Cleared caches on $ok/${deviceIds.size} TVs")
+        }
+    }
+
+    fun broadcastDns(deviceIds: List<String>, host: String?) {
+        if (deviceIds.isEmpty()) return
+        viewModelScope.launch {
+            var ok = 0
+            for (id in deviceIds) {
+                runCatching {
+                    source.change(id, Tweak.PRIVATE_DNS, mapOf("private_dns_mode" to if (host != null) "hostname" else null, "private_dns_specifier" to host))
+                }.onSuccess { ok++ }
+            }
+            _notice.value = UiText.Raw("Updated Private DNS on $ok/${deviceIds.size} TVs")
+        }
+    }
+
+    // --- Phase 3: Hardware, Thermal X-Ray & Logcat ---
+
+    suspend fun loadBluetooth(): List<BluetoothDeviceInfo> {
+        val id = _state.value.selectedId ?: return emptyList()
+        return runCatching { source.bluetoothDevices(id) }.getOrDefault(emptyList())
+    }
+
+    suspend fun toggleBluetooth(address: String, connect: Boolean): Boolean {
+        val id = _state.value.selectedId ?: return false
+        return runCatching {
+            if (connect) source.connectBluetooth(id, address) else source.disconnectBluetooth(id, address)
+        }.getOrDefault(false)
+    }
+
+    suspend fun loadUsbVolumes(): List<UsbVolume> {
+        val id = _state.value.selectedId ?: return emptyList()
+        return runCatching { source.usbVolumes(id) }.getOrDefault(emptyList())
+    }
+
+    suspend fun unmountUsb(volumeId: String): Boolean {
+        val id = _state.value.selectedId ?: return false
+        return runCatching { source.unmountUsb(id, volumeId) }.getOrDefault(false)
+    }
+
+    suspend fun loadTvHealth(): TvHealthReport? {
+        val id = _state.value.selectedId ?: return null
+        return runCatching { source.tvHealth(id) }.getOrNull()
+    }
+
+    suspend fun loadLogcatTail(): String {
+        val id = _state.value.selectedId ?: return ""
+        return runCatching { source.logcatTail(id, 120) }.getOrDefault("")
     }
 
     /** The dock's add, swap, remove and reorder all land here, saved per TV. */

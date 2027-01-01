@@ -46,10 +46,13 @@ import app.tellyscope.adb.Connector
 import app.tellyscope.adb.StatsProfile
 import app.tellyscope.data.AdbDeviceSource
 import app.tellyscope.data.AndroidPhoneStorage
+import app.tellyscope.data.CouchLockBook
 import app.tellyscope.data.Device
 import app.tellyscope.data.DeviceState
 import app.tellyscope.data.FakeDeviceSource
 import app.tellyscope.data.FoldBook
+import app.tellyscope.data.ProfilePlan
+import app.tellyscope.data.RoutineBook
 import app.tellyscope.data.SeenBook
 import app.tellyscope.data.UiText
 import app.tellyscope.data.KeyHaptics
@@ -62,6 +65,7 @@ import app.tellyscope.ui.DebloatRunScreen
 import app.tellyscope.ui.DebloatScreen
 import app.tellyscope.ui.DeviceActions
 import app.tellyscope.ui.DeviceTabsScreen
+import app.tellyscope.ui.DiagnosticsActions
 import app.tellyscope.ui.Done
 import app.tellyscope.ui.HistoryScreen
 import app.tellyscope.ui.ResetActions
@@ -149,6 +153,8 @@ class MainActivity : ComponentActivity() {
                                         historySeen = SeenBook(File(filesDir, "history-seen.properties")),
                                         appFacts = AppFacts(installedVersion(), "${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE}"),
                                         launcherDownload = if (scenario != null) null else launcherPick(applicationContext),
+                                        couchLockBook = CouchLockBook(File(filesDir, "couchlock.properties")),
+                                        routineBook = RoutineBook(File(filesDir, "routines.json")),
                                     )
                                 }
                             },
@@ -241,6 +247,48 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
     val pickFile = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> uri?.let(vm::push) }
     val saveFile = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/octet-stream"), vm::saveTo)
     val saveScreenshot = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("image/png"), vm::screenshotTo)
+    var pendingProfilePlan by remember { mutableStateOf<ProfilePlan?>(null) }
+    val exportProfileLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
+        val json = vm.exportProfileJson()
+        if (uri != null && json != null) {
+            runCatching { context.contentResolver.openOutputStream(uri)?.use { it.write(json.toByteArray()) } }
+        }
+    }
+    val importProfileLauncher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) {
+            val json = runCatching { context.contentResolver.openInputStream(uri)?.bufferedReader()?.readText() }.getOrNull()
+            pendingProfilePlan = json?.let(vm::planProfile)
+        }
+    }
+    pendingProfilePlan?.let { plan ->
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { pendingProfilePlan = null },
+            title = { androidx.compose.material3.Text("Apply .cathode profile?") },
+            text = {
+                androidx.compose.material3.Text(
+                    buildString {
+                        append("Apps to disable: ${plan.toDisable.size}\n")
+                        append("Private DNS change: ${if (plan.dnsDiffers) (plan.dnsTarget ?: "Automatic") else "No"}\n")
+                        append("Animation scale change: ${if (plan.animationDiffers) (plan.animationTarget ?: "Default") else "No"}")
+                        if (plan.missingThirdParty.isNotEmpty()) {
+                            append("\n\n3rd-party apps on source TV not installed here: ${plan.missingThirdParty.size}")
+                        }
+                    }
+                )
+            },
+            confirmButton = {
+                androidx.compose.material3.Button(onClick = {
+                    vm.applyProfile(plan)
+                    pendingProfilePlan = null
+                }) { androidx.compose.material3.Text("Apply") }
+            },
+            dismissButton = {
+                androidx.compose.material3.TextButton(onClick = { pendingProfilePlan = null }) {
+                    androidx.compose.material3.Text("Cancel")
+                }
+            },
+        )
+    }
 
     state.update?.let { u ->
         UpdateDialog(
@@ -334,7 +382,20 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
             vm.showStats(StatsProfile.ADVANCED)
             onDispose { vm.showStats(StatsProfile.OTHER) }
         }
-        AdvancedScreen(state, back = { advanced = false }, terminal = remember(state.selectedId) { vm.terminal() }, snackbar = snackbar)
+        AdvancedScreen(
+            state,
+            back = { advanced = false },
+            terminal = remember(state.selectedId) { vm.terminal() },
+            snackbar = snackbar,
+            diagnostics = DiagnosticsActions(
+                loadBluetooth = vm::loadBluetooth,
+                toggleBluetooth = vm::toggleBluetooth,
+                loadUsbVolumes = vm::loadUsbVolumes,
+                unmountUsb = vm::unmountUsb,
+                loadTvHealth = vm::loadTvHealth,
+                loadLogcat = vm::loadLogcatTail,
+            ),
+        )
     } else if (history) {
         BackHandler { history = false }
         // Seen on the way in, and again on the way out for changes made here, so ⋮ has no dot for them.
@@ -507,6 +568,24 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
                 setOverscan = vm::setOverscan,
                 resetOverscan = vm::resetOverscan,
                 resetDisplayAll = vm::resetDisplayAll,
+                isCouchLocked = { vm.isCouchLocked() },
+                engageCouchLock = vm::engageCouchLock,
+                releaseCouchLock = vm::releaseCouchLock,
+                exportProfile = {
+                    val slug = (state.selected?.nickname ?: state.selected?.model ?: "tv").replace(Regex("[^A-Za-z0-9_-]+"), "-").lowercase()
+                    exportProfileLauncher.launch("$slug.cathode.json")
+                },
+                importProfile = { importProfileLauncher.launch(arrayOf("application/json", "*/*")) },
+                routines = vm::routines,
+                runRoutine = vm::runRoutine,
+                broadcastCaches = {
+                    val ids = state.devices.filter { it.state == DeviceState.Online }.map { it.id }
+                    vm.broadcastClearCaches(ids)
+                },
+                broadcastDns = { host ->
+                    val ids = state.devices.filter { it.state == DeviceState.Online }.map { it.id }
+                    vm.broadcastDns(ids, host)
+                },
             ),
         )
         // A sheet over the TV's page, so the page stays where it was underneath; Back or a drag closes it.

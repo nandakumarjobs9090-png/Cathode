@@ -26,8 +26,14 @@ import app.tellyscope.adb.Actions
 import app.tellyscope.adb.AdbSession
 import app.tellyscope.adb.ConnectionPrompt
 import app.tellyscope.adb.ConnectionRequest
+import app.tellyscope.adb.BluetoothDeviceInfo
 import app.tellyscope.adb.Connector
+import app.tellyscope.adb.CouchLock
 import app.tellyscope.adb.DeviceLink
+import app.tellyscope.adb.HardwareManager
+import app.tellyscope.adb.TvHealth
+import app.tellyscope.adb.TvHealthReport
+import app.tellyscope.adb.UsbVolume
 import app.tellyscope.adb.DisplayState
 import app.tellyscope.adb.DisplayTuner
 import app.tellyscope.adb.GamepadReport
@@ -1332,6 +1338,33 @@ class AdbDeviceSource(
 
     override suspend fun resetDisplayAll(deviceId: String) =
         busy(deviceId) { DisplayTuner(session(deviceId)).resetAll() }
+
+    override suspend fun suspendPackages(deviceId: String, packages: List<String>): List<String> =
+        busy(deviceId, reread = true) { CouchLock.suspend(session(deviceId), packages) }
+
+    override suspend fun unsuspendPackages(deviceId: String, packages: List<String>): List<String> =
+        busy(deviceId, reread = true) { CouchLock.unsuspend(session(deviceId), packages) }
+
+    override suspend fun bluetoothDevices(deviceId: String): List<BluetoothDeviceInfo> =
+        HardwareManager.bluetoothDevices(session(deviceId))
+
+    override suspend fun connectBluetooth(deviceId: String, address: String): Boolean =
+        busy(deviceId) { HardwareManager.connectBluetooth(session(deviceId), address) }
+
+    override suspend fun disconnectBluetooth(deviceId: String, address: String): Boolean =
+        busy(deviceId) { HardwareManager.disconnectBluetooth(session(deviceId), address) }
+
+    override suspend fun usbVolumes(deviceId: String): List<UsbVolume> =
+        HardwareManager.usbVolumes(session(deviceId))
+
+    override suspend fun unmountUsb(deviceId: String, volumeId: String): Boolean =
+        busy(deviceId) { HardwareManager.unmountUsb(session(deviceId), volumeId) }
+
+    override suspend fun tvHealth(deviceId: String): TvHealthReport =
+        TvHealth.inspect(session(deviceId))
+
+    override suspend fun logcatTail(deviceId: String, lines: Int): String =
+        session(deviceId).shell("logcat -d -t $lines 2>/dev/null").output
 
 
     override suspend fun screen(deviceId: String, on: Boolean) = busy(deviceId) { remote(deviceId).screen(on) }

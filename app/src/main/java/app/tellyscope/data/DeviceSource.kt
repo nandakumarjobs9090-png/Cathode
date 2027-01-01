@@ -5,7 +5,11 @@ package app.tellyscope.data
 import app.tellyscope.adb.StatsProfile
 import app.tellyscope.adb.ApkInfo
 import app.tellyscope.adb.ConnectionRequest
+import app.tellyscope.adb.BluetoothDeviceInfo
+import app.tellyscope.adb.CouchLock
 import app.tellyscope.adb.DisplayState
+import app.tellyscope.adb.TvHealthReport
+import app.tellyscope.adb.UsbVolume
 import app.tellyscope.adb.GamepadReport
 import app.tellyscope.adb.HdmiInput
 import app.tellyscope.adb.HidDevice
@@ -306,6 +310,19 @@ interface DeviceSource {
     suspend fun setOverscan(deviceId: String, overscan: Overscan): Boolean = false
     suspend fun resetOverscan(deviceId: String): Boolean = false
     suspend fun resetDisplayAll(deviceId: String): Boolean = false
+
+    /** Couch-Lock: suspends or unsuspends selected packages on the TV (`pm suspend` / `pm unsuspend`). */
+    suspend fun suspendPackages(deviceId: String, packages: List<String>): List<String> = emptyList()
+    suspend fun unsuspendPackages(deviceId: String, packages: List<String>): List<String> = emptyList()
+
+    /** Phase 3: Bluetooth audio/input, USB storage, Thermal/Frame-drop X-Ray & Logcat tail. */
+    suspend fun bluetoothDevices(deviceId: String): List<BluetoothDeviceInfo> = emptyList()
+    suspend fun connectBluetooth(deviceId: String, address: String): Boolean = false
+    suspend fun disconnectBluetooth(deviceId: String, address: String): Boolean = false
+    suspend fun usbVolumes(deviceId: String): List<UsbVolume> = emptyList()
+    suspend fun unmountUsb(deviceId: String, volumeId: String): Boolean = false
+    suspend fun tvHealth(deviceId: String): TvHealthReport? = null
+    suspend fun logcatTail(deviceId: String, lines: Int = 120): String = ""
 
     /** Types into the focused box on the TV. The caller checks [app.tellyscope.adb.Remote.sendable] first. */
     suspend fun type(deviceId: String, text: String): Boolean

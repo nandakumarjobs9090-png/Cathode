@@ -55,6 +55,8 @@ fun TweaksBlock(ui: DeviceUi, actions: DeviceActions) {
     val tweaks = ui.tweaks
     var askDns by rememberSaveable { mutableStateOf(false) }
     var showDisplay by rememberSaveable { mutableStateOf(false) }
+    var showCouchLock by rememberSaveable { mutableStateOf(false) }
+    var showRoutines by rememberSaveable { mutableStateOf(false) }
     val dnsOn = tweaks?.dnsHost != null
     if (ui.busy in TWEAK_BUSY) LinearWavyProgressIndicator(Modifier.fillMaxWidth())
     val dnsOk = tweaks?.dnsSupported != false
@@ -87,8 +89,94 @@ fun TweaksBlock(ui: DeviceUi, actions: DeviceActions) {
         "Tune",
         enabled = ui.busy == null,
     ) { showDisplay = true }
+    val locked = actions.isCouchLocked()
+    ButtonRow(
+        "Couch-Lock (Kid & Guest)",
+        if (locked) "Store & selected apps are suspended." else "Suspend Play Store or selected apps in 1 tap.",
+        if (locked) "Unlock" else "Lock",
+        enabled = ui.busy == null,
+    ) {
+        if (locked) actions.releaseCouchLock() else showCouchLock = true
+    }
+    Row(
+        Modifier.fillMaxWidth().padding(vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text("Time Machine (.cathode)", style = MaterialTheme.typography.bodyLarge)
+            Text("Export or clone TV debloat & tweaks.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        Spacer(Modifier.width(8.dp))
+        FilledTonalButton(onClick = actions.exportProfile, enabled = ui.busy == null) { Text("Export") }
+        Spacer(Modifier.width(6.dp))
+        FilledTonalButton(onClick = actions.importProfile, enabled = ui.busy == null) { Text("Apply") }
+    }
+    ButtonRow(
+        "Routines & Multi-TV",
+        "Run Movie Night, Sleep Timer, or broadcast to all online TVs.",
+        "Open",
+        enabled = ui.busy == null,
+    ) { showRoutines = true }
     if (askDns) DnsDialog(onDismiss = { askDns = false }) { host -> askDns = false; actions.setDns(host) }
     if (showDisplay) DisplayTunerDialog(actions) { showDisplay = false }
+    if (showCouchLock) CouchLockDialog(ui, actions) { showCouchLock = false }
+    if (showRoutines) RoutinesDialog(actions) { showRoutines = false }
+}
+
+@Composable
+private fun CouchLockDialog(ui: DeviceUi, actions: DeviceActions, onDismiss: () -> Unit) {
+    val defaultTargets = listOf("com.android.vending", "com.amazon.venezia")
+    val installed = ui.apps.map { it.packageName }.toSet()
+    val candidates = defaultTargets.filter { it in installed } +
+        ui.apps.filter { it.removable && it.enabled }.take(8).map { it.packageName }
+    val unique = candidates.distinct()
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Enable Couch-Lock?") },
+        text = {
+            Text(
+                if (unique.isEmpty()) "No suspendable store or user apps found on this TV."
+                else "Suspends Play Store / user apps (${unique.take(4).joinToString(", ")}${if (unique.size > 4) ", …" else ""}) until you tap Unlock."
+            )
+        },
+        confirmButton = {
+            Button(
+                enabled = unique.isNotEmpty(),
+                onClick = {
+                    actions.engageCouchLock(unique)
+                    onDismiss()
+                },
+            ) { Text("Lock TV") }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
+    )
+}
+
+@Composable
+private fun RoutinesDialog(actions: DeviceActions, onDismiss: () -> Unit) {
+    val routines = actions.routines()
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("TV Routines & Multi-TV") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (r in routines) {
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text(r.name, style = MaterialTheme.typography.bodyLarge)
+                            Text("${r.steps.size} steps", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                        FilledTonalButton(onClick = { actions.runRoutine(r); onDismiss() }) { Text("Run") }
+                    }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FilledTonalButton(onClick = { actions.broadcastCaches(); onDismiss() }) { Text("Clear all TVs") }
+                    FilledTonalButton(onClick = { actions.broadcastDns("dns.adguard-dns.com"); onDismiss() }) { Text("AdGuard all TVs") }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text("Close") } },
+    )
 }
 
 @Composable

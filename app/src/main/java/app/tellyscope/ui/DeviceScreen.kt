@@ -61,6 +61,7 @@ import app.tellyscope.R
 import app.tellyscope.adb.DisplayState
 import app.tellyscope.adb.Overscan
 import app.tellyscope.adb.StatsProfile
+import app.tellyscope.data.Routine
 import app.tellyscope.adb.TvFile
 import app.tellyscope.adb.TvFolder
 import app.tellyscope.data.Action
@@ -176,6 +177,16 @@ data class DeviceActions(
     val setOverscan: suspend (Overscan) -> Boolean = { false },
     val resetOverscan: suspend () -> Boolean = { false },
     val resetDisplayAll: suspend () -> Boolean = { false },
+    /** Phase 2: Couch-Lock, .cathode Time Machine, Routines & Multi-TV Broadcast. */
+    val isCouchLocked: () -> Boolean = { false },
+    val engageCouchLock: (List<String>) -> Unit = {},
+    val releaseCouchLock: () -> Unit = {},
+    val exportProfile: () -> Unit = {},
+    val importProfile: () -> Unit = {},
+    val routines: () -> List<Routine> = { emptyList() },
+    val runRoutine: (Routine) -> Unit = {},
+    val broadcastCaches: () -> Unit = {},
+    val broadcastDns: (String?) -> Unit = {},
     /** The access warning's buttons, shared with Who has access. */
     val access: AccessActions = AccessActions(),
 )
