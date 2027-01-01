@@ -141,6 +141,11 @@
 
 ---
 
+## Contributors
+
+- **Nandakumar Alagu** ([@nandakumarjobs9090-png](https://github.com/nandakumarjobs9090-png)) — Creator & Maintainer
+- **Antigravity** — Architecture, UI redesign, Phase 1–4 implementation & CI automation
+
 ## Attribution & License
 
 - **Cathode** is built on [**Tellyscope**](https://github.com/man15h/tellyscope) by [@man15h](https://github.com/man15h).
