@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108"><rect width="108" height="108" rx="26" fill="#00696B"/><svg viewBox="18 18 72 72" width="108" height="108"><g transform="translate(51 56) scale(.72) translate(-54 -54)"><path d="M50 62L40 84M50 62L60 84" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/><g transform="rotate(-30 54 54)"><rect x="16" y="50" width="9" height="9" rx="2.5" fill="#FFFFFF"/><path d="M28 49.5L52 46v17l-24-3.5z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/><rect x="59" y="40" width="30" height="29" rx="4.5" fill="#9CF1F2" stroke="#FFFFFF" stroke-width="5"/></g></g></svg></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="28" fill="#0D0D10"/>
+  <g transform="translate(14, 14)">
+    <!-- Bunny-ear antennas -->
+    <path d="M50,30 L33,14 M50,30 L67,14" stroke="#F4F4F5" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Angled CRT legs -->
+    <path d="M28,77 L23,87 M72,77 L77,87" stroke="#F4F4F5" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- CRT body -->
+    <rect x="14" y="29" width="72" height="50" rx="14" fill="#F4F4F5"/>
+    <!-- Screen cutout -->
+    <rect x="22" y="37" width="46" height="34" rx="9.5" fill="#0D0D10"/>
+    <!-- Right side dials -->
+    <circle cx="77" cy="47.5" r="4" fill="#0D0D10"/>
+    <circle cx="77" cy="60.5" r="4" fill="#0D0D10"/>
+    <!-- Bold rounded C -->
+    <path d="M52.1,46.9 A10,10 0 1,0 52.1,61.1" stroke="#F4F4F5" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Signal orange cathode beam dot -->
+    <circle cx="45.5" cy="54" r="4.2" fill="#FF5430"/>
+  </g>
+</svg>

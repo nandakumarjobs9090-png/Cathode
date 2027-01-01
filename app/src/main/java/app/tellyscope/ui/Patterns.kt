@@ -2,6 +2,7 @@
 
 package app.tellyscope.ui
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -78,8 +79,11 @@ internal fun AppCard(
     content: @Composable ColumnScope.() -> Unit,
 ) {
     val colors = CardDefaults.cardColors(containerColor = color, contentColor = contentColorFor(color))
-    if (onClick == null) Card(modifier, shape = MaterialTheme.shapes.large, colors = colors, content = content)
-    else Card(onClick = onClick, modifier = modifier, shape = MaterialTheme.shapes.large, colors = colors, content = content)
+    val border = if (color == MaterialTheme.colorScheme.surfaceContainer) {
+        BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+    } else null
+    if (onClick == null) Card(modifier, shape = MaterialTheme.shapes.large, colors = colors, border = border, content = content)
+    else Card(onClick = onClick, modifier = modifier, shape = MaterialTheme.shapes.large, colors = colors, border = border, content = content)
 }
 
 /** What a [StatusHero] stands for, which sets its colours. */

@@ -1,39 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- A telescope whose wide end is a TV screen. The art is scaled to 72% about the centre so it stays inside the 66 dp safe zone. -->
+<!-- Cathode CRT logo: off-white chassis, obsidian screen, rounded C, and signal-orange beam dot. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <group android:translateX="51" android:translateY="56">
-        <group android:scaleX="0.72" android:scaleY="0.72">
-            <group android:translateX="-54" android:translateY="-54">
-                <!-- Stand -->
-                <path
-                    android:strokeColor="#FFFFFFFF"
-                    android:strokeWidth="4.5"
-                    android:strokeLineCap="round"
-                    android:pathData="M50,62L40,84M50,62L60,84" />
-                <group android:rotation="-30" android:pivotX="54" android:pivotY="54">
-                    <!-- Eyepiece -->
-                    <path
-                        android:fillColor="#FFFFFFFF"
-                        android:pathData="M18.5,50h4a2.5,2.5 0,0 1,2.5 2.5v4a2.5,2.5 0,0 1,-2.5 2.5h-4a2.5,2.5 0,0 1,-2.5 -2.5v-4a2.5,2.5 0,0 1,2.5 -2.5z" />
-                    <!-- Tube -->
-                    <path
-                        android:fillColor="#FFFFFFFF"
-                        android:strokeColor="#FFFFFFFF"
-                        android:strokeWidth="3"
-                        android:strokeLineJoin="round"
-                        android:pathData="M28,49.5L52,46v17l-24,-3.5z" />
-                    <!-- Screen -->
-                    <path
-                        android:fillColor="#FF9CF1F2"
-                        android:strokeColor="#FFFFFFFF"
-                        android:strokeWidth="5"
-                        android:pathData="M63.5,40h21a4.5,4.5 0,0 1,4.5 4.5v20a4.5,4.5 0,0 1,-4.5 4.5h-21a4.5,4.5 0,0 1,-4.5 -4.5v-20a4.5,4.5 0,0 1,4.5 -4.5z" />
-                </group>
-            </group>
-        </group>
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.72"
+        android:scaleY="0.72"
+        android:translateX="4"
+        android:translateY="4">
+        <!-- Bunny-ear antennas -->
+        <path
+            android:strokeColor="#FFF4F4F5"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M50,30 L33,14 M50,30 L67,14" />
+        <!-- Angled CRT legs -->
+        <path
+            android:strokeColor="#FFF4F4F5"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M28,77 L23,87 M72,77 L77,87" />
+        <!-- CRT chassis -->
+        <path
+            android:fillColor="#FFF4F4F5"
+            android:pathData="M28,29 H72 A14,14 0 0,1 86,43 V65 A14,14 0 0,1 72,79 H28 A14,14 0 0,1 14,65 V43 A14,14 0 0,1 28,29 Z" />
+        <!-- Inner screen cutout -->
+        <path
+            android:fillColor="#FF0D0D10"
+            android:pathData="M31.5,37 H58.5 A9.5,9.5 0 0,1 68,46.5 V61.5 A9.5,9.5 0 0,1 58.5,71 H31.5 A9.5,9.5 0 0,1 22,61.5 V46.5 A9.5,9.5 0 0,1 31.5,37 Z" />
+        <!-- Top dial -->
+        <path
+            android:fillColor="#FF0D0D10"
+            android:pathData="M77,43.5 A4,4 0 1,1 76.99,43.5 Z" />
+        <!-- Bottom dial -->
+        <path
+            android:fillColor="#FF0D0D10"
+            android:pathData="M77,56.5 A4,4 0 1,1 76.99,56.5 Z" />
+        <!-- Bold rounded C -->
+        <path
+            android:strokeColor="#FFF4F4F5"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M52.1,46.9 A10,10 0 1,0 52.1,61.1" />
+        <!-- Glowing signal-orange beam dot -->
+        <path
+            android:fillColor="#FFFF5430"
+            android:pathData="M45.5,49.8 A4.2,4.2 0 1,1 45.49,49.8 Z" />
     </group>
 </vector>
