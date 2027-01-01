@@ -17,7 +17,7 @@ class MirrorReceiverTest {
     private val apk = File(createTempDirectory("mirror").toFile(), "mirror-receiver.apk").apply { writeBytes(ByteArray(4_000) { it.toByte() }) }
     private val info = ApkInfo(MirrorReceiver.PACKAGE, 2, "2")
     private val token = "0123456789abcdef0123456789abcdef"
-    private val tvApk = "/data/app/~~x/app.tellyscope.mirror-1/base.apk"
+    private val tvApk = "/data/app/~~x/app.cathode.mirror-1/base.apk"
     private val ours = ByteArray(MirrorReceiver.NONCE) { 7 }
 
     /** The receiver as it should be: proves [key] over the phone's nonce and [ours], then answers the phone's proof with [verdict]. */
@@ -39,7 +39,7 @@ class MirrorReceiverTest {
         assertEquals(1, sh.transfer.installs.size)
         // The socket is this cast's own, named in the start and connected to by the same name.
         val socket = Regex("--es socket (tellyscope-mirror-[0-9a-f]{32})").find(sh.ran.single { it.startsWith("am start") })!!.groupValues[1]
-        assertTrue(sh.ran.any { it.startsWith("am start -n app.tellyscope.mirror/.MirrorActivity --es token $token --es socket $socket") })
+        assertTrue(sh.ran.any { it.startsWith("am start -n app.cathode.mirror/.MirrorActivity --es token $token --es socket $socket") })
         assertEquals(listOf("localabstract:$socket"), sh.connects)
         // The magic and the phone's nonce, then its proof over both nonces; never the token itself.
         val sent = sh.socketInput.readByteArray()
@@ -62,7 +62,7 @@ class MirrorReceiverTest {
         val sh = tvWith(ByteArray(4_000))
         sh.socketAnswers += receiver()
         assertIs<MirrorStart.Open>(MirrorReceiver(sh, startTimeout = 500.milliseconds).start(apk, info, token))
-        val uninstall = sh.ran.indexOfFirst { it.startsWith("pm uninstall app.tellyscope.mirror") }
+        val uninstall = sh.ran.indexOfFirst { it.startsWith("pm uninstall app.cathode.mirror") }
         assertTrue(uninstall >= 0)
         assertTrue(uninstall < sh.ran.indexOfFirst { it.startsWith("am start") })
         assertEquals(1, sh.transfer.installs.size)
