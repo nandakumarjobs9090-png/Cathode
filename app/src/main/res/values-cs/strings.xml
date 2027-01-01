@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- copy -->
 
@@ -34,7 +34,7 @@
 
     <string name="copy_keep_warning">Seznam pro tuto televizi doporučuje toto ponechat.</string>
 
-    <string name="copy_list_source_default">Seznamy z tellyscope-devices, vytvořené z cleanyourtv</string>
+    <string name="copy_list_source_default">Seznamy z Cathode-devices, vytvořené z cleanyourtv</string>
     <string name="copy_list_source_custom">Seznamy z %1$s</string>
 
     <!-- Home screen card -->
@@ -51,14 +51,14 @@
     <string name="copy_home_settings">Nastavení domovské obrazovky</string>
     <string name="copy_make_home_title">Nastavit %1$s jako domovskou obrazovku?</string>
 
-    <string name="copy_explain_replace_opens">Tlačítko Domů otevře %1$s. Aby se televize sama nepřepnula zpět, Tellyscope zakáže %2$s, vestavěný launcher televize.</string>
+    <string name="copy_explain_replace_opens">Tlačítko Domů otevře %1$s. Aby se televize sama nepřepnula zpět, Cathode zakáže %2$s, vestavěný launcher televize.</string>
     <string name="copy_explain_replace_only">To je jediný launcher, který kdy zakáže. Launchery, které jste přidali, zůstanou povolené, takže mezi nimi můžete kdykoli přepínat.</string>
     <string name="copy_explain_replace_undo">Vrácení zpět v Historii znovu povolí %1$s.</string>
     <string name="copy_google_features">Některé funkce Google TV, například řádek Aplikace a karta Živě, jsou součástí %1$s a spolu s ním zmizí.</string>
     <string name="copy_next_service">Dále se rozhodnete, zda zapnout jeho službu přístupnosti.</string>
 
-    <string name="copy_explain_leave_turns_on">Tellyscope znovu povolí %1$s a nastaví, aby se po stisknutí tlačítka Domů otevřel.</string>
-    <string name="copy_explain_leave_makes">Tellyscope nastaví, aby se po stisknutí tlačítka Domů otevřel %1$s.</string>
+    <string name="copy_explain_leave_turns_on">Cathode znovu povolí %1$s a nastaví, aby se po stisknutí tlačítka Domů otevřel.</string>
+    <string name="copy_explain_leave_makes">Cathode nastaví, aby se po stisknutí tlačítka Domů otevřel %1$s.</string>
     <string name="copy_explain_leave_service">Také vypne službu přístupnosti aplikace %1$s, která by jinak tlačítko Domů hned převzala zpět.</string>
     <string name="copy_explain_leave_stays">%1$s zůstane nainstalovaný a zapnutý, takže ho můžete kdykoli znovu nastavit jako Domů.</string>
     <string name="copy_explain_leave_undo">Vrácení zpět v Historii znovu nastaví %1$s jako Domů.</string>
@@ -88,7 +88,7 @@
     <string name="copy_choose_one">Vybrat</string>
     <string name="copy_install_one">Nainstalovat</string>
     <string name="copy_choose_home">Vyberte domovskou obrazovku</string>
-    <string name="copy_choose_home_text">Každá nahradí domovskou obrazovku televize. Tellyscope ji otevře v obchodě Play v televizi; nainstalujete ji dálkovým ovladačem.</string>
+    <string name="copy_choose_home_text">Každá nahradí domovskou obrazovku televize. Cathode ji otevře v obchodě Play v televizi; nainstalujete ji dálkovým ovladačem.</string>
     <string name="copy_can_download">Některé lze také stáhnout přímo.</string>
     <string name="copy_no_launcher_list">Seznam domovských obrazovek se nepodařilo načíst. Zkontrolujte připojení telefonu k internetu a zkuste to znovu.</string>
     <string name="copy_recommended">Výběr redakce</string>
@@ -101,16 +101,16 @@
     <string name="copy_uses_service">Používá službu přístupnosti</string>
     <string name="copy_no_service">Open source · bez služby přístupnosti</string>
     <string name="copy_other_launcher">Dáváte přednost jinému launcheru? Nainstalujte ho z obchodu Play v televizi a vraťte se sem. Objeví se v sekci %1$s.</string>
-    <string name="copy_not_affiliated">Tellyscope není nijak spojen s žádným z těchto launcherů ani s jejich vývojáři.</string>
+    <string name="copy_not_affiliated">Cathode není nijak spojen s žádným z těchto launcherů ani s jejich vývojáři.</string>
     <string name="copy_get_from_store">Získat z obchodu Play</string>
     <string name="copy_store_recommended">Doporučujeme obchod Play: aplikace se aktualizuje sama</string>
     <string name="copy_download_directly">Stáhnout přímo</string>
     <string name="copy_install_home">Nainstalovat domovskou obrazovku</string>
     <string name="copy_install_it">Nainstalujte ji v televizi</string>
-    <string name="copy_install_it_text">V televizi je otevřený obchod Play na stránce aplikace %1$s. Dálkovým ovladačem vyberte Instalovat. Jakmile se nainstaluje, Tellyscope pokračuje sám.</string>
+    <string name="copy_install_it_text">V televizi je otevřený obchod Play na stránce aplikace %1$s. Dálkovým ovladačem vyberte Instalovat. Jakmile se nainstaluje, Cathode pokračuje sám.</string>
     <string name="copy_store_on">Obchod Play na %1$s</string>
     <string name="copy_waiting_install">Čekání na instalaci…</string>
-    <string name="copy_downloads_take">Stahování může chvíli trvat. Tellyscope stahování nevidí, pouze to, že skončilo.</string>
+    <string name="copy_downloads_take">Stahování může chvíli trvat. Cathode stahování nevidí, pouze to, že skončilo.</string>
     <string name="copy_open_store_again">Znovu otevřít obchod Play</string>
     <string name="copy_make_it_home">Nastavit jako domovskou obrazovku?</string>
     <string name="copy_is_installed">%1$s je nainstalován.</string>
@@ -118,22 +118,22 @@
     <string name="copy_launcher_installed">%1$s je nainstalován. Stiskněte na ovladači tlačítko Domů a vyberte ho.</string>
     <string name="copy_launcher_is_home">%1$s už je vaše domovská obrazovka.</string>
     <string name="copy_no_store">Obchod Play se neotevřel</string>
-    <string name="copy_no_store_text">%1$s neotevřela obchod Play pro Tellyscope. Otevřete obchod Play v televizi sami a vyhledejte %2$s. Tellyscope dál sleduje a pokračuje, jakmile se nainstaluje.</string>
+    <string name="copy_no_store_text">%1$s neotevřela obchod Play pro Cathode. Otevřete obchod Play v televizi sami a vyhledejte %2$s. Cathode dál sleduje a pokračuje, jakmile se nainstaluje.</string>
     <string name="copy_choose_another">Vybrat jiný</string>
     <string name="copy_not_installed">%1$s není nainstalován</string>
     <string name="copy_wasnt_installed">%1$s se nenainstaloval</string>
     <string name="copy_not_installed_text">Obchod Play se v televizi zavřel dřív, než se aplikace nainstalovala. Pokud obchod hlásil, že není pro tuto televizi dostupná, vyberte jiný launcher.</string>
 
     <string name="copy_install_launcher">Nainstalovat %1$s</string>
-    <string name="copy_fire_install_text">Domovská obrazovka bez reklam. Tellyscope ji nainstaluje do televize za vás; v televizi nemusíte nic dělat.</string>
-    <string name="copy_fire_pick_text">Domovská obrazovka bez reklam. Stáhněte ji v prohlížeči a pak zde vyberte soubor. Tellyscope ji nainstaluje do televize.</string>
-    <string name="copy_downloads_from">Tellyscope stáhne %1$s z oficiální stránky vydání vývojáře:</string>
+    <string name="copy_fire_install_text">Domovská obrazovka bez reklam. Cathode ji nainstaluje do televize za vás; v televizi nemusíte nic dělat.</string>
+    <string name="copy_fire_pick_text">Domovská obrazovka bez reklam. Stáhněte ji v prohlížeči a pak zde vyberte soubor. Cathode ji nainstaluje do televize.</string>
+    <string name="copy_downloads_from">Cathode stáhne %1$s z oficiální stránky vydání vývojáře:</string>
     <string name="copy_release">Vydání %1$s · %2$s</string>
     <string name="copy_where_from">Odkud pochází</string>
-    <string name="copy_signed_check">Tellyscope před instalací do televize ověří, že je podepsán vývojářem aplikace %1$s. Tellyscope není s %1$s nijak spojen.</string>
+    <string name="copy_signed_check">Cathode před instalací do televize ověří, že je podepsán vývojářem aplikace %1$s. Cathode není s %1$s nijak spojen.</string>
     <string name="copy_download_and_install">Stáhnout a nainstalovat</string>
     <string name="copy_download_directly_title">Stáhnout %1$s přímo?</string>
-    <string name="copy_direct_check">Tellyscope ověří, že aplikace nese podpis vývojáře. Aplikaci neskenuje na škodlivý kód a sama se nebude aktualizovat.</string>
+    <string name="copy_direct_check">Cathode ověří, že aplikace nese podpis vývojáře. Aplikaci neskenuje na škodlivý kód a sama se nebude aktualizovat.</string>
     <string name="copy_store_safer">Získání z obchodu Play je bezpečnější a aplikace zůstane aktuální.</string>
     <string name="copy_download_anyway">Přesto stáhnout</string>
     <string name="copy_store_instead">Raději ji získat z obchodu Play v televizi.</string>
@@ -155,10 +155,10 @@
     <string name="copy_keep_downloading">Pokračovat ve stahování</string>
     <string name="copy_installing_on">Instalace do %1$s…</string>
     <string name="copy_wrong_apk">Stažený soubor není %1$s</string>
-    <string name="copy_wrong_apk_text">Soubor z GitHubu nesouhlasil s názvem balíčku ani s podpisem vývojáře aplikace %1$s, proto Tellyscope do televize nenainstaloval nic.</string>
+    <string name="copy_wrong_apk_text">Soubor z GitHubu nesouhlasil s názvem balíčku ani s podpisem vývojáře aplikace %1$s, proto Cathode do televize nenainstaloval nic.</string>
     <string name="copy_wrong_apk_file">Tento soubor není %1$s</string>
-    <string name="copy_wrong_apk_file_text">Nesouhlasil s názvem balíčku ani s podpisem vývojáře aplikace %1$s, proto Tellyscope do televize nenainstaloval nic.</string>
-    <string name="copy_cant_read_file">Tellyscope tento soubor nedokázal přečíst. Vyberte ho znovu, nebo ho stáhněte znovu.</string>
+    <string name="copy_wrong_apk_file_text">Nesouhlasil s názvem balíčku ani s podpisem vývojáře aplikace %1$s, proto Cathode do televize nenainstaloval nic.</string>
+    <string name="copy_cant_read_file">Cathode tento soubor nedokázal přečíst. Vyberte ho znovu, nebo ho stáhněte znovu.</string>
     <string name="copy_cant_install">Aplikaci %1$s se nepodařilo nainstalovat</string>
     <string name="copy_no_download">Aplikaci %1$s se nepodařilo stáhnout</string>
     <string name="copy_no_download_offline">Telefon se nemůže připojit ke GitHubu. Zkontrolujte jeho připojení k internetu a zkuste to znovu.</string>
@@ -166,14 +166,14 @@
     <string name="copy_no_download_limited">GitHub vaší síti na chvíli omezuje stahování. Zkuste to později, nebo si soubor stáhněte sami.</string>
     <string name="copy_or_yourself">Nebo si ho stáhněte sami</string>
     <string name="copy_yourself_page">Stáhněte si soubor aplikace (.apk) ze stránky vydání v prohlížeči.</string>
-    <string name="copy_yourself_pick_file">Vraťte se a vyberte %1$s. Tellyscope před instalací ověří, že je to %2$s.</string>
-    <string name="copy_yourself_pick">Vraťte se a vyberte ho. Tellyscope před instalací ověří, že je to %1$s.</string>
+    <string name="copy_yourself_pick_file">Vraťte se a vyberte %1$s. Cathode před instalací ověří, že je to %2$s.</string>
+    <string name="copy_yourself_pick">Vraťte se a vyberte ho. Cathode před instalací ověří, že je to %1$s.</string>
     <string name="copy_latest_release">Nejnovější vydání</string>
     <string name="copy_pick_downloaded">Vybrat stažený soubor</string>
     <string name="copy_pick_another">Vybrat jiný soubor</string>
     <string name="copy_try_download_again">Zkusit stáhnout znovu</string>
     <string name="copy_unverified_title">Seznam launcherů se nepodařilo ověřit</string>
-    <string name="copy_unverified_text">Tellyscope nedokázal potvrdit, že jde o seznam, který zveřejnil. Pokud se seznam v posledních minutách změnil, zkuste to později. Instalujte nyní, jen pokud důvěřujete seznamu i jeho podepisovateli.</string>
+    <string name="copy_unverified_text">Cathode nedokázal potvrdit, že jde o seznam, který zveřejnil. Pokud se seznam v posledních minutách změnil, zkuste to později. Instalujte nyní, jen pokud důvěřujete seznamu i jeho podepisovateli.</string>
     <string name="copy_unverified_list">Seznam</string>
     <string name="copy_unverified_signer">Podepisovatel (SHA-256)</string>
     <string name="copy_unverified_trust">Důvěřuji tomuto seznamu a jeho podepisovateli</string>
@@ -243,11 +243,11 @@
     </plurals>
 
     <string name="copy_uninstall_title">Odinstalovat %1$s?</string>
-    <string name="copy_uninstall_home_intro">%1$s je vaše domovská obrazovka. Než ho Tellyscope odebere:</string>
+    <string name="copy_uninstall_home_intro">%1$s je vaše domovská obrazovka. Než ho Cathode odebere:</string>
     <string name="copy_uninstall_home_back">1. Znovu nastaví %1$s jako domovskou obrazovku a v případě potřeby ho povolí.</string>
     <string name="copy_uninstall_home_service">2. Vypne službu přístupnosti aplikace %1$s.</string>
     <string name="copy_uninstall_home_remove">%1$d. Odinstaluje ho, včetně všeho, co je v něm uloženo. Nelze vrátit zpět.</string>
-    <string name="copy_uninstall_home_fails">Pokud některý krok selže, Tellyscope se tam zastaví, řekne který, a neodinstaluje nic.</string>
+    <string name="copy_uninstall_home_fails">Pokud některý krok selže, Cathode se tam zastaví, řekne který, a neodinstaluje nic.</string>
 
     <string name="copy_system">Systém</string>
     <string name="copy_system_why">Televize to potřebuje · nelze měnit</string>
@@ -263,7 +263,7 @@
     <string name="copy_reading_apps">Načítání aplikací z televize…</string>
     <string name="copy_reading_apps_line">Potrvá to několik sekund.</string>
     <string name="copy_tv_offline">Televize je offline</string>
-    <string name="copy_off_wifi_line">Připojte se ke stejné Wi-Fi jako televize. Tellyscope se připojí znovu, jakmile budete v síti.</string>
+    <string name="copy_off_wifi_line">Připojte se ke stejné Wi-Fi jako televize. Cathode se připojí znovu, jakmile budete v síti.</string>
     <string name="copy_running_offline">Spuštěné aplikace se zobrazí, jakmile bude televize připojena.</string>
     <string name="copy_apps_offline">Aplikace se zobrazí, jakmile bude televize připojena.</string>
 
@@ -288,9 +288,9 @@
     <string name="copy_unreachable">Televize neodpověděla. Zkontrolujte, že je zapnutá a ve stejné Wi-Fi jako tento telefon, a zkuste to znovu.</string>
     <string name="copy_pair_instead">Televize tento telefon zatím nepustila dovnitř. Spárujte ho jednou pomocí kódu z televize.</string>
     <string name="copy_logged_out">Byli jste odhlášeni</string>
-    <string name="copy_logged_out_why">Televize odebrala tomuto telefonu přístup. Tellyscope se odpojil a přestal žádat, takže se v televizi nic nezobrazí, dokud se znovu nepřipojíte.</string>
+    <string name="copy_logged_out_why">Televize odebrala tomuto telefonu přístup. Cathode se odpojil a přestal žádat, takže se v televizi nic nezobrazí, dokud se znovu nepřipojíte.</string>
     <string name="copy_logged_out_cause_revoke">V televizi byla zvolena možnost Zrušit autorizace ladění přes USB.</string>
-    <string name="copy_logged_out_cause_remove">Možnost Odebrat veškerý ostatní přístup byla použita z jiného telefonu nebo z jiné sestavy Tellyscope na tomto telefonu.</string>
+    <string name="copy_logged_out_cause_remove">Možnost Odebrat veškerý ostatní přístup byla použita z jiného telefonu nebo z jiné sestavy Cathode na tomto telefonu.</string>
     <string name="copy_logged_out_of">Odhlášeno z %1$s</string>
     <string name="copy_logged_out_just_now">Právě odhlášeno</string>
     <string name="copy_logged_out_today">Odhlášeno dnes, %1$s</string>
@@ -326,7 +326,7 @@
     <string name="copy_install_kind_downgrade_versions">Tato verze je starší než ta v televizi (%1$s zde, %2$s v televizi). Android to běžně odmítne a uložená data aplikace se starší verzí nemusí fungovat.</string>
     <string name="copy_install_kind_downgrade">Tato verze je starší než ta v televizi. Android to běžně odmítne a uložená data aplikace se starší verzí nemusí fungovat.</string>
     <string name="copy_allow_downgrade">Přesto nainstalovat starší verzi</string>
-    <string name="copy_install_keep_open">Nechte Tellyscope otevřený, dokud se instalace nedokončí.</string>
+    <string name="copy_install_keep_open">Nechte Cathode otevřený, dokud se instalace nedokončí.</string>
     <string name="copy_installed_update">Aktualizováno: %1$s.</string>
     <string name="copy_installed_reinstall">Přeinstalováno: %1$s.</string>
     <string name="copy_installed_new">Nainstalováno: %1$s.</string>
@@ -361,19 +361,19 @@
     <string name="copy_cancelled_send">Zrušeno. V televizi nezůstalo nic.</string>
     <string name="copy_cancelled_save">Zrušeno. Nic se neuložilo.</string>
     <string name="copy_cant_read">Tento soubor v telefonu nešlo přečíst.</string>
-    <string name="copy_cant_undo">Tato verze Tellyscope toto nastavení nedokáže vrátit zpět.</string>
+    <string name="copy_cant_undo">Tato verze Cathode toto nastavení nedokáže vrátit zpět.</string>
     <string name="copy_files_lost">Tuto složku nešlo přečíst. Zkontrolujte, že je televize stále připojená.</string>
 
     <!-- Remote -->
     <string name="copy_key_refused">Televize tuto klávesu nepřijala.</string>
     <string name="copy_type_refused">Televize text nepřijala. Nejprve v televizi vyberte textové pole a pak odešlete znovu.</string>
     <string name="copy_remote_lost">Spojení s televizí se přerušilo. Zkontrolujte, že je zapnutá a připojená.</string>
-    <string name="copy_no_update_screen">Tato televize nemá obrazovku aktualizací, kterou by Tellyscope mohl otevřít. Podívejte se do jejího Nastavení, v části Systém nebo O zařízení.</string>
+    <string name="copy_no_update_screen">Tato televize nemá obrazovku aktualizací, kterou by Cathode mohl otevřít. Podívejte se do jejího Nastavení, v části Systém nebo O zařízení.</string>
     <string name="copy_updates_opened">V televizi se otevřela obrazovka aktualizací. Podívejte se na televizi a zkontrolujte aktualizace.</string>
     <string name="copy_store_opened">V televizi se otevřel %1$s.</string>
     <string name="copy_store_cant_open">%1$s se v televizi nepodařilo otevřít.</string>
     <string name="copy_fire_settings_opened">V televizi se otevřelo Nastavení. Přejděte na Moje Fire TV (Zařízení a software u televizí), pak O zařízení a potom Zkontrolovat aktualizace.</string>
-    <string name="copy_no_fire_update_screen">Tellyscope v této televizi nemůže otevřít Nastavení. V televizi přejděte do Nastavení, pak na Moje Fire TV (Zařízení a software u televizí), pak O zařízení a potom Zkontrolovat aktualizace.</string>
+    <string name="copy_no_fire_update_screen">Cathode v této televizi nemůže otevřít Nastavení. V televizi přejděte do Nastavení, pak na Moje Fire TV (Zařízení a software u televizí), pak O zařízení a potom Zkontrolovat aktualizace.</string>
     <string name="copy_reboot_refused">Televize restart odmítla. Použijte raději její vlastní ovladač nebo tlačítko napájení.</string>
     <string name="copy_reboot_ignored">Televize se nerestartovala. Použijte raději její vlastní ovladač nebo tlačítko napájení.</string>
     <string name="copy_remote_offline_wake">znovu funguje po opětovném připojení</string>
@@ -383,7 +383,7 @@
     <string name="copy_screen_on">Zapnout obraz</string>
     <string name="copy_screen_off_wake">obraz zapnete stiskem libovolné klávesy</string>
     <string name="copy_screen_off_tip">Vypne obraz televize. Aplikace zůstane připojená; obraz zapne libovolná klávesa.</string>
-    <string name="copy_screen_off_refused">Tato televize nemůže z Tellyscope vypnout obraz.</string>
+    <string name="copy_screen_off_refused">Tato televize nemůže z Cathode vypnout obraz.</string>
     <string name="copy_screen_on_refused">Obraz televize se nezapnul. Zkuste to znovu, nebo televizi restartujte.</string>
     <string name="copy_cant_type_empty">Nejprve něco napište.</string>
     <plurals name="copy_cant_type_too_long">
@@ -398,9 +398,9 @@
 
     <string name="copy_remote_restart">Restartovat televizi</string>
     <string name="copy_reboot_title">Restartovat televizi?</string>
-    <string name="copy_reboot_text">Televize se vypne a znovu zapne. Tellyscope se po jejím návratu připojí sám, obvykle do minuty.</string>
+    <string name="copy_reboot_text">Televize se vypne a znovu zapne. Cathode se po jejím návratu připojí sám, obvykle do minuty.</string>
     <string name="copy_restarting_title">Restartování…</string>
-    <string name="copy_restarting_text">Televize se restartuje. Tellyscope se připojí sám.</string>
+    <string name="copy_restarting_text">Televize se restartuje. Cathode se připojí sám.</string>
     <string name="copy_restart_late_title">Televize se zatím nevrátila</string>
     <string name="copy_restart_late_status">Zatím se nevrátila</string>
     <string name="copy_restart_late_text">Uplynula minuta. Některým televizím start trvá déle; Zkusit znovu počká další minutu.</string>
@@ -419,7 +419,7 @@
     <string name="copy_not_on_tv_fire">%1$s není v této televizi. Nainstalujte ji z obchodu Appstore v televizi.</string>
     <string name="copy_player_no_video">V televizi není video přehrávač</string>
     <string name="copy_player_no_audio">V televizi není audio přehrávač</string>
-    <string name="copy_player_nothing_text">Nic v televizi nedokáže otevřít %1$s. %2$s ho přehraje dálkovým ovladačem a Tellyscope v něm soubor otevře, jakmile se nainstaluje.</string>
+    <string name="copy_player_nothing_text">Nic v televizi nedokáže otevřít %1$s. %2$s ho přehraje dálkovým ovladačem a Cathode v něm soubor otevře, jakmile se nainstaluje.</string>
     <string name="copy_player_about">VideoLAN · zdarma a open source</string>
     <string name="copy_player_install_title">Nainstalovat %1$s do televize</string>
     <string name="copy_player_store_open">Stránka %1$s je otevřená v obchodě Play v televizi. Nainstalujte ji dálkovým ovladačem.</string>
@@ -440,7 +440,7 @@
         <item quantity="many">%1$d aplikací bylo odinstalováno, proto jejich tlačítka z Ovladače zmizela.</item>
         <item quantity="other">%1$d aplikací bylo odinstalováno, proto jejich tlačítka z Ovladače zmizela.</item>
     </plurals>
-    <string name="copy_restarting_soon">Tellyscope se po návratu televize připojí sám, obvykle do několika minut.</string>
+    <string name="copy_restarting_soon">Cathode se po návratu televize připojí sám, obvykle do několika minut.</string>
     <string name="copy_restarting_long">Trvá to dlouho. Některé televize při restartu vypnou síťové ladění. Pokud se nevrátí, zapněte ho znovu v nabídce Pro vývojáře v televizi.</string>
 
     <!-- TV tweaks -->
@@ -450,7 +450,7 @@
     <string name="copy_dns_state_off">Vypnuto. Zapnutím zablokujete reklamy a sledovače ve všech aplikacích v televizi.</string>
     <string name="copy_dns_too_old">Vyžaduje Android 9 nebo novější. Tato televize je starší.</string>
     <string name="copy_dns_dialog">Blokovat reklamy v celé televizi?</string>
-    <string name="copy_dns_text">Televize bude všechny adresy vyhledávat přes tohoto poskytovatele DNS blokujícího reklamy. AdGuard je zdarma a nevyžaduje účet. Tellyscope poté ověří, že televize stále umí adresy vyhledávat, a pokud ne, vrátí vše zpět. Vrácení změny najdete v Historii.</string>
+    <string name="copy_dns_text">Televize bude všechny adresy vyhledávat přes tohoto poskytovatele DNS blokujícího reklamy. AdGuard je zdarma a nevyžaduje účet. Cathode poté ověří, že televize stále umí adresy vyhledávat, a pokud ne, vrátí vše zpět. Vrácení změny najdete v Historii.</string>
     <string name="copy_dns_field">Poskytovatel DNS</string>
     <string name="copy_dns_bad">Zadejte název hostitele, například dns.adguard-dns.com. IP adresa zde nefunguje.</string>
     <string name="copy_dns_confirm">Zapnout</string>
@@ -483,14 +483,14 @@
 
     <!-- Who has access -->
     <string name="copy_warning_title">K této televizi je připojený jiný počítač</string>
-    <string name="copy_warning_text">Dokáže vše, co Tellyscope: instalovat nebo odebírat aplikace, číst soubory a ovládat obrazovku.</string>
+    <string name="copy_warning_text">Dokáže vše, co Cathode: instalovat nebo odebírat aplikace, číst soubory a ovládat obrazovku.</string>
     <string name="copy_its_mine">Je můj</string>
     <string name="copy_remove_access">Odebrat veškerý ostatní přístup…</string>
     <string name="copy_connected_now">Právě připojeno</string>
     <string name="copy_who_has_access">Kdo má přístup</string>
     <string name="copy_history">Historie</string>
     <string name="copy_advanced_monitor">Rozšířený monitor</string>
-    <string name="copy_share">Sdílet Tellyscope</string>
+    <string name="copy_share">Sdílet Cathode</string>
 
     <!-- Reset TV -->
     <string name="copy_reset_tv">Resetovat televizi do původního stavu</string>
@@ -688,10 +688,10 @@
         <item quantity="other">Obnoveno %1$d z %2$d změn</item>
     </plurals>
     <plurals name="copy_restored_left">
-        <item quantity="one">Tato je stále tak, jak ji Tellyscope nechal:</item>
-        <item quantity="few">Tyto %1$d jsou stále tak, jak je Tellyscope nechal:</item>
-        <item quantity="many">Těchto %1$d je stále tak, jak je Tellyscope nechal:</item>
-        <item quantity="other">Těchto %1$d je stále tak, jak je Tellyscope nechal:</item>
+        <item quantity="one">Tato je stále tak, jak ji Cathode nechal:</item>
+        <item quantity="few">Tyto %1$d jsou stále tak, jak je Cathode nechal:</item>
+        <item quantity="many">Těchto %1$d je stále tak, jak je Cathode nechal:</item>
+        <item quantity="other">Těchto %1$d je stále tak, jak je Cathode nechal:</item>
     </plurals>
     <string name="copy_restored_hint">Vraťte každou zpět z jejího řádku v Historii, nebo obnovte znovu později.</string>
     <plurals name="copy_and_more">
@@ -701,12 +701,12 @@
         <item quantity="other">a %1$d dalších</item>
     </plurals>
     <plurals name="copy_put_back_title">
-        <item quantity="one">%1$d změna provedená Tellyscope je stále v platnosti</item>
-        <item quantity="few">%1$d změny provedené Tellyscope jsou stále v platnosti</item>
-        <item quantity="many">%1$d změn provedených Tellyscope je stále v platnosti</item>
-        <item quantity="other">%1$d změn provedených Tellyscope je stále v platnosti</item>
+        <item quantity="one">%1$d změna provedená Cathode je stále v platnosti</item>
+        <item quantity="few">%1$d změny provedené Cathode jsou stále v platnosti</item>
+        <item quantity="many">%1$d změn provedených Cathode je stále v platnosti</item>
+        <item quantity="other">%1$d změn provedených Cathode je stále v platnosti</item>
     </plurals>
-    <string name="copy_put_back_text">Obnovit vše vrátí tuto televizi do stavu před první změnou Tellyscope:</string>
+    <string name="copy_put_back_text">Obnovit vše vrátí tuto televizi do stavu před první změnou Cathode:</string>
     <plurals name="copy_restore_on">
         <item quantity="one">Znovu povolí %1$d aplikaci</item>
         <item quantity="few">Znovu povolí %1$d aplikace</item>
@@ -763,14 +763,14 @@
     <string name="copy_waiting_text">Výzva k povolení je právě v televizi. Dokud tam nevyberete Povolit, nemůže nic dělat. Není váš? Vyberte Odepřít.</string>
     <string name="copy_answer">Odpovědět</string>
     <string name="copy_new_chip">Nový</string>
-    <string name="copy_new_key_text">Povolen v televizi, když Tellyscope nesledoval. Není váš? Odeberte veškerý ostatní přístup.</string>
+    <string name="copy_new_key_text">Povolen v televizi, když Cathode nesledoval. Není váš? Odeberte veškerý ostatní přístup.</string>
     <string name="copy_allowed_computers">Povolené počítače</string>
     <string name="copy_unnamed_computer">Nepojmenovaný počítač</string>
     <string name="copy_cant_check_connected">Tato televize neříká, kdo je připojen.</string>
     <string name="copy_cant_check_allowed">Tato televize neuvádí své povolené počítače.</string>
     <string name="copy_nobody_allowed">Žádný počítač není povolen. Další, který se připojí, musí být povolen v televizi.</string>
     <string name="copy_access_foot_link">Televize neříká, který povolený počítač stojí za jakým připojením. Pokud adresu nepoznáváte, odeberte veškerý ostatní přístup.</string>
-    <string name="copy_access_foot_all">Android neumí odebrat jediný počítač samostatně: tímto se odeberou všechny a pak znovu povolíte Tellyscope.</string>
+    <string name="copy_access_foot_all">Android neumí odebrat jediný počítač samostatně: tímto se odeberou všechny a pak znovu povolíte Cathode.</string>
     <string name="copy_never_seen">Nikdy neviděn</string>
     <string name="copy_last_seen_just_now">Naposledy viděn právě teď</string>
     <string name="copy_last_seen_today">Naposledy viděn dnes, %1$s</string>
@@ -787,7 +787,7 @@
     <string name="copy_remove_title">Odebrat veškerý ostatní přístup</string>
     <string name="copy_confirm_title">Odebrat veškerý ostatní přístup?</string>
     <string name="copy_confirm_text">Každý počítač, který tato televize povolila, ztratí přístup, včetně vašich vlastních: budou se muset znovu povolit.</string>
-    <string name="copy_confirm_remote">Tellyscope se okamžitě připojí znovu. Mějte po ruce ovladač televize: televize vás požádá o povolení tohoto telefonu.</string>
+    <string name="copy_confirm_remote">Cathode se okamžitě připojí znovu. Mějte po ruce ovladač televize: televize vás požádá o povolení tohoto telefonu.</string>
     <string name="copy_confirm_button">Odebrat přístup</string>
     <string name="copy_cancel">Zrušit</string>
     <string name="copy_revoking">Odebírání přístupu…</string>
@@ -803,25 +803,25 @@
     <string name="copy_ask_again">Požádat televizi znovu</string>
     <string name="copy_checking">Kontrola televize…</string>
     <string name="copy_done_title">Přístup má jen tento telefon</string>
-    <string name="copy_done_text">Tellyscope televizi znovu zkontroloval: tento telefon je jediný povolený počítač a nic jiného není připojeno.</string>
+    <string name="copy_done_text">Cathode televizi znovu zkontroloval: tento telefon je jediný povolený počítač a nic jiného není připojeno.</string>
     <string name="copy_trust_warning">Povolujte jen počítače a aplikace, kterým důvěřujete. Cokoli povolíte, může instalovat aplikace, číst soubory a ovládat televizi.</string>
     <string name="copy_back_to">Zpět na %1$s</string>
     <string name="copy_still_title">Jiný počítač je stále připojen</string>
-    <string name="copy_still_text">Tellyscope stále vidí %1$s na %2$s. Mohl se okamžitě připojit znovu. Vypněte ho nebo odpojte od sítě a zkuste to znovu.</string>
-    <string name="copy_still_open_text">Tellyscope stále vidí %1$s na %2$s. Jeho přístup je pryč, ale televize drží spojení otevřené, dokud neskončí. Ukončíte ho restartem televize.</string>
+    <string name="copy_still_text">Cathode stále vidí %1$s na %2$s. Mohl se okamžitě připojit znovu. Vypněte ho nebo odpojte od sítě a zkuste to znovu.</string>
+    <string name="copy_still_open_text">Cathode stále vidí %1$s na %2$s. Jeho přístup je pryč, ale televize drží spojení otevřené, dokud neskončí. Ukončíte ho restartem televize.</string>
     <string name="copy_check_again">Zkontrolovat znovu</string>
     <string name="copy_restart_tv">Restartovat televizi</string>
     <string name="copy_restarting_to_check">Restartování televize…</string>
     <string name="copy_connection_from">připojení z %1$s</string>
     <string name="copy_unconfirmed_title">Zrušeno v televizi</string>
-    <string name="copy_unconfirmed_text">Tellyscope nemůže zkontrolovat seznam v této televizi. Potvrďte to v nabídce Pro vývojáře.</string>
+    <string name="copy_unconfirmed_text">Cathode nemůže zkontrolovat seznam v této televizi. Potvrďte to v nabídce Pro vývojáře.</string>
     <string name="copy_done">Hotovo</string>
-    <string name="copy_manual_intro">Tato televize požadavek Tellyscope nepřijala, takže jsou to dva kroky v televizi. Poté bude moci ADB používat jen tento telefon; vaše vlastní počítače se budou muset znovu povolit.</string>
+    <string name="copy_manual_intro">Tato televize požadavek Cathode nepřijala, takže jsou to dva kroky v televizi. Poté bude moci ADB používat jen tento telefon; vaše vlastní počítače se budou muset znovu povolit.</string>
     <string name="copy_manual_step_1">Otevřete v televizi nabídku Pro vývojáře</string>
-    <string name="copy_manual_step_1_text">Tellyscope je otevře za vás. Pokud se v televizi nic nestane, přejděte na Nastavení → Předvolby zařízení → Pro vývojáře.</string>
+    <string name="copy_manual_step_1_text">Cathode je otevře za vás. Pokud se v televizi nic nestane, přejděte na Nastavení → Předvolby zařízení → Pro vývojáře.</string>
     <string name="copy_open_on_tv">Otevřít v televizi</string>
     <string name="copy_manual_step_2">Zvolte „Zrušit autorizace ladění přes USB“</string>
-    <string name="copy_manual_step_2_text">Poté se vraťte sem a Tellyscope požádá televizi o nové povolení tohoto telefonu.</string>
+    <string name="copy_manual_step_2_text">Poté se vraťte sem a Cathode požádá televizi o nové povolení tohoto telefonu.</string>
     <string name="copy_manual_done">Zrušil jsem to</string>
     <string name="copy_dev_options_failed">Nabídku Pro vývojáře se v televizi nepodařilo otevřít. Přejděte na Nastavení → Předvolby zařízení → Pro vývojáře.</string>
 
@@ -876,7 +876,7 @@
     <string name="data_protected_tv_inputs_remote">ovladač nebo vstupy HDMI by mohly přestat fungovat</string>
     <string name="data_protected_setup_wizard">televize by se bez toho mohla při restartu zaseknout</string>
     <string name="data_protected_updates">televize přes to získává aktualizace</string>
-    <string name="data_protected_unknown_home">tato televize neuvedla, která aplikace je její domovská obrazovka, proto Tellyscope nic nezmění</string>
+    <string name="data_protected_unknown_home">tato televize neuvedla, která aplikace je její domovská obrazovka, proto Cathode nic nezmění</string>
     <string name="data_protected_came_with_tv">byla součástí televize, takže ji lze jen zakázat</string>
     <string name="data_protected_disabled_by_tv">televize ji zakázala sama, takže ji odtud nelze povolit</string>
 
@@ -924,7 +924,7 @@
 
     <string name="data_lists_not_https">adresa musí začínat https://</string>
     <string name="data_lists_unreachable">k této adrese se nepodařilo připojit. Zkontrolujte ji a připojení telefonu k internetu</string>
-    <string name="data_lists_not_a_list">tento zdroj není seznam Tellyscope</string>
+    <string name="data_lists_not_a_list">tento zdroj není seznam Cathode</string>
 
     <string name="data_app_names_system">Systém Android</string>
 
@@ -1042,13 +1042,13 @@
     <string name="lists_intro_ticked">Tyto aplikace budou zakázány. Zrušte zaškrtnutí těch, které používáte.</string>
     <string name="lists_intro_unticked">Nic není zaškrtnuto: zaškrtněte jen aplikace, o nichž víte, že je nepoužíváte.</string>
     <string name="lists_intro_undo">Nic se nemaže a Historie umí každou znovu povolit.</string>
-    <string name="lists_custom_source">Tento seznam pochází z %1$s, ne z tellyscope-devices.</string>
+    <string name="lists_custom_source">Tento seznam pochází z %1$s, ne z Cathode-devices.</string>
     <string name="lists_all_needed">Každá ponechaná aplikace je taková, kterou televize potřebuje.</string>
     <string name="lists_all_off">Nic ze seznamu tu už není zapnuté.</string>
     <string name="lists_optional">nepovinné: zaškrtněte, pokud ji nepoužíváte</string>
     <string name="lists_group_count">%1$d z %2$d</string>
     <string name="lists_help_add_title">Není v seznamu? Pomozte přidat tuto televizi</string>
-    <string name="lists_help_add_text">Pošlete její model a původní aplikace do cleanyourtv, odkud seznamy Tellyscope pocházejí. Text nejprve uvidíte.</string>
+    <string name="lists_help_add_text">Pošlete její model a původní aplikace do cleanyourtv, odkud seznamy Cathode pocházejí. Text nejprve uvidíte.</string>
     <string name="lists_help_add_button">Pomoci přidat tuto televizi</string>
     <string name="lists_not_this_tv">Není to tato televize?</string>
     <plurals name="lists_disable_apps_confirm">
@@ -1075,7 +1075,7 @@
     </plurals>
     <string name="lists_not_suggested">Nenavrhováno (%1$d)</string>
     <string name="lists_suggest_again">Znovu navrhovat</string>
-    <string name="lists_about_title">O aplikaci Tellyscope</string>
+    <string name="lists_about_title">O aplikaci Cathode</string>
     <string name="lists_about_version">Verze %1$s</string>
     <string name="lists_about_website">Web</string>
     <string name="lists_about_demo">Podívejte se na ukázku na YouTube</string>
@@ -1201,11 +1201,11 @@
     <string name="report_title_new_tv">Pomozte přidat tuto televizi</string>
     <string name="report_title_problem">Nahlásit problém</string>
     <string name="report_subtitle_new_tv">Otevře formulář „My TV“ projektu cleanyourtv na GitHubu</string>
-    <string name="report_subtitle_problem">Otevře issue na GitHubu Tellyscope</string>
+    <string name="report_subtitle_problem">Otevře issue na GitHubu Cathode</string>
     <string name="report_close">Zavřít</string>
     <string name="report_note_own_account">Odesíláte ho z vlastního účtu GitHub.</string>
     <string name="report_note_rest">Co se nevejde do odkazu, můžete po odeslání doplnit v komentáři.</string>
-    <string name="report_note_nothing_sent">Tellyscope sám nic neodesílá.</string>
+    <string name="report_note_nothing_sent">Cathode sám nic neodesílá.</string>
     <string name="report_open_github">Otevřít GitHub</string>
     <string name="report_reading_tv">Načítání televize…</string>
     <string name="report_no_tv">Není připojena žádná televize</string>
@@ -1227,7 +1227,7 @@
     <string name="report_add_rest_subtitle">Jako komentář k vašemu nejnovějšímu issue v %1$s</string>
     <string name="report_add_rest_note">Otevře vaše nejnovější issue v %1$s. Pokud to není to správné, vyberte své ze seznamu tam.</string>
     <string name="report_copy_and_open">Zkopírovat a otevřít vaše issue</string>
-    <string name="report_add_rest_text">Toto je komentář. GitHub neumí vyplnit komentář z odkazu, proto ho Tellyscope zkopíruje a otevře vaše issue: klepněte tam na pole komentáře a vložte ho.</string>
+    <string name="report_add_rest_text">Toto je komentář. GitHub neumí vyplnit komentář z odkazu, proto ho Cathode zkopíruje a otevře vaše issue: klepněte tam na pole komentáře a vložte ho.</string>
     <string name="report_posted_title">Odesláno? Doplňte zbytek jako komentář</string>
     <plurals name="report_posted_apps_cut">
         <item quantity="one">%1$d aplikace se do odkazu nevešla. Její doplnění pomůže cleanyourtv sestavit úplný seznam.</item>
@@ -1260,16 +1260,16 @@
     <string name="device_disable_title">Zakázat %1$s?</string>
     <string name="device_cancel">Zrušit</string>
     <string name="device_restore_title">Obnovit vše?</string>
-    <string name="device_restore_text">Tato televize se vrátí do stavu před první změnou Tellyscope:</string>
+    <string name="device_restore_text">Tato televize se vrátí do stavu před první změnou Cathode:</string>
     <string name="device_restore_button">Obnovit</string>
     <string name="device_rename_title">Přejmenovat tuto televizi</string>
     <string name="device_rename_text">Název vidí jen tento telefon. V televizi se nic nezmění.</string>
     <string name="device_save">Uložit</string>
     <string name="device_forget_title">Zapomenout %1$s?</string>
-    <string name="device_forget_text">Tellyscope se k ní přestane znovu připojovat a odebere ji z tohoto telefonu. V televizi se nic nezmění. Můžete ji znovu přidat vyhledáním.</string>
+    <string name="device_forget_text">Cathode se k ní přestane znovu připojovat a odebere ji z tohoto telefonu. V televizi se nic nezmění. Můžete ji znovu přidat vyhledáním.</string>
     <string name="device_forget">Zapomenout</string>
     <string name="device_not_allowed_title">Televize tento telefon nepovolila</string>
-    <string name="device_not_allowed_text">Její přístup k ladění byl vypnut, zrušen nebo odepřen. Tellyscope přestal žádat, aby televize nebyla zahlcena výzvami.</string>
+    <string name="device_not_allowed_text">Její přístup k ladění byl vypnut, zrušen nebo odepřen. Cathode přestal žádat, aby televize nebyla zahlcena výzvami.</string>
     <string name="device_connect_again">Připojit znovu</string>
     <string name="device_not_allowed_hint">Poté v televizi stiskněte Povolit a zaškrtněte „Vždy povolit z tohoto počítače“.</string>
     <string name="device_offline">Offline</string>
@@ -1323,7 +1323,7 @@
     <string name="guide_done">Hotovo</string>
     <string name="guide_tip_same_wifi">Mějte telefon a televizi ve stejné Wi-Fi. Hostovské sítě často zařízení od sebe oddělují.</string>
     <string name="guide_tip_debugging_off">Ladění se samo vypnulo? Některé televize ho po restartu vynulují. Zapněte ho znovu a tato obrazovka televizi opět najde.</string>
-    <string name="guide_tip_vega">Po 7 stiscích chybí nabídka Pro vývojáře? Novější Fire TV běží na Vega OS, což není Android, a Tellyscope se k nim nedostane.</string>
+    <string name="guide_tip_vega">Po 7 stiscích chybí nabídka Pro vývojáře? Novější Fire TV běží na Vega OS, což není Android, a Cathode se k nim nedostane.</string>
     <string name="guide_tip_by_ip">Pořád nic? Přidejte televizi podle její IP adresy z nastavení sítě televize.</string>
     <string name="guide_help_title">Nemůžete najít svou televizi?</string>
     <string name="guide_add_by_ip">Přidat podle IP adresy</string>
@@ -1418,13 +1418,13 @@
     <string name="settings_title">Nastavení</string>
     <string name="settings_back_to_tv">Zpět na stránku televize</string>
     <string name="settings_check_updates">Kontrolovat aktualizace</string>
-    <string name="settings_check_updates_alpha">V alfa sestaveních se každých 5 minut zeptá GitHubu, zda nevyšel novější Tellyscope. Nic se nestahuje.</string>
-    <string name="settings_check_updates_release">Každých 30 minut se zeptá GitHubu, zda nevyšel novější Tellyscope. Nic se nestahuje.</string>
+    <string name="settings_check_updates_alpha">V alfa sestaveních se každých 5 minut zeptá GitHubu, zda nevyšel novější Cathode. Nic se nestahuje.</string>
+    <string name="settings_check_updates_release">Každých 30 minut se zeptá GitHubu, zda nevyšel novější Cathode. Nic se nestahuje.</string>
     <string name="settings_key_haptics">Vibrovat při stisku klávesy</string>
     <string name="settings_key_haptics_text">Krátké zavibrování při každém stisku tlačítka na Ovladači.</string>
     <string name="settings_report">Nahlásit problém</string>
-    <string name="settings_report_text">Otevře issue na GitHubu Tellyscope. Text nejprve uvidíte.</string>
-    <string name="settings_share_hint">Pošlete někomu odkaz na Tellyscope v Obchodě Play.</string>
+    <string name="settings_report_text">Otevře issue na GitHubu Cathode. Text nejprve uvidíte.</string>
+    <string name="settings_share_hint">Pošlete někomu odkaz na Cathode v Obchodě Play.</string>
     <string name="settings_whats_new">Co je nového</string>
     <string name="settings_whats_new_text">Co se změnilo v této verzi a v předchozích.</string>
     <string name="whats_new_back">Zpět do Nastavení</string>
@@ -1432,20 +1432,20 @@
     <string name="whats_new_new">Nové</string>
     <string name="whats_new_improved">Vylepšeno</string>
     <string name="whats_new_fixed">Opraveno</string>
-    <string name="whats_new_update_out">Vyšel Tellyscope %1$s</string>
+    <string name="whats_new_update_out">Vyšel Cathode %1$s</string>
     <string name="whats_new_you_have">Máte %1$s.</string>
     <string name="whats_new_update">Aktualizovat</string>
     <string name="whats_new_not_installed">Nenainstalováno</string>
     <string name="whats_new_newer_failed">Novější verze se nepodařilo načíst.</string>
     <string name="settings_advanced">Seznamy pro úklid</string>
     <string name="settings_change">Změnit</string>
-    <string name="settings_change_text">Vložte složku raw přes HTTPS, která obsahuje index.json, např. raw.githubusercontent.com/&lt;vy&gt;/tellyscope-devices/main/</string>
+    <string name="settings_change_text">Vložte složku raw přes HTTPS, která obsahuje index.json, např. raw.githubusercontent.com/&lt;vy&gt;/Cathode-devices/main/</string>
     <string name="settings_own_lists_guide">Jak používat vlastní seznamy</string>
     <string name="settings_own_lists">Použít vlastní seznamy pro úklid</string>
     <string name="settings_lists_from">Seznamy z</string>
     <string name="settings_open_cleanyourtv">Otevřít cleanyourtv na GitHubu</string>
     <string name="settings_source_title">Odkud seznamy pocházejí</string>
-    <string name="settings_source_text">Chcete-li použít vlastní seznamy, vytvořte fork tellyscope-devices, upravte ho a vložte adresu složky, která obsahuje index.json, například https://raw.githubusercontent.com/vy/tellyscope-devices/main/. Chráněné aplikace zůstanou chráněné bez ohledu na to, co seznam říká.</string>
+    <string name="settings_source_text">Chcete-li použít vlastní seznamy, vytvořte fork Cathode-devices, upravte ho a vložte adresu složky, která obsahuje index.json, například https://raw.githubusercontent.com/vy/Cathode-devices/main/. Chráněné aplikace zůstanou chráněné bez ohledu na to, co seznam říká.</string>
     <string name="settings_checking">Kontrola…</string>
     <string name="settings_use_lists">Použít tyto seznamy</string>
     <string name="settings_reset">Obnovit výchozí</string>
@@ -1475,7 +1475,7 @@
     <string name="connect_check_restart">Některé televize po restartu ladění vypnou. Zapněte ho znovu.</string>
     <string name="connect_cant_reach">K televizi se nelze připojit</string>
     <string name="connect_off_wifi">Tento telefon není připojen k Wi-Fi. Připojte se ke stejné Wi-Fi jako televize a zkuste to znovu.</string>
-    <string name="connect_off_wifi_waiting">Tento telefon není připojen k Wi-Fi. Připojte se ke stejné Wi-Fi jako televize. Tellyscope pokračuje, jakmile budete v síti.</string>
+    <string name="connect_off_wifi_waiting">Tento telefon není připojen k Wi-Fi. Připojte se ke stejné Wi-Fi jako televize. Cathode pokračuje, jakmile budete v síti.</string>
     <string name="connect_waiting_wifi">Čekání na Wi-Fi…</string>
     <string name="connect_tv_silent">Tento telefon je připojen k Wi-Fi, ale televize neodpověděla.</string>
     <string name="connect_check_on">Je televize zapnutá? Některé televize při uspání odpadnou z Wi-Fi.</string>
@@ -1538,7 +1538,7 @@
     <string name="scan_back">Zpět</string>
     <string name="scan_title">Přidejte svou televizi</string>
     <string name="scan_no_lan">Nejste připojeni k Wi-Fi, takže se zobrazí jen televize, které se samy ohlásí. Připojte se k Wi-Fi své televize.</string>
-    <string name="scan_vpn">Je zapnutá VPN, takže Tellyscope nemůže prohledat vaši Wi-Fi. Televize, které se samy ohlásí, se stále zobrazí. Přidejte televizi podle IP adresy, nebo ve své aplikaci VPN povolte přístup k místní síti.</string>
+    <string name="scan_vpn">Je zapnutá VPN, takže Cathode nemůže prohledat vaši Wi-Fi. Televize, které se samy ohlásí, se stále zobrazí. Přidejte televizi podle IP adresy, nebo ve své aplikaci VPN povolte přístup k místní síti.</string>
     <string name="scan_same_wifi">Mějte telefon a televizi ve stejné Wi-Fi.</string>
     <string name="scan_add_by_ip">Přidat podle IP adresy</string>
     <string name="scan_cant_find">Nemůžete najít svou televizi?</string>
@@ -1550,10 +1550,10 @@
     <string name="scan_continue">Pokračovat</string>
     <string name="scan_looking_first">Hledání vaší televize…</string>
     <string name="scan_looking_more">Hledání dalších televizí…</string>
-    <string name="scan_none_yet">Zatím žádná televize. Tellyscope za chvíli hledá znovu.</string>
+    <string name="scan_none_yet">Zatím žádná televize. Cathode za chvíli hledá znovu.</string>
     <string name="scan_again">Hledat znovu</string>
     <string name="scan_off_wifi_title">Tento telefon není připojen k Wi-Fi</string>
-    <string name="scan_off_wifi_text">Připojte se ke stejné Wi-Fi jako vaše televize. Tellyscope ji začne hledat znovu, jakmile budete v síti.</string>
+    <string name="scan_off_wifi_text">Připojte se ke stejné Wi-Fi jako vaše televize. Cathode ji začne hledat znovu, jakmile budete v síti.</string>
     <string name="scan_open_wifi">Otevřít nastavení Wi-Fi</string>
     <string name="scan_ip_hint">Najdete ji v televizi v Nastavení → Síť → vaše Wi-Fi.</string>
     <string name="scan_subnet">Vaše Wi-Fi: %1$s</string>
@@ -1612,13 +1612,13 @@
 
     <!-- Nearby devices permission (also shown on the welcome screen) -->
     <string name="permission_title">Najděte televize ve své Wi-Fi</string>
-    <string name="permission_local_network_text">Android se zeptá, než aplikace začne komunikovat s dalšími zařízeními ve vaší Wi-Fi. Tellyscope se připojuje jen k televizím, které vyberete.</string>
-    <string name="permission_denied">Bez toho Tellyscope žádnou televizi nevidí. V Nastavení otevřete Oprávnění → Zařízení v okolí a vyberte Povolit.</string>
+    <string name="permission_local_network_text">Android se zeptá, než aplikace začne komunikovat s dalšími zařízeními ve vaší Wi-Fi. Cathode se připojuje jen k televizím, které vyberete.</string>
+    <string name="permission_denied">Bez toho Cathode žádnou televizi nevidí. V Nastavení otevřete Oprávnění → Zařízení v okolí a vyberte Povolit.</string>
     <string name="permission_open_settings">Otevřít Nastavení</string>
     <string name="permission_ask_again">Zeptat se znovu</string>
 
     <!-- Update dialog -->
-    <string name="update_title">🎉 Vyšel Tellyscope %1$s</string>
+    <string name="update_title">🎉 Vyšel Cathode %1$s</string>
     <string name="update_no_notes">Žádné poznámky k vydání.</string>
     <string name="update_more_notes">…a další na GitHubu</string>
     <string name="update_download">Stáhnout APK</string>
@@ -1627,10 +1627,10 @@
 
     <!-- Welcome -->
     <string name="welcome_skip">Přeskočit</string>
-    <string name="welcome_title">Vítejte v Tellyscope</string>
+    <string name="welcome_title">Vítejte v Cathode</string>
     <string name="welcome_text">Podívejte se, co běží na vašem Android TV, a zakažte aplikace, které nepotřebujete. Vše z telefonu, přes Wi-Fi.</string>
     <string name="welcome_step_1">Zapněte v televizi ladění. Další obrazovka ukáže, jak na to u vaší značky.</string>
-    <string name="welcome_step_2">Tellyscope najde televizi ve vaší Wi-Fi.</string>
+    <string name="welcome_step_2">Cathode najde televizi ve vaší Wi-Fi.</string>
     <string name="welcome_step_3">Zadejte kód, který televize zobrazí, nebo vyberte Povolit, až se zeptá.</string>
     <string name="mirror_channel">Zrcadlení</string>
     <string name="mirror_note">Zrcadlení na %1$s</string>

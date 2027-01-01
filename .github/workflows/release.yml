@@ -134,7 +134,7 @@ jobs:
             git tag "$TAG" "$GITHUB_SHA"
             git push origin "$TAG"
           fi
-          APK="Tellyscope-$TAG.apk"
+          APK="Cathode-$TAG.apk"
           cp app/build/outputs/apk/github/release/app-github-release.apk "$APK"
           # The nearest tag before this commit, alpha or prod; a glob would find the tag just pushed.
           PREV=$(git describe --tags --abbrev=0 --match 'v*' "$GITHUB_SHA^" 2>/dev/null || true)
@@ -146,7 +146,7 @@ jobs:
             git log --no-merges --pretty='- %s (%h)' ${PREV:+"$PREV.."}HEAD
           } > notes.md
           gh release create "$TAG" "$APK" --prerelease --verify-tag \
-            --title "Tellyscope $TAG" --notes-file notes.md
+            --title "Cathode $TAG" --notes-file notes.md
 
   # Prod: a merge into main tags vX.Y.Z from versionName and publishes the
   # signed APK. release-check.yml has already made sure the version is new.
@@ -224,11 +224,11 @@ jobs:
             echo
             git log --no-merges --pretty='- %s (%h)' ${PREV:+"$PREV.."}HEAD
           } >> notes.md
-          APK="Tellyscope-$V.apk"
+          APK="Cathode-$V.apk"
           cp app/build/outputs/apk/github/release/app-github-release.apk "$APK"
           git tag "v$V"
           git push origin "v$V"
-          gh release create "v$V" "$APK" --title "Tellyscope $V" --notes-file notes.md --verify-tag
+          gh release create "v$V" "$APK" --title "Cathode $V" --notes-file notes.md --verify-tag
 
   # Play: the same tag built as the play flavor, an app bundle signed with the
   # release key, kept as an artifact of this run for upload to Play Console. Never
@@ -272,12 +272,12 @@ jobs:
       - name: Rename
         env:
           V: ${{ needs.prod.outputs.version }}
-        run: cp app/build/outputs/bundle/playRelease/app-play-release.aab "Tellyscope-$V-play.aab"
+        run: cp app/build/outputs/bundle/playRelease/app-play-release.aab "Cathode-$V-play.aab"
 
       - name: Keep as a run artifact
         uses: actions/upload-artifact@v7
         with:
-          name: Tellyscope-${{ needs.prod.outputs.version }}-play
-          path: Tellyscope-${{ needs.prod.outputs.version }}-play.aab
+          name: Cathode-${{ needs.prod.outputs.version }}-play
+          path: Cathode-${{ needs.prod.outputs.version }}-play.aab
           if-no-files-found: error
           retention-days: 90  # the most GitHub allows

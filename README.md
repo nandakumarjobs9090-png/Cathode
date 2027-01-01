@@ -5,8 +5,8 @@
 <h2 align="center">Your TV shipped with ads, bloat, and dead sponsor buttons.<br>Take it back in 30 seconds — from your phone.</h2>
 
 <p align="center">
-  <a href="https://github.com/nandakumarjobs9090-png/Cathode/releases/latest/download/Cathode-2.0.0.apk">
-    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_APK-Cathode_v2.0.0-FF5430?style=for-the-badge&logo=android&logoColor=white" alt="Download Cathode v2.0.0 APK" height="42">
+  <a href="https://github.com/nandakumarjobs9090-png/Cathode/releases/latest">
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_APK-Cathode_Latest-FF5430?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Cathode APK" height="42">
   </a>
   &nbsp;
   <a href="https://github.com/nandakumarjobs9090-png/Cathode/releases/latest">

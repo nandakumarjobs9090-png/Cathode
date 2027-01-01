@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="copy_button_stop">থামান</string>
     <string name="copy_button_disable">বন্ধ করুন</string>
@@ -31,7 +31,7 @@
 
     <string name="copy_keep_warning">এই টিভির তালিকা অনুযায়ী এটি রাখা উচিত।</string>
 
-    <string name="copy_list_source_default">তালিকা tellyscope-devices থেকে, cleanyourtv থেকে তৈরি</string>
+    <string name="copy_list_source_default">তালিকা Cathode-devices থেকে, cleanyourtv থেকে তৈরি</string>
     <string name="copy_list_source_custom">তালিকা %1$s থেকে</string>
 
     <string name="copy_home_screen">হোম স্ক্রিন</string>
@@ -47,14 +47,14 @@
     <string name="copy_home_settings">হোম স্ক্রিন সেটিংস</string>
     <string name="copy_make_home_title">%1$s-কে হোম স্ক্রিন করবেন?</string>
 
-    <string name="copy_explain_replace_opens">হোম %1$s খোলে। টিভি যাতে নিজে থেকে আগেরটিতে ফিরে না যায়, সেজন্য Tellyscope টিভির বিল্ট-ইন লঞ্চার %2$s বন্ধ করে।</string>
+    <string name="copy_explain_replace_opens">হোম %1$s খোলে। টিভি যাতে নিজে থেকে আগেরটিতে ফিরে না যায়, সেজন্য Cathode টিভির বিল্ট-ইন লঞ্চার %2$s বন্ধ করে।</string>
     <string name="copy_explain_replace_only">এটিই একমাত্র লঞ্চার যা এটি কখনো বন্ধ করে। আপনার যোগ করা লঞ্চারগুলো চালু থাকে, তাই আপনি যেকোনো সময় সেগুলোর মধ্যে বদলাতে পারবেন।</string>
     <string name="copy_explain_replace_undo">ইতিহাস-এ পূর্বাবস্থায় ফেরালে %1$s আবার চালু হয়।</string>
     <string name="copy_google_features">Google TV-এর কিছু ফিচার, যেমন অ্যাপ সারি ও Live ট্যাব, %1$s-এর অংশ এবং এর সাথেই চলে যায়।</string>
     <string name="copy_next_service">এরপর, আপনি এর অ্যাক্সেসিবিলিটি সার্ভিস চালু করবেন কি না তা বেছে নেবেন।</string>
 
-    <string name="copy_explain_leave_turns_on">Tellyscope %1$s আবার চালু করে এবং হোম চাপলে এটি খোলার ব্যবস্থা করে।</string>
-    <string name="copy_explain_leave_makes">Tellyscope হোম চাপলে %1$s খোলার ব্যবস্থা করে।</string>
+    <string name="copy_explain_leave_turns_on">Cathode %1$s আবার চালু করে এবং হোম চাপলে এটি খোলার ব্যবস্থা করে।</string>
+    <string name="copy_explain_leave_makes">Cathode হোম চাপলে %1$s খোলার ব্যবস্থা করে।</string>
     <string name="copy_explain_leave_service">এটি %1$s-এর অ্যাক্সেসিবিলিটি সার্ভিসও বন্ধ করে, নইলে সেটি সঙ্গে সঙ্গে হোম ফিরিয়ে নিত।</string>
     <string name="copy_explain_leave_stays">%1$s ইনস্টল ও চালু থাকে, তাই আপনি যেকোনো সময় এটিকে আবার হোম করতে পারবেন।</string>
     <string name="copy_explain_leave_undo">ইতিহাস-এ পূর্বাবস্থায় ফেরালে %1$s আবার হোম হয়।</string>
@@ -83,7 +83,7 @@
     <string name="copy_choose_one">একটি বেছে নিন</string>
     <string name="copy_install_one">ইনস্টল করুন</string>
     <string name="copy_choose_home">একটি হোম স্ক্রিন বেছে নিন</string>
-    <string name="copy_choose_home_text">এগুলোর প্রতিটিই টিভির হোম স্ক্রিনের জায়গা নেয়। Tellyscope টিভিতে Play Store-এ এটি খোলে; আপনি রিমোট দিয়ে এটি ইনস্টল করবেন।</string>
+    <string name="copy_choose_home_text">এগুলোর প্রতিটিই টিভির হোম স্ক্রিনের জায়গা নেয়। Cathode টিভিতে Play Store-এ এটি খোলে; আপনি রিমোট দিয়ে এটি ইনস্টল করবেন।</string>
     <string name="copy_can_download">কিছু সরাসরি ডাউনলোডও করা যায়।</string>
     <string name="copy_no_launcher_list">হোম স্ক্রিনের তালিকা লোড করা যায়নি। ফোনের ইন্টারনেট যাচাই করে আবার চেষ্টা করুন।</string>
     <string name="copy_recommended">সম্পাদকের পছন্দ</string>
@@ -96,16 +96,16 @@
     <string name="copy_uses_service">অ্যাক্সেসিবিলিটি সার্ভিস ব্যবহার করে</string>
     <string name="copy_no_service">ওপেন সোর্স · কোনো অ্যাক্সেসিবিলিটি সার্ভিস নেই</string>
     <string name="copy_other_launcher">অন্য কোনো লঞ্চার চান? আপনার টিভির Play Store থেকে এটি ইনস্টল করুন, তারপর এখানে ফিরে আসুন। এটি \"%1$s\" অংশে দেখা যাবে।</string>
-    <string name="copy_not_affiliated">Tellyscope এই লঞ্চারগুলো বা এদের ডেভেলপারদের কারও সাথে যুক্ত নয়।</string>
+    <string name="copy_not_affiliated">Cathode এই লঞ্চারগুলো বা এদের ডেভেলপারদের কারও সাথে যুক্ত নয়।</string>
     <string name="copy_get_from_store">Play Store থেকে নিন</string>
     <string name="copy_store_recommended">Play Store থেকে নেওয়াই ভালো: অ্যাপটি নিজে থেকেই আপডেট হয়</string>
     <string name="copy_download_directly">সরাসরি ডাউনলোড করুন</string>
     <string name="copy_install_home">একটি হোম স্ক্রিন ইনস্টল করুন</string>
     <string name="copy_install_it">আপনার টিভিতে এটি ইনস্টল করুন</string>
-    <string name="copy_install_it_text">টিভিতে Play Store-এ %1$s-এর পেজ খোলা আছে। রিমোট দিয়ে ইনস্টল বোতামটি বেছে নিন। ইনস্টল হয়ে গেলে Tellyscope নিজে থেকেই এগিয়ে যাবে।</string>
+    <string name="copy_install_it_text">টিভিতে Play Store-এ %1$s-এর পেজ খোলা আছে। রিমোট দিয়ে ইনস্টল বোতামটি বেছে নিন। ইনস্টল হয়ে গেলে Cathode নিজে থেকেই এগিয়ে যাবে।</string>
     <string name="copy_store_on">%1$s-এ Play Store</string>
     <string name="copy_waiting_install">ইনস্টলের অপেক্ষায়…</string>
-    <string name="copy_downloads_take">ডাউনলোডে এক মিনিট লাগতে পারে। Tellyscope ডাউনলোডটি দেখতে পায় না, শুধু কখন শেষ হয় তা জানে।</string>
+    <string name="copy_downloads_take">ডাউনলোডে এক মিনিট লাগতে পারে। Cathode ডাউনলোডটি দেখতে পায় না, শুধু কখন শেষ হয় তা জানে।</string>
     <string name="copy_open_store_again">আবার Play Store খুলুন</string>
     <string name="copy_make_it_home">এটিকে হোম স্ক্রিন করবেন?</string>
     <string name="copy_is_installed">%1$s ইনস্টল করা হয়েছে।</string>
@@ -113,22 +113,22 @@
     <string name="copy_launcher_installed">%1$s ইনস্টল করা হয়েছে। এটি বেছে নিতে রিমোটের হোম চাপুন।</string>
     <string name="copy_launcher_is_home">%1$s ইতিমধ্যেই আপনার হোম স্ক্রিন।</string>
     <string name="copy_no_store">Play Store খোলেনি</string>
-    <string name="copy_no_store_text">%1$s Tellyscope-এর জন্য Play Store খোলেনি। টিভিতে নিজে Play Store খুলে %2$s খুঁজুন। Tellyscope নজর রাখছে এবং ইনস্টল হয়ে গেলে এগিয়ে যাবে।</string>
+    <string name="copy_no_store_text">%1$s Cathode-এর জন্য Play Store খোলেনি। টিভিতে নিজে Play Store খুলে %2$s খুঁজুন। Cathode নজর রাখছে এবং ইনস্টল হয়ে গেলে এগিয়ে যাবে।</string>
     <string name="copy_choose_another">অন্য একটি বেছে নিন</string>
     <string name="copy_not_installed">%1$s ইনস্টল করা নেই</string>
     <string name="copy_wasnt_installed">%1$s ইনস্টল হয়নি</string>
     <string name="copy_not_installed_text">ইনস্টল হওয়ার আগেই টিভিতে Play Store বন্ধ হয়ে গেছে। Store যদি জানিয়ে থাকে যে এটি এই টিভির জন্য উপলভ্য নয়, তাহলে অন্য একটি লঞ্চার বেছে নিন।</string>
 
     <string name="copy_install_launcher">%1$s ইনস্টল করুন</string>
-    <string name="copy_fire_install_text">বিজ্ঞাপনহীন একটি হোম স্ক্রিন। Tellyscope আপনার হয়ে টিভিতে এটি ইনস্টল করে; টিভিতে আপনার কিছুই করতে হবে না।</string>
-    <string name="copy_fire_pick_text">বিজ্ঞাপনহীন একটি হোম স্ক্রিন। আপনার ব্রাউজারে এটি ডাউনলোড করুন, তারপর এখানে ফাইলটি বেছে নিন। Tellyscope টিভিতে এটি ইনস্টল করে।</string>
-    <string name="copy_downloads_from">Tellyscope ডেভেলপারের নিজস্ব রিলিজ পেজ থেকে %1$s ডাউনলোড করে:</string>
+    <string name="copy_fire_install_text">বিজ্ঞাপনহীন একটি হোম স্ক্রিন। Cathode আপনার হয়ে টিভিতে এটি ইনস্টল করে; টিভিতে আপনার কিছুই করতে হবে না।</string>
+    <string name="copy_fire_pick_text">বিজ্ঞাপনহীন একটি হোম স্ক্রিন। আপনার ব্রাউজারে এটি ডাউনলোড করুন, তারপর এখানে ফাইলটি বেছে নিন। Cathode টিভিতে এটি ইনস্টল করে।</string>
+    <string name="copy_downloads_from">Cathode ডেভেলপারের নিজস্ব রিলিজ পেজ থেকে %1$s ডাউনলোড করে:</string>
     <string name="copy_release">রিলিজ %1$s · %2$s</string>
     <string name="copy_where_from">এটি কোথা থেকে আসে</string>
-    <string name="copy_signed_check">টিভিতে ইনস্টল করার আগে Tellyscope যাচাই করে যে এতে %1$s-এর ডেভেলপারের সিগনেচার আছে। Tellyscope %1$s-এর সাথে যুক্ত নয়।</string>
+    <string name="copy_signed_check">টিভিতে ইনস্টল করার আগে Cathode যাচাই করে যে এতে %1$s-এর ডেভেলপারের সিগনেচার আছে। Cathode %1$s-এর সাথে যুক্ত নয়।</string>
     <string name="copy_download_and_install">ডাউনলোড ও ইনস্টল করুন</string>
     <string name="copy_download_directly_title">%1$s সরাসরি ডাউনলোড করবেন?</string>
-    <string name="copy_direct_check">Tellyscope যাচাই করে যে অ্যাপটিতে ডেভেলপারের সিগনেচার আছে। এটি ক্ষতিকর কোডের জন্য অ্যাপটি স্ক্যান করে না, এবং অ্যাপটি নিজে থেকে আপডেট হবে না।</string>
+    <string name="copy_direct_check">Cathode যাচাই করে যে অ্যাপটিতে ডেভেলপারের সিগনেচার আছে। এটি ক্ষতিকর কোডের জন্য অ্যাপটি স্ক্যান করে না, এবং অ্যাপটি নিজে থেকে আপডেট হবে না।</string>
     <string name="copy_store_safer">Play Store থেকে নেওয়া বেশি নিরাপদ এবং এতে অ্যাপটি আপডেট থাকে।</string>
     <string name="copy_download_anyway">তবুও ডাউনলোড করুন</string>
     <string name="copy_store_instead">এর বদলে টিভির Play Store থেকে নিন।</string>
@@ -150,10 +150,10 @@
     <string name="copy_keep_downloading">ডাউনলোড চালিয়ে যান</string>
     <string name="copy_installing_on">%1$s-এ ইনস্টল হচ্ছে…</string>
     <string name="copy_wrong_apk">এই ডাউনলোডটি %1$s নয়</string>
-    <string name="copy_wrong_apk_text">GitHub-এর ফাইলটি %1$s-এর প্যাকেজের নাম বা এর ডেভেলপারের সিগনেচারের সাথে মেলেনি, তাই Tellyscope টিভিতে কিছুই ইনস্টল করেনি।</string>
+    <string name="copy_wrong_apk_text">GitHub-এর ফাইলটি %1$s-এর প্যাকেজের নাম বা এর ডেভেলপারের সিগনেচারের সাথে মেলেনি, তাই Cathode টিভিতে কিছুই ইনস্টল করেনি।</string>
     <string name="copy_wrong_apk_file">এই ফাইলটি %1$s নয়</string>
-    <string name="copy_wrong_apk_file_text">এটি %1$s-এর প্যাকেজের নাম বা এর ডেভেলপারের সিগনেচারের সাথে মেলেনি, তাই Tellyscope টিভিতে কিছুই ইনস্টল করেনি।</string>
-    <string name="copy_cant_read_file">Tellyscope ফাইলটি পড়তে পারেনি। এটি আবার বেছে নিন, অথবা আবার ডাউনলোড করুন।</string>
+    <string name="copy_wrong_apk_file_text">এটি %1$s-এর প্যাকেজের নাম বা এর ডেভেলপারের সিগনেচারের সাথে মেলেনি, তাই Cathode টিভিতে কিছুই ইনস্টল করেনি।</string>
+    <string name="copy_cant_read_file">Cathode ফাইলটি পড়তে পারেনি। এটি আবার বেছে নিন, অথবা আবার ডাউনলোড করুন।</string>
     <string name="copy_cant_install">%1$s ইনস্টল করা যায়নি</string>
     <string name="copy_no_download">%1$s ডাউনলোড করা যায়নি</string>
     <string name="copy_no_download_offline">ফোন GitHub-এ পৌঁছাতে পারছে না। এর ইন্টারনেট যাচাই করে আবার চেষ্টা করুন।</string>
@@ -161,14 +161,14 @@
     <string name="copy_no_download_limited">GitHub কিছুক্ষণের জন্য আপনার নেটওয়ার্ক থেকে ডাউনলোড সীমিত করছে। পরে আবার চেষ্টা করুন, অথবা নিজে ডাউনলোড করুন।</string>
     <string name="copy_or_yourself">অথবা নিজে ডাউনলোড করুন</string>
     <string name="copy_yourself_page">আপনার ব্রাউজারে রিলিজ পেজ থেকে অ্যাপ ফাইলটি (.apk) ডাউনলোড করুন।</string>
-    <string name="copy_yourself_pick_file">ফিরে এসে %1$s বেছে নিন। ইনস্টল করার আগে Tellyscope যাচাই করে যে এটি %2$s।</string>
-    <string name="copy_yourself_pick">ফিরে এসে এটি বেছে নিন। ইনস্টল করার আগে Tellyscope যাচাই করে যে এটি %1$s।</string>
+    <string name="copy_yourself_pick_file">ফিরে এসে %1$s বেছে নিন। ইনস্টল করার আগে Cathode যাচাই করে যে এটি %2$s।</string>
+    <string name="copy_yourself_pick">ফিরে এসে এটি বেছে নিন। ইনস্টল করার আগে Cathode যাচাই করে যে এটি %1$s।</string>
     <string name="copy_latest_release">সর্বশেষ রিলিজ</string>
     <string name="copy_pick_downloaded">ডাউনলোড করা ফাইলটি বেছে নিন</string>
     <string name="copy_pick_another">অন্য ফাইল বেছে নিন</string>
     <string name="copy_try_download_again">আবার ডাউনলোডের চেষ্টা করুন</string>
     <string name="copy_unverified_title">লঞ্চার তালিকা যাচাই করা যায়নি</string>
-    <string name="copy_unverified_text">Tellyscope নিশ্চিত হতে পারেনি যে এটি তার প্রকাশিত তালিকা। গত কয়েক মিনিটে তালিকাটি বদলে থাকলে, পরে আবার চেষ্টা করুন। তালিকা ও এর স্বাক্ষরকারীকে বিশ্বাস করলেই কেবল এখন ইনস্টল করুন।</string>
+    <string name="copy_unverified_text">Cathode নিশ্চিত হতে পারেনি যে এটি তার প্রকাশিত তালিকা। গত কয়েক মিনিটে তালিকাটি বদলে থাকলে, পরে আবার চেষ্টা করুন। তালিকা ও এর স্বাক্ষরকারীকে বিশ্বাস করলেই কেবল এখন ইনস্টল করুন।</string>
     <string name="copy_unverified_list">তালিকা</string>
     <string name="copy_unverified_signer">স্বাক্ষরকারী (SHA-256)</string>
     <string name="copy_unverified_trust">আমি এই তালিকা ও এর স্বাক্ষরকারীকে বিশ্বাস করি</string>
@@ -221,11 +221,11 @@
     </plurals>
 
     <string name="copy_uninstall_title">%1$s আনইনস্টল করবেন?</string>
-    <string name="copy_uninstall_home_intro">%1$s আপনার হোম স্ক্রিন। এটি সরানোর আগে Tellyscope:</string>
+    <string name="copy_uninstall_home_intro">%1$s আপনার হোম স্ক্রিন। এটি সরানোর আগে Cathode:</string>
     <string name="copy_uninstall_home_back">1. %1$s-কে আবার হোম স্ক্রিন করে, বন্ধ থাকলে চালু করে।</string>
     <string name="copy_uninstall_home_service">2. %1$s-এর অ্যাক্সেসিবিলিটি সার্ভিস বন্ধ করে।</string>
     <string name="copy_uninstall_home_remove">%1$d. এতে সেভ করা সবকিছুসহ এটি আনইনস্টল করে। এটি পূর্বাবস্থায় ফেরানো যাবে না।</string>
-    <string name="copy_uninstall_home_fails">কোনো ধাপ ব্যর্থ হলে Tellyscope সেখানেই থামে, কোনটি তা জানায়, এবং আনইনস্টল করে না।</string>
+    <string name="copy_uninstall_home_fails">কোনো ধাপ ব্যর্থ হলে Cathode সেখানেই থামে, কোনটি তা জানায়, এবং আনইনস্টল করে না।</string>
 
     <string name="copy_system">সিস্টেম</string>
     <string name="copy_system_why">টিভির জন্য প্রয়োজনীয় · পরিবর্তন করা যাবে না</string>
@@ -240,7 +240,7 @@
     <string name="copy_reading_apps">টিভির অ্যাপ পড়া হচ্ছে…</string>
     <string name="copy_reading_apps_line">এতে কয়েক সেকেন্ড লাগে।</string>
     <string name="copy_tv_offline">টিভি অফলাইন</string>
-    <string name="copy_off_wifi_line">টিভির একই Wi-Fi-তে যুক্ত হন। আপনি যুক্ত হওয়ামাত্র Tellyscope আবার কানেক্ট করবে।</string>
+    <string name="copy_off_wifi_line">টিভির একই Wi-Fi-তে যুক্ত হন। আপনি যুক্ত হওয়ামাত্র Cathode আবার কানেক্ট করবে।</string>
     <string name="copy_running_offline">টিভি কানেক্টেড হলে চলমান অ্যাপ এখানে দেখাবে।</string>
     <string name="copy_apps_offline">টিভি কানেক্টেড হলে অ্যাপ এখানে দেখাবে।</string>
 
@@ -263,9 +263,9 @@
     <string name="copy_unreachable">টিভি সাড়া দেয়নি। টিভি চালু আছে এবং এই ফোনের মতো একই Wi-Fi-তে আছে কি না যাচাই করে আবার চেষ্টা করুন।</string>
     <string name="copy_pair_instead">টিভি এখনও এই ফোনকে ঢুকতে দেয়নি। টিভির কোড দিয়ে একবার পেয়ার করুন।</string>
     <string name="copy_logged_out">আপনাকে লগ আউট করা হয়েছে</string>
-    <string name="copy_logged_out_why">টিভি এই ফোনের অ্যাক্সেস সরিয়ে দিয়েছে। Tellyscope কানেকশন বিচ্ছিন্ন করে অনুরোধ পাঠানো থামিয়েছে, তাই আপনি আবার কানেক্ট না করা পর্যন্ত টিভিতে কিছু দেখাবে না।</string>
+    <string name="copy_logged_out_why">টিভি এই ফোনের অ্যাক্সেস সরিয়ে দিয়েছে। Cathode কানেকশন বিচ্ছিন্ন করে অনুরোধ পাঠানো থামিয়েছে, তাই আপনি আবার কানেক্ট না করা পর্যন্ত টিভিতে কিছু দেখাবে না।</string>
     <string name="copy_logged_out_cause_revoke">টিভিতে \"ইউএসবি ডিবাগিং অনুমতি প্রত্যাহার করুন\" বেছে নেওয়া হয়েছিল।</string>
-    <string name="copy_logged_out_cause_remove">অন্য কোনো ফোন থেকে, বা এই ফোনের অন্য কোনো Tellyscope বিল্ড থেকে \"অন্য সব অ্যাক্সেস সরান\" ব্যবহার করা হয়েছিল।</string>
+    <string name="copy_logged_out_cause_remove">অন্য কোনো ফোন থেকে, বা এই ফোনের অন্য কোনো Cathode বিল্ড থেকে \"অন্য সব অ্যাক্সেস সরান\" ব্যবহার করা হয়েছিল।</string>
     <string name="copy_logged_out_of">%1$s থেকে লগ আউট হয়েছে</string>
     <string name="copy_logged_out_just_now">এইমাত্র লগ আউট হয়েছে</string>
     <string name="copy_logged_out_today">আজ %1$s-এ লগ আউট হয়েছে</string>
@@ -296,7 +296,7 @@
     <string name="copy_install_kind_downgrade_versions">এটি টিভিতে থাকা ভার্সনের চেয়ে পুরোনো (এখানে %1$s, টিভিতে %2$s)। Android সাধারণত এটি করতে দেয় না, এবং পুরোনো ভার্সনে অ্যাপের সেভ করা ডেটা কাজ না-ও করতে পারে।</string>
     <string name="copy_install_kind_downgrade">এটি টিভিতে থাকা ভার্সনের চেয়ে পুরোনো। Android সাধারণত এটি করতে দেয় না, এবং পুরোনো ভার্সনে অ্যাপের সেভ করা ডেটা কাজ না-ও করতে পারে।</string>
     <string name="copy_allow_downgrade">তবুও পুরোনো ভার্সন ইনস্টল করুন</string>
-    <string name="copy_install_keep_open">শেষ না হওয়া পর্যন্ত Tellyscope খুলে রাখুন।</string>
+    <string name="copy_install_keep_open">শেষ না হওয়া পর্যন্ত Cathode খুলে রাখুন।</string>
     <string name="copy_installed_update">%1$s আপডেট করা হয়েছে।</string>
     <string name="copy_installed_reinstall">%1$s আবার ইনস্টল করা হয়েছে।</string>
     <string name="copy_installed_new">%1$s ইনস্টল করা হয়েছে।</string>
@@ -329,18 +329,18 @@
     <string name="copy_cancelled_send">বাতিল করা হয়েছে। টিভিতে কিছু রাখা হয়নি।</string>
     <string name="copy_cancelled_save">বাতিল করা হয়েছে। কিছু সেভ করা হয়নি।</string>
     <string name="copy_cant_read">আপনার ফোনে ফাইলটি পড়া যায়নি।</string>
-    <string name="copy_cant_undo">Tellyscope-এর এই ভার্সন ওই সেটিং পূর্বাবস্থায় ফেরাতে পারে না।</string>
+    <string name="copy_cant_undo">Cathode-এর এই ভার্সন ওই সেটিং পূর্বাবস্থায় ফেরাতে পারে না।</string>
     <string name="copy_files_lost">এই ফোল্ডারটি পড়া যায়নি। টিভি এখনও কানেক্টেড আছে কি না যাচাই করুন।</string>
 
     <string name="copy_key_refused">টিভি ওই বোতামটি নেয়নি।</string>
     <string name="copy_type_refused">টিভি লেখাটি নেয়নি। আগে টিভিতে একটি টেক্সট বক্স বেছে নিন, তারপর আবার পাঠান।</string>
     <string name="copy_remote_lost">টিভির সাথে সংযোগ হারিয়ে গেছে। টিভি এখনও চালু ও কানেক্টেড আছে কি না যাচাই করুন।</string>
-    <string name="copy_no_update_screen">এই টিভিতে এমন কোনো আপডেট স্ক্রিন নেই যা Tellyscope খুলতে পারে। টিভির সেটিংসে, সিস্টেম বা ডিভাইস সম্পর্কে অংশে দেখুন।</string>
+    <string name="copy_no_update_screen">এই টিভিতে এমন কোনো আপডেট স্ক্রিন নেই যা Cathode খুলতে পারে। টিভির সেটিংসে, সিস্টেম বা ডিভাইস সম্পর্কে অংশে দেখুন।</string>
     <string name="copy_updates_opened">টিভিতে আপডেট স্ক্রিন খোলা হয়েছে। আপডেট যাচাই করতে টিভির দিকে দেখুন।</string>
     <string name="copy_store_opened">টিভিতে %1$s খোলা হয়েছে।</string>
     <string name="copy_store_cant_open">টিভিতে %1$s খোলা যায়নি।</string>
     <string name="copy_fire_settings_opened">টিভিতে সেটিংস খোলা হয়েছে। My Fire TV (টিভিতে Device &amp; Software), তারপর About, তারপর Check for updates-এ যান।</string>
-    <string name="copy_no_fire_update_screen">Tellyscope এই টিভিতে সেটিংস খুলতে পারে না। টিভিতে Settings, তারপর My Fire TV (টিভিতে Device &amp; Software), তারপর About, তারপর Check for updates-এ যান।</string>
+    <string name="copy_no_fire_update_screen">Cathode এই টিভিতে সেটিংস খুলতে পারে না। টিভিতে Settings, তারপর My Fire TV (টিভিতে Device &amp; Software), তারপর About, তারপর Check for updates-এ যান।</string>
     <string name="copy_reboot_refused">টিভি রিস্টার্ট করতে রাজি হয়নি। এর নিজের রিমোট বা পাওয়ার বোতাম ব্যবহার করুন।</string>
     <string name="copy_reboot_ignored">টিভি রিস্টার্ট হয়নি। এর নিজের রিমোট বা পাওয়ার বোতাম ব্যবহার করুন।</string>
     <string name="copy_remote_offline_wake">আবার কানেক্ট হলে কাজ করবে</string>
@@ -350,7 +350,7 @@
     <string name="copy_screen_on">স্ক্রিন চালু</string>
     <string name="copy_screen_off_wake">জাগাতে যেকোনো বোতাম চাপুন</string>
     <string name="copy_screen_off_tip">টিভির ছবি বন্ধ করে। অ্যাপ কানেক্টেড থাকে; যেকোনো বোতাম চাপলে এটি জেগে ওঠে।</string>
-    <string name="copy_screen_off_refused">এই টিভি Tellyscope থেকে এর ছবি বন্ধ করতে পারে না।</string>
+    <string name="copy_screen_off_refused">এই টিভি Cathode থেকে এর ছবি বন্ধ করতে পারে না।</string>
     <string name="copy_screen_on_refused">টিভির ছবি আবার চালু হয়নি। আবার চেষ্টা করুন, বা টিভি রিস্টার্ট করুন।</string>
     <string name="copy_cant_type_empty">আগে কিছু লিখুন।</string>
     <plurals name="copy_cant_type_too_long">
@@ -363,9 +363,9 @@
 
     <string name="copy_remote_restart">টিভি রিস্টার্ট করুন</string>
     <string name="copy_reboot_title">টিভি রিস্টার্ট করবেন?</string>
-    <string name="copy_reboot_text">টিভি বন্ধ হয়ে আবার চালু হবে। টিভি ফিরে এলে Tellyscope নিজে থেকেই আবার কানেক্ট করবে, সাধারণত এক মিনিটের মধ্যে।</string>
+    <string name="copy_reboot_text">টিভি বন্ধ হয়ে আবার চালু হবে। টিভি ফিরে এলে Cathode নিজে থেকেই আবার কানেক্ট করবে, সাধারণত এক মিনিটের মধ্যে।</string>
     <string name="copy_restarting_title">রিস্টার্ট হচ্ছে…</string>
-    <string name="copy_restarting_text">টিভি রিস্টার্ট হচ্ছে। Tellyscope নিজে থেকেই আবার কানেক্ট করবে।</string>
+    <string name="copy_restarting_text">টিভি রিস্টার্ট হচ্ছে। Cathode নিজে থেকেই আবার কানেক্ট করবে।</string>
     <string name="copy_restart_late_title">টিভি এখনও ফিরে আসেনি</string>
     <string name="copy_restart_late_status">এখনও ফেরেনি</string>
     <string name="copy_restart_late_text">এক মিনিট হয়ে গেছে। কিছু টিভি চালু হতে বেশি সময় নেয়; “আবার চেষ্টা করুন” চাপলে আরও এক মিনিট অপেক্ষা করা হবে।</string>
@@ -383,7 +383,7 @@
     <string name="copy_not_on_tv_fire">%1$s এই টিভিতে নেই। টিভির Appstore থেকে এটি ইনস্টল করুন।</string>
     <string name="copy_player_no_video">টিভিতে কোনো ভিডিও প্লেয়ার নেই</string>
     <string name="copy_player_no_audio">টিভিতে কোনো অডিও প্লেয়ার নেই</string>
-    <string name="copy_player_nothing_text">টিভির কোনো কিছুই %1$s খুলতে পারে না। %2$s রিমোট দিয়ে এটি চালাতে পারে, এবং ইনস্টল হয়ে গেলে Tellyscope ফাইলটি এতে খুলবে।</string>
+    <string name="copy_player_nothing_text">টিভির কোনো কিছুই %1$s খুলতে পারে না। %2$s রিমোট দিয়ে এটি চালাতে পারে, এবং ইনস্টল হয়ে গেলে Cathode ফাইলটি এতে খুলবে।</string>
     <string name="copy_player_about">VideoLAN · ফ্রি ও ওপেন সোর্স</string>
     <string name="copy_player_install_title">টিভিতে %1$s ইনস্টল করুন</string>
     <string name="copy_player_store_open">টিভির Play Store-এ %1$s-এর পেজ খোলা আছে। রিমোট দিয়ে এটি ইনস্টল করুন।</string>
@@ -402,7 +402,7 @@
         <item quantity="one">%1$d টি অ্যাপ আনইনস্টল করা হয়েছে, তাই এর বোতাম রিমোট থেকে সরে গেছে।</item>
         <item quantity="other">%1$d টি অ্যাপ আনইনস্টল করা হয়েছে, তাই সেগুলোর বোতাম রিমোট থেকে সরে গেছে।</item>
     </plurals>
-    <string name="copy_restarting_soon">টিভি ফিরে এলে Tellyscope নিজে থেকেই আবার কানেক্ট করবে, সাধারণত কয়েক মিনিটের মধ্যে।</string>
+    <string name="copy_restarting_soon">টিভি ফিরে এলে Cathode নিজে থেকেই আবার কানেক্ট করবে, সাধারণত কয়েক মিনিটের মধ্যে।</string>
     <string name="copy_restarting_long">সময় লাগছে। কিছু টিভি রিস্টার্ট হলে নেটওয়ার্ক ডিবাগিং বন্ধ করে দেয়। এটি ফিরে না এলে টিভির ডেভেলপার অপশনে আবার চালু করুন।</string>
 
     <string name="copy_tweaks">টিভি টুইক</string>
@@ -411,7 +411,7 @@
     <string name="copy_dns_state_off">বন্ধ। টিভির প্রতিটি অ্যাপে বিজ্ঞাপন ও ট্র্যাকার ব্লক করতে চালু করুন।</string>
     <string name="copy_dns_too_old">Android 9 বা নতুন ভার্সন দরকার। এই টিভি এর চেয়ে পুরোনো।</string>
     <string name="copy_dns_dialog">পুরো টিভিতে বিজ্ঞাপন ব্লক করবেন?</string>
-    <string name="copy_dns_text">টিভি প্রতিটি ঠিকানা এই বিজ্ঞাপন-ব্লকিং ডিএনএস প্রোভাইডারের মাধ্যমে খুঁজবে। AdGuard ফ্রি এবং এর জন্য কোনো অ্যাকাউন্ট লাগে না। এরপর Tellyscope যাচাই করে টিভি এখনও ঠিকানা খুঁজতে পারছে কি না, না পারলে আগের অবস্থায় ফিরিয়ে দেয়। পূর্বাবস্থায় ফেরানোর অপশন ইতিহাসে আছে।</string>
+    <string name="copy_dns_text">টিভি প্রতিটি ঠিকানা এই বিজ্ঞাপন-ব্লকিং ডিএনএস প্রোভাইডারের মাধ্যমে খুঁজবে। AdGuard ফ্রি এবং এর জন্য কোনো অ্যাকাউন্ট লাগে না। এরপর Cathode যাচাই করে টিভি এখনও ঠিকানা খুঁজতে পারছে কি না, না পারলে আগের অবস্থায় ফিরিয়ে দেয়। পূর্বাবস্থায় ফেরানোর অপশন ইতিহাসে আছে।</string>
     <string name="copy_dns_field">ডিএনএস প্রোভাইডার</string>
     <string name="copy_dns_bad">dns.adguard-dns.com-এর মতো একটি হোস্টনেম দিন। এখানে IP ঠিকানা কাজ করবে না।</string>
     <string name="copy_dns_confirm">চালু করুন</string>
@@ -443,14 +443,14 @@
     <string name="copy_press_ok">টিভিতে OK চাপুন</string>
 
     <string name="copy_warning_title">অন্য একটি কম্পিউটার এই টিভিতে কানেক্টেড আছে</string>
-    <string name="copy_warning_text">Tellyscope যা পারে এটিও সব পারে: অ্যাপ ইনস্টল করা বা সরানো, ফাইল পড়া এবং স্ক্রিন নিয়ন্ত্রণ করা।</string>
+    <string name="copy_warning_text">Cathode যা পারে এটিও সব পারে: অ্যাপ ইনস্টল করা বা সরানো, ফাইল পড়া এবং স্ক্রিন নিয়ন্ত্রণ করা।</string>
     <string name="copy_its_mine">এটি আমার</string>
     <string name="copy_remove_access">অন্য সব অ্যাক্সেস সরান…</string>
     <string name="copy_connected_now">এখন কানেক্টেড</string>
     <string name="copy_who_has_access">কার অ্যাক্সেস আছে</string>
     <string name="copy_history">ইতিহাস</string>
     <string name="copy_advanced_monitor">অ্যাডভান্সড মনিটর</string>
-    <string name="copy_share">Tellyscope শেয়ার করুন</string>
+    <string name="copy_share">Cathode শেয়ার করুন</string>
 
     <string name="copy_reset_tv">টিভিকে কেনার সময়ের অবস্থায় ফেরান</string>
     <string name="copy_reset_keeps">অ্যাপের ডেটা ও সাইন-ইন থেকে যায়</string>
@@ -605,8 +605,8 @@
         <item quantity="other">%2$d টি পরিবর্তনের মধ্যে %1$d টি আগের অবস্থায় ফেরানো হয়েছে</item>
     </plurals>
     <plurals name="copy_restored_left">
-        <item quantity="one">এই %1$d টি এখনও Tellyscope যেভাবে রেখেছিল সেভাবেই আছে:</item>
-        <item quantity="other">এই %1$d টি এখনও Tellyscope যেভাবে রেখেছিল সেভাবেই আছে:</item>
+        <item quantity="one">এই %1$d টি এখনও Cathode যেভাবে রেখেছিল সেভাবেই আছে:</item>
+        <item quantity="other">এই %1$d টি এখনও Cathode যেভাবে রেখেছিল সেভাবেই আছে:</item>
     </plurals>
     <string name="copy_restored_hint">ইতিহাসে প্রতিটির সারি থেকে পূর্বাবস্থায় ফেরান, অথবা পরে আবার পুনরুদ্ধার করুন।</string>
     <plurals name="copy_and_more">
@@ -614,10 +614,10 @@
         <item quantity="other">এবং আরও %1$d টি</item>
     </plurals>
     <plurals name="copy_put_back_title">
-        <item quantity="one">Tellyscope-এর করা %1$d টি পরিবর্তন এখনও রয়ে গেছে</item>
-        <item quantity="other">Tellyscope-এর করা %1$d টি পরিবর্তন এখনও রয়ে গেছে</item>
+        <item quantity="one">Cathode-এর করা %1$d টি পরিবর্তন এখনও রয়ে গেছে</item>
+        <item quantity="other">Cathode-এর করা %1$d টি পরিবর্তন এখনও রয়ে গেছে</item>
     </plurals>
-    <string name="copy_put_back_text">সব পুনরুদ্ধার করলে এই টিভি Tellyscope-এর প্রথম পরিবর্তনের আগের অবস্থায় ফিরে যাবে:</string>
+    <string name="copy_put_back_text">সব পুনরুদ্ধার করলে এই টিভি Cathode-এর প্রথম পরিবর্তনের আগের অবস্থায় ফিরে যাবে:</string>
     <plurals name="copy_restore_on">
         <item quantity="one">%1$d টি অ্যাপ আবার চালু করবে</item>
         <item quantity="other">%1$d টি অ্যাপ আবার চালু করবে</item>
@@ -660,14 +660,14 @@
     <string name="copy_waiting_text">এর জন্য টিভিতে এখন একটি Allow প্রম্পট দেখানো হচ্ছে। সেখানে Allow বেছে না নেওয়া পর্যন্ত এটি কিছুই করতে পারবে না। আপনার নয়? Deny বেছে নিন।</string>
     <string name="copy_answer">উত্তর দিন</string>
     <string name="copy_new_chip">নতুন</string>
-    <string name="copy_new_key_text">Tellyscope নজর না রাখার সময় টিভিতে অনুমতি দেওয়া হয়েছে। আপনার নয়? অন্য সব অ্যাক্সেস সরান।</string>
+    <string name="copy_new_key_text">Cathode নজর না রাখার সময় টিভিতে অনুমতি দেওয়া হয়েছে। আপনার নয়? অন্য সব অ্যাক্সেস সরান।</string>
     <string name="copy_allowed_computers">অনুমোদিত কম্পিউটার</string>
     <string name="copy_unnamed_computer">নামহীন কম্পিউটার</string>
     <string name="copy_cant_check_connected">এই টিভি জানায় না কে কানেক্টেড আছে।</string>
     <string name="copy_cant_check_allowed">এই টিভি তার অনুমোদিত কম্পিউটারের তালিকা দেখায় না।</string>
     <string name="copy_nobody_allowed">কোনো কম্পিউটার অনুমোদিত নেই। পরেরটি কানেক্ট করলে টিভিতে তাকে অনুমতি দিতে হবে।</string>
     <string name="copy_access_foot_link">কোন অনুমোদিত কম্পিউটার কোন কানেকশনের পেছনে আছে, টিভি তা জানায় না। কোনো ঠিকানা চিনতে না পারলে অন্য সব অ্যাক্সেস সরান।</string>
-    <string name="copy_access_foot_all">Android আলাদাভাবে একটি কম্পিউটার সরাতে পারে না: এতে সব কম্পিউটার সাফ হয়ে যায়, তারপর আপনি Tellyscope-কে আবার অনুমতি দেবেন।</string>
+    <string name="copy_access_foot_all">Android আলাদাভাবে একটি কম্পিউটার সরাতে পারে না: এতে সব কম্পিউটার সাফ হয়ে যায়, তারপর আপনি Cathode-কে আবার অনুমতি দেবেন।</string>
     <string name="copy_never_seen">কখনও দেখা যায়নি</string>
     <string name="copy_last_seen_just_now">শেষ দেখা গেছে এইমাত্র</string>
     <string name="copy_last_seen_today">শেষ দেখা গেছে আজ, %1$s</string>
@@ -681,7 +681,7 @@
     <string name="copy_remove_title">অন্য সব অ্যাক্সেস সরান</string>
     <string name="copy_confirm_title">অন্য সব অ্যাক্সেস সরাবেন?</string>
     <string name="copy_confirm_text">এই টিভি যত কম্পিউটারকে অনুমতি দিয়েছে, সবাই অ্যাক্সেস হারাবে, আপনার নিজের কম্পিউটারও: সেগুলোকে আবার অনুমতি দিতে হবে।</string>
-    <string name="copy_confirm_remote">Tellyscope সঙ্গে সঙ্গে আবার কানেক্ট করবে। টিভির রিমোট হাতের কাছে রাখুন: টিভি আপনাকে এই ফোনকে অনুমতি দিতে বলবে।</string>
+    <string name="copy_confirm_remote">Cathode সঙ্গে সঙ্গে আবার কানেক্ট করবে। টিভির রিমোট হাতের কাছে রাখুন: টিভি আপনাকে এই ফোনকে অনুমতি দিতে বলবে।</string>
     <string name="copy_confirm_button">অ্যাক্সেস সরান</string>
     <string name="copy_cancel">বাতিল করুন</string>
     <string name="copy_revoking">অ্যাক্সেস সরানো হচ্ছে…</string>
@@ -697,25 +697,25 @@
     <string name="copy_ask_again">টিভিকে আবার জিজ্ঞেস করুন</string>
     <string name="copy_checking">টিভি যাচাই করা হচ্ছে…</string>
     <string name="copy_done_title">শুধু এই ফোনের অ্যাক্সেস আছে</string>
-    <string name="copy_done_text">Tellyscope টিভিটি আবার যাচাই করেছে: এই ফোনই একমাত্র অনুমোদিত কম্পিউটার, আর অন্য কিছু কানেক্টেড নেই।</string>
+    <string name="copy_done_text">Cathode টিভিটি আবার যাচাই করেছে: এই ফোনই একমাত্র অনুমোদিত কম্পিউটার, আর অন্য কিছু কানেক্টেড নেই।</string>
     <string name="copy_trust_warning">শুধু বিশ্বস্ত কম্পিউটার ও অ্যাপকে অনুমতি দিন। আপনি যাকে অনুমতি দেবেন, সে অ্যাপ ইনস্টল করতে, ফাইল পড়তে এবং টিভি নিয়ন্ত্রণ করতে পারবে।</string>
     <string name="copy_back_to">%1$s-এ ফিরে যান</string>
     <string name="copy_still_title">আরেকটি কম্পিউটার এখনও কানেক্টেড</string>
-    <string name="copy_still_text">Tellyscope এখনও %2$s-এ %1$s দেখছে। হয়তো এটি সঙ্গে সঙ্গে আবার কানেক্ট হয়েছে। এটি বন্ধ করুন বা নেটওয়ার্ক থেকে বিচ্ছিন্ন করুন, তারপর আবার চেষ্টা করুন।</string>
-    <string name="copy_still_open_text">Tellyscope এখনও %2$s-এ %1$s দেখছে। এর অ্যাক্সেস চলে গেছে, কিন্তু কানেকশন শেষ না হওয়া পর্যন্ত টিভি সেটি খোলা রাখে। শেষ করতে টিভি রিস্টার্ট করুন।</string>
+    <string name="copy_still_text">Cathode এখনও %2$s-এ %1$s দেখছে। হয়তো এটি সঙ্গে সঙ্গে আবার কানেক্ট হয়েছে। এটি বন্ধ করুন বা নেটওয়ার্ক থেকে বিচ্ছিন্ন করুন, তারপর আবার চেষ্টা করুন।</string>
+    <string name="copy_still_open_text">Cathode এখনও %2$s-এ %1$s দেখছে। এর অ্যাক্সেস চলে গেছে, কিন্তু কানেকশন শেষ না হওয়া পর্যন্ত টিভি সেটি খোলা রাখে। শেষ করতে টিভি রিস্টার্ট করুন।</string>
     <string name="copy_check_again">আবার যাচাই করুন</string>
     <string name="copy_restart_tv">টিভি রিস্টার্ট করুন</string>
     <string name="copy_restarting_to_check">টিভি রিস্টার্ট হচ্ছে…</string>
     <string name="copy_connection_from">%1$s থেকে একটি কানেকশন</string>
     <string name="copy_unconfirmed_title">টিভিতে প্রত্যাহার করা হয়েছে</string>
-    <string name="copy_unconfirmed_text">Tellyscope এই টিভির তালিকা যাচাই করতে পারে না। নিশ্চিত হতে ডেভেলপার অপশনে দেখুন।</string>
+    <string name="copy_unconfirmed_text">Cathode এই টিভির তালিকা যাচাই করতে পারে না। নিশ্চিত হতে ডেভেলপার অপশনে দেখুন।</string>
     <string name="copy_done">হয়ে গেছে</string>
-    <string name="copy_manual_intro">এই টিভি Tellyscope-এর অনুরোধ নেয়নি, তাই টিভিতে দুটি ধাপ করতে হবে। এরপর শুধু এই ফোনই এতে ADB ব্যবহার করতে পারবে; আপনার নিজের কম্পিউটারগুলোকে আবার অনুমতি দিতে হবে।</string>
+    <string name="copy_manual_intro">এই টিভি Cathode-এর অনুরোধ নেয়নি, তাই টিভিতে দুটি ধাপ করতে হবে। এরপর শুধু এই ফোনই এতে ADB ব্যবহার করতে পারবে; আপনার নিজের কম্পিউটারগুলোকে আবার অনুমতি দিতে হবে।</string>
     <string name="copy_manual_step_1">টিভিতে ডেভেলপার অপশন খুলুন</string>
-    <string name="copy_manual_step_1_text">Tellyscope আপনার জন্য এটি খুলে দেবে। টিভিতে কিছু না হলে সেটিংস → ডিভাইসের পছন্দ → ডেভেলপার অপশনে যান।</string>
+    <string name="copy_manual_step_1_text">Cathode আপনার জন্য এটি খুলে দেবে। টিভিতে কিছু না হলে সেটিংস → ডিভাইসের পছন্দ → ডেভেলপার অপশনে যান।</string>
     <string name="copy_open_on_tv">টিভিতে খুলুন</string>
     <string name="copy_manual_step_2">“ইউএসবি ডিবাগিং অনুমতি প্রত্যাহার করুন” বেছে নিন</string>
-    <string name="copy_manual_step_2_text">তারপর এখানে ফিরে আসুন, Tellyscope টিভিকে আবার এই ফোনকে অনুমতি দিতে বলবে।</string>
+    <string name="copy_manual_step_2_text">তারপর এখানে ফিরে আসুন, Cathode টিভিকে আবার এই ফোনকে অনুমতি দিতে বলবে।</string>
     <string name="copy_manual_done">প্রত্যাহার করেছি</string>
     <string name="copy_dev_options_failed">টিভিতে ডেভেলপার অপশন খোলা যায়নি। সেটিংস → ডিভাইসের পছন্দ → ডেভেলপার অপশনে যান।</string>
 
@@ -762,7 +762,7 @@
     <string name="data_protected_tv_inputs_remote">আপনার রিমোট বা HDMI ইনপুট কাজ করা বন্ধ করে দিতে পারে</string>
     <string name="data_protected_setup_wizard">এটি ছাড়া রিস্টার্টের সময় টিভি আটকে যেতে পারে</string>
     <string name="data_protected_updates">টিভি এর মাধ্যমেই আপডেট পায়</string>
-    <string name="data_protected_unknown_home">এই টিভি জানায়নি কোন অ্যাপটি তার হোম স্ক্রিন, তাই Tellyscope কিছুই পরিবর্তন করবে না</string>
+    <string name="data_protected_unknown_home">এই টিভি জানায়নি কোন অ্যাপটি তার হোম স্ক্রিন, তাই Cathode কিছুই পরিবর্তন করবে না</string>
     <string name="data_protected_came_with_tv">এটি আগে থেকে ইনস্টল থাকা অ্যাপ, তাই শুধু বন্ধ করা যায়</string>
     <string name="data_protected_disabled_by_tv">টিভি নিজেই এটি বন্ধ করেছে, তাই এখান থেকে চালু করা যাবে না</string>
 
@@ -808,7 +808,7 @@
 
     <string name="data_lists_not_https">ঠিকানাটি অবশ্যই https:// দিয়ে শুরু হতে হবে</string>
     <string name="data_lists_unreachable">ওই ঠিকানায় পৌঁছানো যায়নি। ঠিকানাটি ও ফোনের ইন্টারনেট যাচাই করুন</string>
-    <string name="data_lists_not_a_list">এই সোর্সটি Tellyscope-এর তালিকা নয়</string>
+    <string name="data_lists_not_a_list">এই সোর্সটি Cathode-এর তালিকা নয়</string>
 
     <string name="data_app_names_system">Android সিস্টেম</string>
 
@@ -910,13 +910,13 @@
     <string name="lists_intro_ticked">এই অ্যাপগুলো বন্ধ করা হবে। যেগুলো ব্যবহার করেন সেগুলোর টিক তুলে দিন।</string>
     <string name="lists_intro_unticked">কিছুতেই টিক দেওয়া নেই: শুধু সেই অ্যাপগুলোতে টিক দিন যেগুলো আপনি নিশ্চিতভাবে ব্যবহার করেন না।</string>
     <string name="lists_intro_undo">কিছুই মুছে ফেলা হয় না, আর ইতিহাস থেকে প্রতিটি আবার চালু করা যায়।</string>
-    <string name="lists_custom_source">এই তালিকাটি %1$s থেকে এসেছে, tellyscope-devices থেকে নয়।</string>
+    <string name="lists_custom_source">এই তালিকাটি %1$s থেকে এসেছে, Cathode-devices থেকে নয়।</string>
     <string name="lists_all_needed">চালু থাকা প্রতিটি অ্যাপই টিভির দরকার।</string>
     <string name="lists_all_off">তালিকার কোনো অ্যাপ এখানে আর চালু নেই।</string>
     <string name="lists_optional">ঐচ্ছিক: ব্যবহার না করলে টিক দিন</string>
     <string name="lists_group_count">%2$d টির মধ্যে %1$d টি</string>
     <string name="lists_help_add_title">তালিকায় নেই? এই টিভি যোগ করতে সাহায্য করুন</string>
-    <string name="lists_help_add_text">এর মডেল ও আগে থেকে ইনস্টল থাকা অ্যাপগুলো cleanyourtv-তে পাঠান, যেখান থেকে Tellyscope-এর তালিকা আসে। আপনি আগে লেখাটি দেখতে পাবেন।</string>
+    <string name="lists_help_add_text">এর মডেল ও আগে থেকে ইনস্টল থাকা অ্যাপগুলো cleanyourtv-তে পাঠান, যেখান থেকে Cathode-এর তালিকা আসে। আপনি আগে লেখাটি দেখতে পাবেন।</string>
     <string name="lists_help_add_button">এই টিভি যোগ করতে সাহায্য করুন</string>
     <string name="lists_not_this_tv">এই টিভি নয়?</string>
     <plurals name="lists_disable_apps_confirm">
@@ -937,7 +937,7 @@
     </plurals>
     <string name="lists_not_suggested">প্রস্তাবিত নয় (%1$d)</string>
     <string name="lists_suggest_again">আবার প্রস্তাব করুন</string>
-    <string name="lists_about_title">Tellyscope সম্পর্কে</string>
+    <string name="lists_about_title">Cathode সম্পর্কে</string>
     <string name="lists_about_version">ভার্সন %1$s</string>
     <string name="lists_about_website">ওয়েবসাইট</string>
     <string name="lists_about_demo">YouTube-এ ডেমো দেখুন</string>
@@ -1050,11 +1050,11 @@
     <string name="report_title_new_tv">এই টিভি যোগ করতে সাহায্য করুন</string>
     <string name="report_title_problem">সমস্যা রিপোর্ট করুন</string>
     <string name="report_subtitle_new_tv">GitHub-এ cleanyourtv-এর “My TV” ফর্ম খোলে</string>
-    <string name="report_subtitle_problem">Tellyscope-এর GitHub-এ একটি ইস্যু খোলে</string>
+    <string name="report_subtitle_problem">Cathode-এর GitHub-এ একটি ইস্যু খোলে</string>
     <string name="report_close">বন্ধ করুন</string>
     <string name="report_note_own_account">আপনি নিজের GitHub অ্যাকাউন্ট থেকে এটি পোস্ট করবেন।</string>
     <string name="report_note_rest">লিংকে যা আঁটে না, তা পোস্ট করার পর কমেন্টে দিতে পারেন।</string>
-    <string name="report_note_nothing_sent">Tellyscope নিজে থেকে কিছুই পাঠায় না।</string>
+    <string name="report_note_nothing_sent">Cathode নিজে থেকে কিছুই পাঠায় না।</string>
     <string name="report_open_github">GitHub খুলুন</string>
     <string name="report_reading_tv">টিভির তথ্য পড়া হচ্ছে…</string>
     <string name="report_no_tv">কোনো টিভি কানেক্টেড নেই</string>
@@ -1076,7 +1076,7 @@
     <string name="report_add_rest_subtitle">%1$s-এ আপনার সর্বশেষ ইস্যুতে কমেন্ট হিসেবে</string>
     <string name="report_add_rest_note">%1$s-এ আপনার সর্বশেষ ইস্যু খোলে। সেটি সঠিক না হলে সেখানকার তালিকা থেকে আপনারটি বেছে নিন।</string>
     <string name="report_copy_and_open">কপি করে আপনার ইস্যু খুলুন</string>
-    <string name="report_add_rest_text">এটিই কমেন্ট। GitHub লিংক থেকে কমেন্ট পূরণ করতে পারে না, তাই Tellyscope এটি কপি করে আপনার ইস্যু খোলে: সেখানে কমেন্ট বক্সে ট্যাপ করে পেস্ট করুন।</string>
+    <string name="report_add_rest_text">এটিই কমেন্ট। GitHub লিংক থেকে কমেন্ট পূরণ করতে পারে না, তাই Cathode এটি কপি করে আপনার ইস্যু খোলে: সেখানে কমেন্ট বক্সে ট্যাপ করে পেস্ট করুন।</string>
     <string name="report_posted_title">পোস্ট করেছেন? বাকিটা কমেন্ট হিসেবে যোগ করুন</string>
     <plurals name="report_posted_apps_cut">
         <item quantity="one">%1$d টি অ্যাপ লিংকে আঁটেনি। এগুলো যোগ করলে cleanyourtv পুরো তালিকা লিখতে পারবে।</item>
@@ -1106,16 +1106,16 @@
     <string name="device_disable_title">%1$s বন্ধ করবেন?</string>
     <string name="device_cancel">বাতিল করুন</string>
     <string name="device_restore_title">সবকিছু পুনরুদ্ধার করবেন?</string>
-    <string name="device_restore_text">এই টিভি Tellyscope-এর প্রথম পরিবর্তনের আগের অবস্থায় ফিরে যাবে:</string>
+    <string name="device_restore_text">এই টিভি Cathode-এর প্রথম পরিবর্তনের আগের অবস্থায় ফিরে যাবে:</string>
     <string name="device_restore_button">পুনরুদ্ধার করুন</string>
     <string name="device_rename_title">এই টিভির নাম বদলান</string>
     <string name="device_rename_text">নামটি শুধু এই ফোনে দেখা যায়। টিভিতে কিছুই বদলায় না।</string>
     <string name="device_save">সেভ করুন</string>
     <string name="device_forget_title">%1$s ভুলে যাবেন?</string>
-    <string name="device_forget_text">Tellyscope এটির সাথে আর কানেক্ট করার চেষ্টা করবে না এবং এই ফোন থেকে এটি সরিয়ে দেবে। টিভিতে কিছুই বদলায় না। স্ক্যান করে আবার যোগ করতে পারবেন।</string>
+    <string name="device_forget_text">Cathode এটির সাথে আর কানেক্ট করার চেষ্টা করবে না এবং এই ফোন থেকে এটি সরিয়ে দেবে। টিভিতে কিছুই বদলায় না। স্ক্যান করে আবার যোগ করতে পারবেন।</string>
     <string name="device_forget">ভুলে যান</string>
     <string name="device_not_allowed_title">টিভি এই ফোনকে অনুমতি দেয়নি</string>
-    <string name="device_not_allowed_text">এর ডিবাগিং অ্যাক্সেস বন্ধ, রিসেট বা প্রত্যাখ্যান করা হয়েছে। টিভিতে যেন বারবার প্রম্পট না আসে, তাই Tellyscope অনুরোধ পাঠানো থামিয়েছে।</string>
+    <string name="device_not_allowed_text">এর ডিবাগিং অ্যাক্সেস বন্ধ, রিসেট বা প্রত্যাখ্যান করা হয়েছে। টিভিতে যেন বারবার প্রম্পট না আসে, তাই Cathode অনুরোধ পাঠানো থামিয়েছে।</string>
     <string name="device_connect_again">আবার কানেক্ট করুন</string>
     <string name="device_not_allowed_hint">তারপর টিভিতে \"অনুমতি দিন\" চাপুন, এবং \"এই কম্পিউটার থেকে সবসময় অনুমতি দিন\"-এ টিক দিন।</string>
     <string name="device_offline">অফলাইন</string>
@@ -1166,7 +1166,7 @@
     <string name="guide_done">হয়ে গেছে</string>
     <string name="guide_tip_same_wifi">ফোন ও টিভি একই Wi-Fi-তে রাখুন। গেস্ট নেটওয়ার্ক প্রায়ই ডিভাইসগুলোকে আলাদা রাখে।</string>
     <string name="guide_tip_debugging_off">ডিবাগিং নিজে থেকে বন্ধ হয়ে গেছে? কিছু টিভি রিস্টার্টের পর এটি রিসেট করে। আবার চালু করুন, এই স্ক্রিন টিভিটি আবার খুঁজে নেবে।</string>
-    <string name="guide_tip_vega">7 বার চাপার পরও Developer options নেই? নতুন Fire TV-তে Vega OS চলে, যা Android নয়, তাই Tellyscope সেগুলোতে পৌঁছাতে পারে না।</string>
+    <string name="guide_tip_vega">7 বার চাপার পরও Developer options নেই? নতুন Fire TV-তে Vega OS চলে, যা Android নয়, তাই Cathode সেগুলোতে পৌঁছাতে পারে না।</string>
     <string name="guide_tip_by_ip">তবুও কিছু নেই? টিভির নেটওয়ার্ক সেটিংস থেকে IP ঠিকানা দেখে টিভিটি যোগ করুন।</string>
     <string name="guide_help_title">আপনার টিভি খুঁজে পাচ্ছেন না?</string>
     <string name="guide_add_by_ip">IP ঠিকানা দিয়ে যোগ করুন</string>
@@ -1252,13 +1252,13 @@
     <string name="settings_title">সেটিংস</string>
     <string name="settings_back_to_tv">টিভির পেজে ফিরে যান</string>
     <string name="settings_check_updates">আপডেট আছে কি না দেখুন</string>
-    <string name="settings_check_updates_alpha">আলফা বিল্ডে প্রতি 5 মিনিটে GitHub-এ জেনে নেয় Tellyscope-এর নতুন ভার্সন এসেছে কি না। কিছুই ডাউনলোড হয় না।</string>
-    <string name="settings_check_updates_release">প্রতি 30 মিনিটে GitHub-এ জেনে নেয় Tellyscope-এর নতুন ভার্সন এসেছে কি না। কিছুই ডাউনলোড হয় না।</string>
+    <string name="settings_check_updates_alpha">আলফা বিল্ডে প্রতি 5 মিনিটে GitHub-এ জেনে নেয় Cathode-এর নতুন ভার্সন এসেছে কি না। কিছুই ডাউনলোড হয় না।</string>
+    <string name="settings_check_updates_release">প্রতি 30 মিনিটে GitHub-এ জেনে নেয় Cathode-এর নতুন ভার্সন এসেছে কি না। কিছুই ডাউনলোড হয় না।</string>
     <string name="settings_key_haptics">বোতাম চাপলে ভাইব্রেশন</string>
     <string name="settings_key_haptics_text">রিমোট-এর প্রতিটি বোতাম চাপলে একটি ছোট কম্পন।</string>
     <string name="settings_report">সমস্যা রিপোর্ট করুন</string>
-    <string name="settings_report_text">Tellyscope-এর GitHub-এ একটি ইস্যু খোলে। আগে আপনি লেখাটি দেখে নেবেন।</string>
-    <string name="settings_share_hint">কাউকে Tellyscope-এর Play Store লিংক পাঠান।</string>
+    <string name="settings_report_text">Cathode-এর GitHub-এ একটি ইস্যু খোলে। আগে আপনি লেখাটি দেখে নেবেন।</string>
+    <string name="settings_share_hint">কাউকে Cathode-এর Play Store লিংক পাঠান।</string>
     <string name="settings_whats_new">নতুন কী আছে</string>
     <string name="settings_whats_new_text">এই ভার্সন আর আগের ভার্সনগুলোতে কী পরিবর্তন হয়েছে।</string>
     <string name="whats_new_back">সেটিংস-এ ফিরে যান</string>
@@ -1266,20 +1266,20 @@
     <string name="whats_new_new">নতুন</string>
     <string name="whats_new_improved">উন্নত করা হয়েছে</string>
     <string name="whats_new_fixed">ঠিক করা হয়েছে</string>
-    <string name="whats_new_update_out">Tellyscope %1$s এসেছে</string>
+    <string name="whats_new_update_out">Cathode %1$s এসেছে</string>
     <string name="whats_new_you_have">আপনার কাছে আছে %1$s।</string>
     <string name="whats_new_update">আপডেট করুন</string>
     <string name="whats_new_not_installed">ইনস্টল করা নেই</string>
     <string name="whats_new_newer_failed">নতুন ভার্সনগুলো লোড করা যায়নি।</string>
     <string name="settings_advanced">ডিব্লোট তালিকা</string>
     <string name="settings_change">পরিবর্তন করুন</string>
-    <string name="settings_change_text">index.json থাকা HTTPS raw ফোল্ডারটি পেস্ট করুন, যেমন raw.githubusercontent.com/&lt;you&gt;/tellyscope-devices/main/</string>
+    <string name="settings_change_text">index.json থাকা HTTPS raw ফোল্ডারটি পেস্ট করুন, যেমন raw.githubusercontent.com/&lt;you&gt;/Cathode-devices/main/</string>
     <string name="settings_own_lists_guide">নিজের তালিকা কীভাবে ব্যবহার করবেন</string>
     <string name="settings_own_lists">নিজের ডিব্লোট তালিকা ব্যবহার করুন</string>
     <string name="settings_lists_from">তালিকার উৎস</string>
     <string name="settings_open_cleanyourtv">GitHub-এ cleanyourtv খুলুন</string>
     <string name="settings_source_title">তালিকাগুলো কোথা থেকে আসে</string>
-    <string name="settings_source_text">নিজের তালিকা ব্যবহার করতে tellyscope-devices ফর্ক করুন, এডিট করুন, তারপর index.json থাকা ফোল্ডারের ঠিকানা পেস্ট করুন, যেমন https://raw.githubusercontent.com/you/tellyscope-devices/main/। তালিকায় যা-ই থাকুক, সুরক্ষিত অ্যাপ সুরক্ষিতই থাকে।</string>
+    <string name="settings_source_text">নিজের তালিকা ব্যবহার করতে Cathode-devices ফর্ক করুন, এডিট করুন, তারপর index.json থাকা ফোল্ডারের ঠিকানা পেস্ট করুন, যেমন https://raw.githubusercontent.com/you/Cathode-devices/main/। তালিকায় যা-ই থাকুক, সুরক্ষিত অ্যাপ সুরক্ষিতই থাকে।</string>
     <string name="settings_checking">যাচাই করা হচ্ছে…</string>
     <string name="settings_use_lists">এই তালিকাগুলো ব্যবহার করুন</string>
     <string name="settings_reset">ডিফল্টে রিসেট করুন</string>
@@ -1306,7 +1306,7 @@
     <string name="connect_check_restart">কিছু টিভি রিস্টার্টের পর ডিবাগিং বন্ধ করে দেয়। এটি আবার চালু করুন।</string>
     <string name="connect_cant_reach">টিভির সাথে যোগাযোগ করা যাচ্ছে না</string>
     <string name="connect_off_wifi">এই ফোনটি Wi-Fi-তে নেই। টিভির মতো একই Wi-Fi-তে যুক্ত হয়ে আবার চেষ্টা করুন।</string>
-    <string name="connect_off_wifi_waiting">এই ফোনটি Wi-Fi-তে নেই। টিভির মতো একই Wi-Fi-তে যুক্ত হন। যুক্ত হওয়ামাত্র Tellyscope আবার এগিয়ে যাবে।</string>
+    <string name="connect_off_wifi_waiting">এই ফোনটি Wi-Fi-তে নেই। টিভির মতো একই Wi-Fi-তে যুক্ত হন। যুক্ত হওয়ামাত্র Cathode আবার এগিয়ে যাবে।</string>
     <string name="connect_waiting_wifi">Wi-Fi-এর জন্য অপেক্ষা করা হচ্ছে…</string>
     <string name="connect_tv_silent">এই ফোনটি Wi-Fi-তে আছে, কিন্তু টিভি সাড়া দেয়নি।</string>
     <string name="connect_check_on">টিভি কি চালু আছে? কিছু টিভি স্লিপ মোডে গেলে Wi-Fi থেকে বিচ্ছিন্ন হয়ে যায়।</string>
@@ -1365,7 +1365,7 @@
     <string name="scan_back">ফিরে যান</string>
     <string name="scan_title">আপনার টিভি যোগ করুন</string>
     <string name="scan_no_lan">আপনি Wi-Fi-তে নেই, তাই শুধু নিজেদের ঘোষণা করা টিভিগুলোই দেখা যাবে। আপনার টিভির Wi-Fi-তে যুক্ত হন।</string>
-    <string name="scan_vpn">একটি VPN চালু আছে, তাই Tellyscope আপনার Wi-Fi-তে খুঁজতে পারছে না। নিজেদের ঘোষণা করা টিভিগুলো তবুও দেখা যাবে। IP ঠিকানা দিয়ে টিভি যোগ করুন, অথবা আপনার VPN অ্যাপে লোকাল নেটওয়ার্ক অ্যাক্সেসের অনুমতি দিন।</string>
+    <string name="scan_vpn">একটি VPN চালু আছে, তাই Cathode আপনার Wi-Fi-তে খুঁজতে পারছে না। নিজেদের ঘোষণা করা টিভিগুলো তবুও দেখা যাবে। IP ঠিকানা দিয়ে টিভি যোগ করুন, অথবা আপনার VPN অ্যাপে লোকাল নেটওয়ার্ক অ্যাক্সেসের অনুমতি দিন।</string>
     <string name="scan_same_wifi">আপনার ফোন ও টিভি একই Wi-Fi-তে রাখুন।</string>
     <string name="scan_add_by_ip">IP ঠিকানা দিয়ে যোগ করুন</string>
     <string name="scan_cant_find">আপনার টিভি খুঁজে পাচ্ছেন না?</string>
@@ -1377,10 +1377,10 @@
     <string name="scan_continue">চালিয়ে যান</string>
     <string name="scan_looking_first">আপনার টিভি খোঁজা হচ্ছে…</string>
     <string name="scan_looking_more">আরও টিভি খোঁজা হচ্ছে…</string>
-    <string name="scan_none_yet">এখনও কোনো টিভি নেই। Tellyscope একটু পরে আবার খুঁজবে।</string>
+    <string name="scan_none_yet">এখনও কোনো টিভি নেই। Cathode একটু পরে আবার খুঁজবে।</string>
     <string name="scan_again">আবার স্ক্যান করুন</string>
     <string name="scan_off_wifi_title">এই ফোনটি Wi-Fi-তে নেই</string>
-    <string name="scan_off_wifi_text">আপনার টিভির মতো একই Wi-Fi-তে যুক্ত হন। যুক্ত হওয়ামাত্র Tellyscope আবার টিভিটি খুঁজবে।</string>
+    <string name="scan_off_wifi_text">আপনার টিভির মতো একই Wi-Fi-তে যুক্ত হন। যুক্ত হওয়ামাত্র Cathode আবার টিভিটি খুঁজবে।</string>
     <string name="scan_open_wifi">Wi-Fi সেটিংস খুলুন</string>
     <string name="scan_ip_hint">টিভিতে Settings → Network → আপনার Wi-Fi-এ এটি পাবেন।</string>
     <string name="scan_subnet">আপনার Wi-Fi: %1$s</string>
@@ -1429,12 +1429,12 @@
     <string name="logged_out_cause">•  %1$s</string>
 
     <string name="permission_title">আপনার Wi-Fi-তে টিভি খুঁজুন</string>
-    <string name="permission_local_network_text">কোনো অ্যাপ আপনার Wi-Fi-এর অন্য ডিভাইসের সাথে যোগাযোগের আগে Android অনুমতি চায়। Tellyscope শুধু আপনার বেছে নেওয়া টিভিগুলোতেই কানেক্ট করে।</string>
-    <string name="permission_denied">এটি ছাড়া Tellyscope কোনো টিভি দেখতে পায় না। সেটিংস-এ গিয়ে অনুমতি → আশেপাশের ডিভাইস খুলুন এবং \"অনুমতি দিন\" বেছে নিন।</string>
+    <string name="permission_local_network_text">কোনো অ্যাপ আপনার Wi-Fi-এর অন্য ডিভাইসের সাথে যোগাযোগের আগে Android অনুমতি চায়। Cathode শুধু আপনার বেছে নেওয়া টিভিগুলোতেই কানেক্ট করে।</string>
+    <string name="permission_denied">এটি ছাড়া Cathode কোনো টিভি দেখতে পায় না। সেটিংস-এ গিয়ে অনুমতি → আশেপাশের ডিভাইস খুলুন এবং \"অনুমতি দিন\" বেছে নিন।</string>
     <string name="permission_open_settings">সেটিংস খুলুন</string>
     <string name="permission_ask_again">আবার জিজ্ঞেস করুন</string>
 
-    <string name="update_title">🎉 Tellyscope %1$s এসেছে</string>
+    <string name="update_title">🎉 Cathode %1$s এসেছে</string>
     <string name="update_no_notes">কোনো রিলিজ নোট নেই।</string>
     <string name="update_more_notes">…এবং GitHub-এ আরও</string>
     <string name="update_download">APK ডাউনলোড করুন</string>
@@ -1442,10 +1442,10 @@
     <string name="update_cancel">বাতিল করুন</string>
 
     <string name="welcome_skip">এড়িয়ে যান</string>
-    <string name="welcome_title">Tellyscope-এ স্বাগতম</string>
+    <string name="welcome_title">Cathode-এ স্বাগতম</string>
     <string name="welcome_text">আপনার Android TV-তে কী চলছে দেখুন, আর যেসব অ্যাপ দরকার নেই সেগুলো বন্ধ করুন। সবকিছু আপনার ফোন থেকে, Wi-Fi-এর মাধ্যমে।</string>
     <string name="welcome_step_1">আপনার টিভিতে ডিবাগিং চালু করুন। পরের স্ক্রিনে আপনার ব্র্যান্ডের জন্য উপায়টি দেখানো হবে।</string>
-    <string name="welcome_step_2">Tellyscope আপনার Wi-Fi-তে টিভিটি খুঁজে নেয়।</string>
+    <string name="welcome_step_2">Cathode আপনার Wi-Fi-তে টিভিটি খুঁজে নেয়।</string>
     <string name="welcome_step_3">টিভিতে দেখানো কোডটি টাইপ করুন, অথবা জিজ্ঞেস করলে \"অনুমতি দিন\" বেছে নিন।</string>
     <string name="mirror_channel">মিররিং</string>
     <string name="mirror_note">%1$s-এ মিররিং হচ্ছে</string>

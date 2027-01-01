@@ -78,7 +78,7 @@ internal const val CLEANYOURTV = "https://github.com/Gathin23/cleanyourtv"
 internal val OWN_LISTS_GUIDE = RELEASES.removeSuffix("/releases") + "/blob/main/CONTRIBUTING.md#using-your-own-lists"
 
 /** The Play Store listing, shared from both builds: it is the one link that installs in a tap. */
-internal const val PLAY_LISTING = "https://play.google.com/store/apps/details?id=app.tellyscope"
+internal const val PLAY_LISTING = "https://github.com/nandakumarjobs9090-png/Cathode/releases/latest"
 
 /** What Share Tellyscope sends: what it does, then the Play Store listing. */
 internal val SHARE_TEXT = UiText(R.string.settings_share_text, PLAY_LISTING)

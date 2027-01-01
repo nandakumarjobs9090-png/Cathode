@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- copy -->
 
@@ -35,7 +35,7 @@
 
     <string name="copy_keep_warning">A lista desta TV diz para manter.</string>
 
-    <string name="copy_list_source_default">Listas do tellyscope-devices, feitas a partir do cleanyourtv</string>
+    <string name="copy_list_source_default">Listas do Cathode-devices, feitas a partir do cleanyourtv</string>
     <!-- %1$s is where a custom list comes from, like a GitHub repo -->
     <string name="copy_list_source_custom">Listas de %1$s</string>
 
@@ -54,7 +54,7 @@
     <string name="copy_make_home_title">Definir %1$s como tela inicial?</string>
 
     <!-- explainReplace paragraphs; %1$s the new launcher, %2$s the TV's built-in one -->
-    <string name="copy_explain_replace_opens">Início abre %1$s. Para a TV não voltar sozinha, o Tellyscope desativa %2$s, o launcher que já vem na TV.</string>
+    <string name="copy_explain_replace_opens">Início abre %1$s. Para a TV não voltar sozinha, o Cathode desativa %2$s, o launcher que já vem na TV.</string>
     <string name="copy_explain_replace_only">É o único launcher que ele desativa. Os que você adicionou continuam ativos, então você pode alternar quando quiser.</string>
     <string name="copy_explain_replace_undo">Desfazer no Histórico ativa %1$s de novo.</string>
     <!-- %1$s is the Google TV launcher being turned off -->
@@ -62,8 +62,8 @@
     <string name="copy_next_service">Agora você escolhe se ativa o serviço de acessibilidade dele.</string>
 
     <!-- explainLeave; %1$s the launcher Home switches to, the other arg the current one -->
-    <string name="copy_explain_leave_turns_on">O Tellyscope ativa %1$s de novo e faz ele abrir quando você aperta Início.</string>
-    <string name="copy_explain_leave_makes">O Tellyscope faz %1$s abrir quando você aperta Início.</string>
+    <string name="copy_explain_leave_turns_on">O Cathode ativa %1$s de novo e faz ele abrir quando você aperta Início.</string>
+    <string name="copy_explain_leave_makes">O Cathode faz %1$s abrir quando você aperta Início.</string>
     <string name="copy_explain_leave_service">Também desativa o serviço de acessibilidade de %1$s, que senão tomaria o Início de volta.</string>
     <string name="copy_explain_leave_stays">%1$s continua instalado e ativo, então você pode defini-lo como Início quando quiser.</string>
     <string name="copy_explain_leave_undo">Desfazer no Histórico define %1$s como Início de novo.</string>
@@ -92,13 +92,13 @@
     <string name="copy_better_home">Tenha uma tela inicial melhor</string>
     <!-- %1$s is the current launcher's name, or copy_the_tvs_home_screen -->
     <string name="copy_better_home_text">Troque %1$s por um launcher sem anúncios. Grátis na Play Store; volte quando quiser.</string>
-    <!-- Fire OS: there's no Play Store and Tellyscope installs it. %1$s as in copy_better_home_text -->
+    <!-- Fire OS: there's no Play Store and Cathode installs it. %1$s as in copy_better_home_text -->
     <string name="copy_better_home_text_fire">Troque %1$s por um launcher sem anúncios; volte quando quiser.</string>
     <string name="copy_the_tvs_home_screen">a tela inicial da TV</string>
     <string name="copy_choose_one">Escolha um</string>
     <string name="copy_install_one">Instalar</string>
     <string name="copy_choose_home">Escolha uma tela inicial</string>
-    <string name="copy_choose_home_text">Cada um substitui a tela inicial da TV. O Tellyscope abre a página na Play Store da TV; você instala com o controle.</string>
+    <string name="copy_choose_home_text">Cada um substitui a tela inicial da TV. O Cathode abre a página na Play Store da TV; você instala com o controle.</string>
     <string name="copy_can_download">Alguns também podem ser baixados direto.</string>
     <string name="copy_no_launcher_list">Não foi possível carregar a lista de telas iniciais. Verifique a internet do celular e tente de novo.</string>
     <string name="copy_recommended">Escolha do editor</string>
@@ -112,16 +112,16 @@
     <string name="copy_no_service">Código aberto · sem serviço de acessibilidade</string>
     <!-- %1$s is copy_on_this_tv -->
     <string name="copy_other_launcher">Prefere outro launcher? Instale pela Play Store na sua TV e volte aqui. Ele aparece em %1$s.</string>
-    <string name="copy_not_affiliated">O Tellyscope não tem vínculo com esses launchers nem com seus desenvolvedores.</string>
+    <string name="copy_not_affiliated">O Cathode não tem vínculo com esses launchers nem com seus desenvolvedores.</string>
     <string name="copy_get_from_store">Pegar na Play Store</string>
     <string name="copy_store_recommended">Recomendado pela Play Store: ele se atualiza sozinho</string>
     <string name="copy_download_directly">Baixar direto</string>
     <string name="copy_install_home">Instalar uma tela inicial</string>
     <string name="copy_install_it">Instalar na sua TV</string>
-    <string name="copy_install_it_text">A Play Store está aberta na TV, na página de %1$s. Use o controle para selecionar Instalar. O Tellyscope segue sozinho quando estiver instalado.</string>
+    <string name="copy_install_it_text">A Play Store está aberta na TV, na página de %1$s. Use o controle para selecionar Instalar. O Cathode segue sozinho quando estiver instalado.</string>
     <string name="copy_store_on">Play Store em %1$s</string>
     <string name="copy_waiting_install">Aguardando a instalação…</string>
-    <string name="copy_downloads_take">O download pode levar um minuto. O Tellyscope não vê o download, só quando termina.</string>
+    <string name="copy_downloads_take">O download pode levar um minuto. O Cathode não vê o download, só quando termina.</string>
     <string name="copy_open_store_again">Abrir a Play Store de novo</string>
     <string name="copy_make_it_home">Definir como tela inicial?</string>
     <string name="copy_is_installed">%1$s está instalado.</string>
@@ -131,7 +131,7 @@
     <string name="copy_launcher_is_home">%1$s já é sua tela inicial.</string>
     <string name="copy_no_store">A Play Store não abriu</string>
     <!-- %1$s the TV's name, %2$s the launcher's -->
-    <string name="copy_no_store_text">%1$s não abriu a Play Store para o Tellyscope. Na TV, abra a Play Store você mesmo e busque por %2$s. O Tellyscope continua vigiando e segue quando estiver instalado.</string>
+    <string name="copy_no_store_text">%1$s não abriu a Play Store para o Cathode. Na TV, abra a Play Store você mesmo e busque por %2$s. O Cathode continua vigiando e segue quando estiver instalado.</string>
     <string name="copy_choose_another">Escolher outro</string>
     <string name="copy_not_installed">%1$s não está instalado</string>
     <string name="copy_wasnt_installed">%1$s não foi instalado</string>
@@ -139,18 +139,18 @@
     <!-- Installing a launcher's APK (Fire OS, or Download directly): from its developer's GitHub, installed over adb. %1$s the launcher's name -->
     <string name="copy_install_launcher">Instalar %1$s</string>
 
-    <string name="copy_fire_install_text">Uma tela inicial sem anúncios. O Tellyscope instala na TV para você; não há nada a fazer na TV.</string>
-    <string name="copy_fire_pick_text">Uma tela inicial sem anúncios. Baixe no navegador e depois escolha o arquivo aqui. O Tellyscope instala na TV.</string>
+    <string name="copy_fire_install_text">Uma tela inicial sem anúncios. O Cathode instala na TV para você; não há nada a fazer na TV.</string>
+    <string name="copy_fire_pick_text">Uma tela inicial sem anúncios. Baixe no navegador e depois escolha o arquivo aqui. O Cathode instala na TV.</string>
     <!-- %1$s the app's name -->
-    <string name="copy_downloads_from">O Tellyscope baixa %1$s da página de release do próprio desenvolvedor:</string>
+    <string name="copy_downloads_from">O Cathode baixa %1$s da página de release do próprio desenvolvedor:</string>
     <!-- %1$s the version, %2$s its size (copy_size_*) -->
     <string name="copy_release">Versão %1$s · %2$s</string>
     <string name="copy_where_from">De onde vem</string>
-    <string name="copy_signed_check">O Tellyscope confere se foi assinado pelo desenvolvedor do %1$s antes de instalar na TV. O Tellyscope não tem vínculo com o %1$s.</string>
+    <string name="copy_signed_check">O Cathode confere se foi assinado pelo desenvolvedor do %1$s antes de instalar na TV. O Cathode não tem vínculo com o %1$s.</string>
     <string name="copy_download_and_install">Baixar e instalar</string>
     <!-- Download directly, on a TV with the Play Store; %1$s the app's name -->
     <string name="copy_download_directly_title">Baixar %1$s direto?</string>
-    <string name="copy_direct_check">O Tellyscope confere se o app tem a assinatura do desenvolvedor. Ele não procura código malicioso, e o app não se atualiza sozinho.</string>
+    <string name="copy_direct_check">O Cathode confere se o app tem a assinatura do desenvolvedor. Ele não procura código malicioso, e o app não se atualiza sozinho.</string>
     <string name="copy_store_safer">Pegar na Play Store é mais seguro e mantém o app atualizado.</string>
     <string name="copy_download_anyway">Baixar assim mesmo</string>
     <string name="copy_store_instead">Pegue na Play Store da TV.</string>
@@ -174,10 +174,10 @@
     <!-- %1$s the TV's name -->
     <string name="copy_installing_on">Instalando em %1$s…</string>
     <string name="copy_wrong_apk">Esse download não é o %1$s</string>
-    <string name="copy_wrong_apk_text">O arquivo do GitHub não confere com o nome de pacote do %1$s nem com a assinatura do desenvolvedor, então o Tellyscope não instalou nada na TV.</string>
+    <string name="copy_wrong_apk_text">O arquivo do GitHub não confere com o nome de pacote do %1$s nem com a assinatura do desenvolvedor, então o Cathode não instalou nada na TV.</string>
     <string name="copy_wrong_apk_file">Esse arquivo não é o %1$s</string>
-    <string name="copy_wrong_apk_file_text">Ele não confere com o nome de pacote do %1$s nem com a assinatura do desenvolvedor, então o Tellyscope não instalou nada na TV.</string>
-    <string name="copy_cant_read_file">O Tellyscope não conseguiu ler esse arquivo. Escolha de novo ou baixe outra vez.</string>
+    <string name="copy_wrong_apk_file_text">Ele não confere com o nome de pacote do %1$s nem com a assinatura do desenvolvedor, então o Cathode não instalou nada na TV.</string>
+    <string name="copy_cant_read_file">O Cathode não conseguiu ler esse arquivo. Escolha de novo ou baixe outra vez.</string>
     <string name="copy_cant_install">Não foi possível instalar %1$s</string>
     <string name="copy_no_download">Não foi possível baixar o %1$s</string>
     <string name="copy_no_download_offline">O celular não alcança o GitHub. Verifique a internet e tente de novo.</string>
@@ -187,15 +187,15 @@
     <string name="copy_or_yourself">Ou baixe você mesmo</string>
     <string name="copy_yourself_page">Baixe o arquivo do app (.apk) na página de release, pelo navegador.</string>
     <!-- %1$s the release's file name, like Projectivy.apk -->
-    <string name="copy_yourself_pick_file">Volte e escolha %1$s. O Tellyscope confere se é o %2$s antes de instalar.</string>
-    <string name="copy_yourself_pick">Volte e escolha o arquivo. O Tellyscope confere se é o %1$s antes de instalar.</string>
+    <string name="copy_yourself_pick_file">Volte e escolha %1$s. O Cathode confere se é o %2$s antes de instalar.</string>
+    <string name="copy_yourself_pick">Volte e escolha o arquivo. O Cathode confere se é o %1$s antes de instalar.</string>
     <string name="copy_latest_release">Última versão</string>
     <string name="copy_pick_downloaded">Escolher o arquivo baixado</string>
     <string name="copy_pick_another">Escolher outro arquivo</string>
     <string name="copy_try_download_again">Tentar baixar de novo</string>
     <!-- The launcher list from data/ failed its signature or checksum check: shown, and ticked, before anything installs -->
     <string name="copy_unverified_title">Não foi possível verificar a lista de launchers</string>
-    <string name="copy_unverified_text">O Tellyscope não conseguiu confirmar que esta é a lista que ele publicou. Se a lista mudou nos últimos minutos, tente de novo mais tarde. Instale agora só se você confia na lista e em quem a assinou.</string>
+    <string name="copy_unverified_text">O Cathode não conseguiu confirmar que esta é a lista que ele publicou. Se a lista mudou nos últimos minutos, tente de novo mais tarde. Instale agora só se você confia na lista e em quem a assinou.</string>
     <string name="copy_unverified_list">Lista</string>
     <string name="copy_unverified_signer">Assinante (SHA-256)</string>
     <string name="copy_unverified_trust">Confio nesta lista e em quem a assinou</string>
@@ -253,11 +253,11 @@
 
     <string name="copy_uninstall_title">Desinstalar %1$s?</string>
     <!-- Uninstalling the launcher on Home: paragraphs; %1$s the launcher, the numbers are step numbers -->
-    <string name="copy_uninstall_home_intro">%1$s é sua tela inicial. Antes de removê-lo, o Tellyscope:</string>
+    <string name="copy_uninstall_home_intro">%1$s é sua tela inicial. Antes de removê-lo, o Cathode:</string>
     <string name="copy_uninstall_home_back">1. Define %1$s como tela inicial de novo, ativando se estiver desligado.</string>
     <string name="copy_uninstall_home_service">2. Desliga o serviço de acessibilidade de %1$s.</string>
     <string name="copy_uninstall_home_remove">%1$d. Desinstala ele e tudo o que está salvo. Não dá para desfazer.</string>
-    <string name="copy_uninstall_home_fails">Se um passo falhar, o Tellyscope para ali, diz qual foi e não desinstala.</string>
+    <string name="copy_uninstall_home_fails">Se um passo falhar, o Cathode para ali, diz qual foi e não desinstala.</string>
 
     <string name="copy_system">Sistema</string>
     <string name="copy_system_why">A TV precisa · não pode mudar</string>
@@ -273,7 +273,7 @@
     <string name="copy_reading_apps">Lendo os apps da TV…</string>
     <string name="copy_reading_apps_line">Isso leva alguns segundos.</string>
     <string name="copy_tv_offline">TV offline</string>
-    <string name="copy_off_wifi_line">Entre no mesmo Wi-Fi da TV. O Tellyscope reconecta assim que você entrar.</string>
+    <string name="copy_off_wifi_line">Entre no mesmo Wi-Fi da TV. O Cathode reconecta assim que você entrar.</string>
     <string name="copy_running_offline">Os apps em execução aparecem aqui quando a TV conectar.</string>
     <string name="copy_apps_offline">Os apps aparecem aqui quando a TV estiver conectada.</string>
 
@@ -298,10 +298,10 @@
     <string name="copy_unreachable">A TV não respondeu. Verifique se está ligada e no mesmo Wi-Fi deste celular, e tente de novo.</string>
     <string name="copy_pair_instead">A TV ainda não deixou este celular entrar. Pareie uma vez com o código da TV.</string>
     <string name="copy_logged_out">Você foi desconectado</string>
-    <string name="copy_logged_out_why">A TV removeu o acesso deste celular. O Tellyscope desconectou e parou de pedir, então nada aparece na TV até você conectar de novo.</string>
+    <string name="copy_logged_out_why">A TV removeu o acesso deste celular. O Cathode desconectou e parou de pedir, então nada aparece na TV até você conectar de novo.</string>
     <!-- Names of options in the TV's Developer options menu -->
     <string name="copy_logged_out_cause_revoke">“Revogar autorizações de depuração USB” foi escolhido na TV.</string>
-    <string name="copy_logged_out_cause_remove">“Remover todo outro acesso” foi usado em outro celular, ou em outra versão do Tellyscope neste celular.</string>
+    <string name="copy_logged_out_cause_remove">“Remover todo outro acesso” foi usado em outro celular, ou em outra versão do Cathode neste celular.</string>
     <string name="copy_logged_out_of">Desconectado de %1$s</string>
     <string name="copy_logged_out_just_now">Desconectado agora mesmo</string>
     <!-- %1$s is a time of day, like 23:00 -->
@@ -339,7 +339,7 @@
     <string name="copy_install_kind_downgrade_versions">Esta é mais antiga que a da TV (%1$s aqui, %2$s na TV). O Android costuma recusar, e os dados salvos do app podem não funcionar na versão antiga.</string>
     <string name="copy_install_kind_downgrade">Esta é mais antiga que a da TV. O Android costuma recusar, e os dados salvos do app podem não funcionar na versão antiga.</string>
     <string name="copy_allow_downgrade">Instalar a versão antiga assim mesmo</string>
-    <string name="copy_install_keep_open">Mantenha o Tellyscope aberto até terminar.</string>
+    <string name="copy_install_keep_open">Mantenha o Cathode aberto até terminar.</string>
     <string name="copy_installed_update">%1$s atualizado.</string>
     <string name="copy_installed_reinstall">%1$s reinstalado.</string>
     <string name="copy_installed_new">%1$s instalado.</string>
@@ -375,19 +375,19 @@
     <string name="copy_cancelled_send">Cancelado. Nada ficou na TV.</string>
     <string name="copy_cancelled_save">Cancelado. Nada foi salvo.</string>
     <string name="copy_cant_read">Não deu para ler esse arquivo no celular.</string>
-    <string name="copy_cant_undo">Esta versão do Tellyscope não consegue desfazer esse ajuste.</string>
+    <string name="copy_cant_undo">Esta versão do Cathode não consegue desfazer esse ajuste.</string>
     <string name="copy_files_lost">Não deu para ler esta pasta. Verifique se a TV continua conectada.</string>
 
     <!-- Remote -->
     <string name="copy_key_refused">A TV não aceitou essa tecla.</string>
     <string name="copy_type_refused">A TV não aceitou o texto. Selecione um campo de texto na TV e envie de novo.</string>
     <string name="copy_remote_lost">Perdi a TV. Verifique se ela continua ligada e conectada.</string>
-    <string name="copy_no_update_screen">Esta TV não tem tela de atualização que o Tellyscope abra. Procure nos Ajustes dela, em Sistema ou Sobre.</string>
+    <string name="copy_no_update_screen">Esta TV não tem tela de atualização que o Cathode abra. Procure nos Ajustes dela, em Sistema ou Sobre.</string>
     <string name="copy_updates_opened">Abri a tela de atualização na TV. Olhe a TV para procurar atualizações.</string>
     <string name="copy_store_opened">%1$s aberta na TV.</string>
     <string name="copy_store_cant_open">Não foi possível abrir %1$s na TV.</string>
     <string name="copy_fire_settings_opened">Configurações abertas na TV. Vá em Minha Fire TV (Dispositivo e software nas TVs), depois Sobre e depois Verificar atualizações.</string>
-    <string name="copy_no_fire_update_screen">O Tellyscope não consegue abrir as Configurações nesta TV. Na TV, vá em Configurações, depois Minha Fire TV (Dispositivo e software nas TVs), depois Sobre e depois Verificar atualizações.</string>
+    <string name="copy_no_fire_update_screen">O Cathode não consegue abrir as Configurações nesta TV. Na TV, vá em Configurações, depois Minha Fire TV (Dispositivo e software nas TVs), depois Sobre e depois Verificar atualizações.</string>
     <string name="copy_reboot_refused">A TV recusou reiniciar. Use o controle ou o botão de energia dela.</string>
     <string name="copy_reboot_ignored">A TV não reiniciou. Use o controle ou o botão de energia dela.</string>
     <!-- Lower case: shown after the TV's state -->
@@ -399,7 +399,7 @@
     <!-- Lower case: shown after copy_screen_off -->
     <string name="copy_screen_off_wake">aperte qualquer tecla</string>
     <string name="copy_screen_off_tip">Apaga a imagem da TV. O app continua conectado; qualquer tecla acorda.</string>
-    <string name="copy_screen_off_refused">Esta TV não consegue apagar a imagem pelo Tellyscope.</string>
+    <string name="copy_screen_off_refused">Esta TV não consegue apagar a imagem pelo Cathode.</string>
     <string name="copy_screen_on_refused">A imagem da TV não voltou. Tente de novo ou reinicie a TV.</string>
     <string name="copy_cant_type_empty">Digite algo primeiro.</string>
     <plurals name="copy_cant_type_too_long">
@@ -414,9 +414,9 @@
 
     <string name="copy_remote_restart">Reiniciar a TV</string>
     <string name="copy_reboot_title">Reiniciar a TV?</string>
-    <string name="copy_reboot_text">A TV desliga e liga de novo. O Tellyscope reconecta sozinho quando ela volta, normalmente em um minuto.</string>
+    <string name="copy_reboot_text">A TV desliga e liga de novo. O Cathode reconecta sozinho quando ela volta, normalmente em um minuto.</string>
     <string name="copy_restarting_title">Reiniciando…</string>
-    <string name="copy_restarting_text">A TV está reiniciando. O Tellyscope reconecta sozinho.</string>
+    <string name="copy_restarting_text">A TV está reiniciando. O Cathode reconecta sozinho.</string>
     <string name="copy_restart_late_title">A TV ainda não voltou</string>
     <string name="copy_restart_late_status">Ainda não voltou</string>
     <string name="copy_restart_late_text">Já passou um minuto. Algumas TVs demoram mais para iniciar; Tentar de novo espera mais um minuto.</string>
@@ -436,7 +436,7 @@
     <string name="copy_not_on_tv_fire">%1$s não está nesta TV. Instale pela Appstore na TV.</string>
     <string name="copy_player_no_video">Nenhum player de vídeo na TV</string>
     <string name="copy_player_no_audio">Nenhum player de áudio na TV</string>
-    <string name="copy_player_nothing_text">Nada na TV consegue abrir %1$s. O %2$s reproduz com o controle, e o Tellyscope abre o arquivo nele quando estiver instalado.</string>
+    <string name="copy_player_nothing_text">Nada na TV consegue abrir %1$s. O %2$s reproduz com o controle, e o Cathode abre o arquivo nele quando estiver instalado.</string>
     <string name="copy_player_about">VideoLAN · livre e de código aberto</string>
     <string name="copy_player_install_title">Instale o %1$s na TV</string>
     <string name="copy_player_store_open">A página do %1$s está aberta na Play Store da TV. Instale com o controle.</string>
@@ -455,7 +455,7 @@
         <item quantity="one">%1$d app foi desinstalado, então o botão saiu do Controle.</item>
         <item quantity="other">%1$d apps foram desinstalados, então os botões saíram do Controle.</item>
     </plurals>
-    <string name="copy_restarting_soon">O Tellyscope reconecta sozinho quando a TV volta, normalmente em alguns minutos.</string>
+    <string name="copy_restarting_soon">O Cathode reconecta sozinho quando a TV volta, normalmente em alguns minutos.</string>
     <string name="copy_restarting_long">Está demorando. Algumas TVs desligam a depuração de rede ao reiniciar. Se ela não voltar, ative de novo nas opções do desenvolvedor da TV.</string>
 
     <!-- TV tweaks -->
@@ -466,7 +466,7 @@
     <string name="copy_dns_state_off">Desativado. Ative para bloquear anúncios e rastreadores em todos os apps da TV.</string>
     <string name="copy_dns_too_old">Precisa do Android 9 ou mais novo. Esta TV é mais antiga.</string>
     <string name="copy_dns_dialog">Bloquear anúncios na TV toda?</string>
-    <string name="copy_dns_text">A TV vai resolver todos os endereços por este provedor de DNS que bloqueia anúncios. O AdGuard é grátis e não precisa de conta. Depois o Tellyscope confere se a TV ainda resolve endereços e volta atrás se não. Desfazer fica no Histórico.</string>
+    <string name="copy_dns_text">A TV vai resolver todos os endereços por este provedor de DNS que bloqueia anúncios. O AdGuard é grátis e não precisa de conta. Depois o Cathode confere se a TV ainda resolve endereços e volta atrás se não. Desfazer fica no Histórico.</string>
     <string name="copy_dns_field">Provedor de DNS</string>
     <string name="copy_dns_bad">Digite um nome como dns.adguard-dns.com. Um endereço IP não funciona aqui.</string>
     <string name="copy_dns_confirm">Ativar</string>
@@ -500,14 +500,14 @@
 
     <!-- Who has access -->
     <string name="copy_warning_title">Outro computador está conectado a esta TV</string>
-    <string name="copy_warning_text">Ele pode fazer tudo o que o Tellyscope faz: instalar ou remover apps, ler arquivos e controlar a tela.</string>
+    <string name="copy_warning_text">Ele pode fazer tudo o que o Cathode faz: instalar ou remover apps, ler arquivos e controlar a tela.</string>
     <string name="copy_its_mine">É meu</string>
     <string name="copy_remove_access">Remover todo outro acesso…</string>
     <string name="copy_connected_now">Conectado agora</string>
     <string name="copy_who_has_access">Quem tem acesso</string>
     <string name="copy_history">Histórico</string>
     <string name="copy_advanced_monitor">Monitor avançado</string>
-    <string name="copy_share">Compartilhar o Tellyscope</string>
+    <string name="copy_share">Compartilhar o Cathode</string>
 
     <!-- Reset TV -->
     <string name="copy_reset_tv">Restaurar a TV como ela veio</string>
@@ -674,8 +674,8 @@
     </plurals>
     <!-- The count is how many didn't go back; one line for each follows. -->
     <plurals name="copy_restored_left">
-        <item quantity="one">%1$d item ainda está como o Tellyscope deixou:</item>
-        <item quantity="other">Estas %1$d continuam como o Tellyscope deixou:</item>
+        <item quantity="one">%1$d item ainda está como o Cathode deixou:</item>
+        <item quantity="other">Estas %1$d continuam como o Cathode deixou:</item>
     </plurals>
     <string name="copy_restored_hint">Desfaça cada uma pela linha dela no Histórico ou restaure de novo mais tarde.</string>
     <!-- After the first few lines of a list; the count is the lines not shown. -->
@@ -684,10 +684,10 @@
         <item quantity="other">e mais %1$d</item>
     </plurals>
     <plurals name="copy_put_back_title">
-        <item quantity="one">%1$d mudança feita pelo Tellyscope continua valendo</item>
-        <item quantity="other">%1$d mudanças feitas pelo Tellyscope continuam valendo</item>
+        <item quantity="one">%1$d mudança feita pelo Cathode continua valendo</item>
+        <item quantity="other">%1$d mudanças feitas pelo Cathode continuam valendo</item>
     </plurals>
-    <string name="copy_put_back_text">Restaurar tudo deixa esta TV como estava antes da primeira mudança do Tellyscope:</string>
+    <string name="copy_put_back_text">Restaurar tudo deixa esta TV como estava antes da primeira mudança do Cathode:</string>
     <plurals name="copy_restore_on">
         <item quantity="one">Ativa %1$d app de novo</item>
         <item quantity="other">Ativa %1$d apps de novo</item>
@@ -733,14 +733,14 @@
     <string name="copy_waiting_text">Um aviso de permissão está na TV agora. Ele não pode fazer nada até você escolher Permitir ali. Não é seu? Escolha Negar.</string>
     <string name="copy_answer">Responder</string>
     <string name="copy_new_chip">Novo</string>
-    <string name="copy_new_key_text">Permitido na TV sem o Tellyscope ver. Não é seu? Remova todo outro acesso.</string>
+    <string name="copy_new_key_text">Permitido na TV sem o Cathode ver. Não é seu? Remova todo outro acesso.</string>
     <string name="copy_allowed_computers">Computadores permitidos</string>
     <string name="copy_unnamed_computer">Computador sem nome</string>
     <string name="copy_cant_check_connected">Esta TV não diz quem está conectado.</string>
     <string name="copy_cant_check_allowed">Esta TV não lista os computadores permitidos.</string>
     <string name="copy_nobody_allowed">Nenhum computador está permitido. O próximo a conectar precisa ser permitido na TV.</string>
     <string name="copy_access_foot_link">A TV não diz qual computador permitido está por trás de uma conexão. Se não reconhece um endereço, remova todo outro acesso.</string>
-    <string name="copy_access_foot_all">O Android não remove um computador sozinho: isso apaga todos, e depois você permite o Tellyscope de novo.</string>
+    <string name="copy_access_foot_all">O Android não remove um computador sozinho: isso apaga todos, e depois você permite o Cathode de novo.</string>
     <string name="copy_never_seen">Nunca visto</string>
     <string name="copy_last_seen_just_now">Visto agora mesmo</string>
     <!-- %1$s is a time of day, like 23:00 -->
@@ -756,7 +756,7 @@
     <string name="copy_remove_title">Remover todo outro acesso</string>
     <string name="copy_confirm_title">Remover todo outro acesso?</string>
     <string name="copy_confirm_text">Todo computador permitido nesta TV perde o acesso, inclusive os seus: eles vão precisar de permissão de novo.</string>
-    <string name="copy_confirm_remote">O Tellyscope reconecta na hora. Deixe o controle da TV à mão: a TV vai pedir para permitir este celular.</string>
+    <string name="copy_confirm_remote">O Cathode reconecta na hora. Deixe o controle da TV à mão: a TV vai pedir para permitir este celular.</string>
     <string name="copy_confirm_button">Remover acesso</string>
     <string name="copy_cancel">Cancelar</string>
     <string name="copy_revoking">Removendo acesso…</string>
@@ -773,28 +773,28 @@
     <string name="copy_ask_again">Pedir de novo à TV</string>
     <string name="copy_checking">Conferindo a TV…</string>
     <string name="copy_done_title">Só este celular tem acesso</string>
-    <string name="copy_done_text">O Tellyscope conferiu a TV de novo: este celular é o único computador permitido, e nada mais está conectado.</string>
+    <string name="copy_done_text">O Cathode conferiu a TV de novo: este celular é o único computador permitido, e nada mais está conectado.</string>
     <string name="copy_trust_warning">Permita só computadores e apps em que você confia. Tudo o que você permitir pode instalar apps, ler arquivos e controlar a TV.</string>
     <string name="copy_back_to">Voltar para %1$s</string>
     <string name="copy_still_title">Outro computador ainda está conectado</string>
     <!-- %1$s is copy_connection_from or a computer's name, %2$s the TV -->
-    <string name="copy_still_text">O Tellyscope ainda vê %1$s em %2$s. Ele pode ter conectado de novo na hora. Desligue ou tire da rede e tente de novo.</string>
-    <string name="copy_still_open_text">O Tellyscope ainda vê %1$s em %2$s. O acesso dele se foi, mas a TV mantém a conexão aberta até ela terminar. Reinicie a TV para encerrar.</string>
+    <string name="copy_still_text">O Cathode ainda vê %1$s em %2$s. Ele pode ter conectado de novo na hora. Desligue ou tire da rede e tente de novo.</string>
+    <string name="copy_still_open_text">O Cathode ainda vê %1$s em %2$s. O acesso dele se foi, mas a TV mantém a conexão aberta até ela terminar. Reinicie a TV para encerrar.</string>
     <string name="copy_check_again">Conferir de novo</string>
     <string name="copy_restart_tv">Reiniciar a TV</string>
     <string name="copy_restarting_to_check">Reiniciando a TV…</string>
     <!-- %1$s is an IP address -->
     <string name="copy_connection_from">uma conexão de %1$s</string>
     <string name="copy_unconfirmed_title">Revogado na TV</string>
-    <string name="copy_unconfirmed_text">O Tellyscope não consegue conferir a lista nesta TV. Olhe em Opções do desenvolvedor para confirmar.</string>
+    <string name="copy_unconfirmed_text">O Cathode não consegue conferir a lista nesta TV. Olhe em Opções do desenvolvedor para confirmar.</string>
     <string name="copy_done">Pronto</string>
-    <string name="copy_manual_intro">Esta TV não aceitou o pedido do Tellyscope, então são dois passos na TV. Depois, só este celular usa ADB nela; seus outros computadores vão precisar de permissão de novo.</string>
+    <string name="copy_manual_intro">Esta TV não aceitou o pedido do Cathode, então são dois passos na TV. Depois, só este celular usa ADB nela; seus outros computadores vão precisar de permissão de novo.</string>
     <string name="copy_manual_step_1">Abra Opções do desenvolvedor na TV</string>
     <!-- Menu path in Android TV's settings -->
-    <string name="copy_manual_step_1_text">O Tellyscope abre para você. Se nada acontecer na TV, vá em Configurações → Preferências do dispositivo → Opções do desenvolvedor.</string>
+    <string name="copy_manual_step_1_text">O Cathode abre para você. Se nada acontecer na TV, vá em Configurações → Preferências do dispositivo → Opções do desenvolvedor.</string>
     <string name="copy_open_on_tv">Abrir na TV</string>
     <string name="copy_manual_step_2">Escolha “Revogar autorizações de depuração USB”</string>
-    <string name="copy_manual_step_2_text">Depois volte aqui, e o Tellyscope pede à TV para permitir este celular de novo.</string>
+    <string name="copy_manual_step_2_text">Depois volte aqui, e o Cathode pede à TV para permitir este celular de novo.</string>
     <string name="copy_manual_done">Já revoguei</string>
     <string name="copy_dev_options_failed">Não deu para abrir Opções do desenvolvedor na TV. Vá em Configurações → Preferências do dispositivo → Opções do desenvolvedor.</string>
 
@@ -858,7 +858,7 @@
     <string name="data_protected_tv_inputs_remote">o controle ou as entradas HDMI podem parar de funcionar</string>
     <string name="data_protected_setup_wizard">sem isso, a TV pode travar ao reiniciar</string>
     <string name="data_protected_updates">a TV recebe atualizações por meio disso</string>
-    <string name="data_protected_unknown_home">esta TV não disse qual app é a tela inicial, então o Tellyscope não muda nada</string>
+    <string name="data_protected_unknown_home">esta TV não disse qual app é a tela inicial, então o Cathode não muda nada</string>
     <string name="data_protected_came_with_tv">veio com a TV, então só pode ser desativado</string>
     <string name="data_protected_disabled_by_tv">a TV desativou isso sozinha, então não dá para reativar daqui</string>
 
@@ -913,7 +913,7 @@
 
     <string name="data_lists_not_https">o endereço precisa começar com https://</string>
     <string name="data_lists_unreachable">não deu para alcançar esse endereço. Confira ele e a internet do celular</string>
-    <string name="data_lists_not_a_list">esta fonte não é uma lista do Tellyscope</string>
+    <string name="data_lists_not_a_list">esta fonte não é uma lista do Cathode</string>
 
     <!-- Listed in place of an app name for native daemons and system uids. -->
     <string name="data_app_names_system">Sistema Android</string>
@@ -1038,14 +1038,14 @@
     <string name="lists_intro_unticked">Nada marcado: marque só os apps que você sabe que não usa.</string>
     <string name="lists_intro_undo">Nada é apagado, e o Histórico reativa cada um.</string>
     <!-- %1$s is where the user's own list comes from, like a GitHub repository -->
-    <string name="lists_custom_source">Esta lista vem de %1$s, não do tellyscope-devices.</string>
+    <string name="lists_custom_source">Esta lista vem de %1$s, não do Cathode-devices.</string>
     <string name="lists_all_needed">Todo app que restou ativo é um que a TV precisa.</string>
     <string name="lists_all_off">Nada da lista continua ativo aqui.</string>
     <string name="lists_optional">opcional: marque se não usa</string>
     <!-- Ticked apps in a group: "3 of 5" -->
     <string name="lists_group_count">%1$d de %2$d</string>
     <string name="lists_help_add_title">Não está na lista? Ajude a adicionar esta TV</string>
-    <string name="lists_help_add_text">Envie o modelo e os apps de fábrica para o cleanyourtv, de onde vêm as listas do Tellyscope. Você vê o texto antes.</string>
+    <string name="lists_help_add_text">Envie o modelo e os apps de fábrica para o cleanyourtv, de onde vêm as listas do Cathode. Você vê o texto antes.</string>
     <string name="lists_help_add_button">Ajude a adicionar esta TV</string>
     <string name="lists_not_this_tv">Não é esta TV?</string>
     <plurals name="lists_disable_apps_confirm">
@@ -1066,7 +1066,7 @@
     </plurals>
     <string name="lists_not_suggested">Não sugeridos (%1$d)</string>
     <string name="lists_suggest_again">Sugerir de novo</string>
-    <string name="lists_about_title">Sobre o Tellyscope</string>
+    <string name="lists_about_title">Sobre o Cathode</string>
     <string name="lists_about_version">Versão %1$s</string>
     <string name="lists_about_website">Site</string>
     <string name="lists_about_demo">Ver a demonstração no YouTube</string>
@@ -1182,12 +1182,12 @@
     <string name="report_title_new_tv">Ajude a adicionar esta TV</string>
     <string name="report_title_problem">Relatar um problema</string>
     <string name="report_subtitle_new_tv">Abre o formulário “My TV” do cleanyourtv no GitHub</string>
-    <string name="report_subtitle_problem">Abre uma issue no GitHub do Tellyscope</string>
+    <string name="report_subtitle_problem">Abre uma issue no GitHub do Cathode</string>
     <string name="report_close">Fechar</string>
     <!-- Followed by report_note_rest or report_note_nothing_sent -->
     <string name="report_note_own_account">Você publica com a sua conta do GitHub.</string>
     <string name="report_note_rest">O que não couber no link pode ir num comentário depois de publicar.</string>
-    <string name="report_note_nothing_sent">O Tellyscope não envia nada sozinho.</string>
+    <string name="report_note_nothing_sent">O Cathode não envia nada sozinho.</string>
     <string name="report_open_github">Abrir o GitHub</string>
     <string name="report_reading_tv">Lendo a TV…</string>
     <string name="report_no_tv">Nenhuma TV conectada</string>
@@ -1206,12 +1206,12 @@
     <string name="report_pick_stage">Escolha até onde você chegou para ver o relatório.</string>
     <string name="report_pick_outcome">Escolha o que aconteceu para ver o relatório.</string>
     <string name="report_add_rest">Adicionar o resto</string>
-    <!-- %1$s is a GitHub repository name, like tellyscope -->
+    <!-- %1$s is a GitHub repository name, like Cathode -->
     <string name="report_add_rest_subtitle">Como comentário na sua issue mais recente em %1$s</string>
-    <!-- %1$s is a GitHub repository, like owner/tellyscope -->
+    <!-- %1$s is a GitHub repository, like owner/Cathode -->
     <string name="report_add_rest_note">Abre sua issue mais recente em %1$s. Se não for a certa, escolha a sua na lista de lá.</string>
     <string name="report_copy_and_open">Copiar e abrir sua issue</string>
-    <string name="report_add_rest_text">Este é o comentário. O GitHub não preenche comentário por link, então o Tellyscope copia e abre sua issue: toque na caixa de comentário e cole.</string>
+    <string name="report_add_rest_text">Este é o comentário. O GitHub não preenche comentário por link, então o Cathode copia e abre sua issue: toque na caixa de comentário e cole.</string>
     <string name="report_posted_title">Publicou? Adicione o resto como comentário</string>
     <plurals name="report_posted_apps_cut">
         <item quantity="one">%1$d apps não coube no link. Enviá-los ajuda o cleanyourtv a escrever a lista completa.</item>
@@ -1245,17 +1245,17 @@
     <string name="device_disable_title">Desativar %1$s?</string>
     <string name="device_cancel">Cancelar</string>
     <string name="device_restore_title">Restaurar tudo?</string>
-    <string name="device_restore_text">Esta TV volta a ficar como estava antes da primeira mudança do Tellyscope:</string>
+    <string name="device_restore_text">Esta TV volta a ficar como estava antes da primeira mudança do Cathode:</string>
     <string name="device_restore_button">Restaurar</string>
     <string name="device_rename_title">Renomear esta TV</string>
     <string name="device_rename_text">Só este celular vê o nome. Nada muda na TV.</string>
     <string name="device_save">Salvar</string>
     <!-- %1$s is the TV's name -->
     <string name="device_forget_title">Esquecer %1$s?</string>
-    <string name="device_forget_text">O Tellyscope para de reconectar e a remove deste celular. Nada muda na TV. Você pode adicioná-la de novo por uma busca.</string>
+    <string name="device_forget_text">O Cathode para de reconectar e a remove deste celular. Nada muda na TV. Você pode adicioná-la de novo por uma busca.</string>
     <string name="device_forget">Esquecer</string>
     <string name="device_not_allowed_title">A TV não permitiu este celular</string>
-    <string name="device_not_allowed_text">O acesso de depuração foi desligado, redefinido ou negado. O Tellyscope parou de pedir para a TV não encher de avisos.</string>
+    <string name="device_not_allowed_text">O acesso de depuração foi desligado, redefinido ou negado. O Cathode parou de pedir para a TV não encher de avisos.</string>
     <string name="device_connect_again">Conectar de novo</string>
     <!-- "Always allow from this computer" is the TV's own wording -->
     <string name="device_not_allowed_hint">Depois aperte Permitir na TV e marque \"Sempre permitir deste computador\".</string>
@@ -1314,7 +1314,7 @@
     <string name="guide_done">Pronto</string>
     <string name="guide_tip_same_wifi">Mantenha o celular e a TV no mesmo Wi-Fi. Redes de visitantes costumam separar os dispositivos.</string>
     <string name="guide_tip_debugging_off">A depuração desligou sozinha? Algumas TVs a desligam depois de reiniciar. Ative de novo e esta tela acha a TV.</string>
-    <string name="guide_tip_vega">Sem Opções do desenvolvedor após 7 toques? Fire TVs mais novos usam o Vega OS, que não é Android, e o Tellyscope não alcança eles.</string>
+    <string name="guide_tip_vega">Sem Opções do desenvolvedor após 7 toques? Fire TVs mais novos usam o Vega OS, que não é Android, e o Cathode não alcança eles.</string>
     <string name="guide_tip_by_ip">Ainda nada? Adicione a TV pelo endereço IP, das configurações de rede dela.</string>
     <string name="guide_help_title">Não acha sua TV?</string>
     <string name="guide_add_by_ip">Adicionar por IP</string>
@@ -1414,13 +1414,13 @@
     <string name="settings_title">Configurações</string>
     <string name="settings_back_to_tv">Voltar para a página da TV</string>
     <string name="settings_check_updates">Procurar atualizações</string>
-    <string name="settings_check_updates_alpha">A cada 5 minutos em versões alpha, pergunta ao GitHub se saiu um Tellyscope mais novo. Nada é baixado.</string>
-    <string name="settings_check_updates_release">A cada 30 minutos, pergunta ao GitHub se saiu um Tellyscope mais novo. Nada é baixado.</string>
+    <string name="settings_check_updates_alpha">A cada 5 minutos em versões alpha, pergunta ao GitHub se saiu um Cathode mais novo. Nada é baixado.</string>
+    <string name="settings_check_updates_release">A cada 30 minutos, pergunta ao GitHub se saiu um Cathode mais novo. Nada é baixado.</string>
     <string name="settings_key_haptics">Vibrar ao apertar tecla</string>
     <string name="settings_key_haptics_text">Um toque curto a cada tecla do Controle.</string>
     <string name="settings_report">Relatar um problema</string>
-    <string name="settings_report_text">Abre uma issue no GitHub do Tellyscope. Você vê o texto antes.</string>
-    <string name="settings_share_hint">Envie para alguém o link do Tellyscope na Play Store.</string>
+    <string name="settings_report_text">Abre uma issue no GitHub do Cathode. Você vê o texto antes.</string>
+    <string name="settings_share_hint">Envie para alguém o link do Cathode na Play Store.</string>
     <string name="settings_whats_new">Novidades</string>
     <string name="settings_whats_new_text">O que mudou nesta versão e nas anteriores.</string>
     <string name="whats_new_back">Voltar para Configurações</string>
@@ -1428,7 +1428,7 @@
     <string name="whats_new_new">Novo</string>
     <string name="whats_new_improved">Melhorado</string>
     <string name="whats_new_fixed">Corrigido</string>
-    <string name="whats_new_update_out">Saiu o Tellyscope %1$s</string>
+    <string name="whats_new_update_out">Saiu o Cathode %1$s</string>
     <string name="whats_new_you_have">Você tem a %1$s.</string>
     <string name="whats_new_update">Atualizar</string>
     <string name="whats_new_not_installed">Não instalada</string>
@@ -1436,14 +1436,14 @@
     <string name="settings_advanced">Listas de limpeza</string>
     <!-- Heading: how to change where the debloat lists come from -->
     <string name="settings_change">Mudar</string>
-    <string name="settings_change_text">Cole a pasta HTTPS bruta que contém o index.json, ex.: raw.githubusercontent.com/&lt;you&gt;/tellyscope-devices/main/</string>
+    <string name="settings_change_text">Cole a pasta HTTPS bruta que contém o index.json, ex.: raw.githubusercontent.com/&lt;you&gt;/Cathode-devices/main/</string>
     <string name="settings_own_lists_guide">Como usar suas próprias listas</string>
     <string name="settings_own_lists">Usar suas próprias listas de limpeza</string>
     <!-- Above the name of the source of the debloat lists -->
     <string name="settings_lists_from">Listas de</string>
     <string name="settings_open_cleanyourtv">Abrir o cleanyourtv no GitHub</string>
     <string name="settings_source_title">De onde vêm as listas</string>
-    <string name="settings_source_text">Para usar suas listas, faça um fork do tellyscope-devices, edite e cole o endereço da pasta que contém o index.json, como https://raw.githubusercontent.com/you/tellyscope-devices/main/. Apps protegidos continuam protegidos, diga o que disser a lista.</string>
+    <string name="settings_source_text">Para usar suas listas, faça um fork do Cathode-devices, edite e cole o endereço da pasta que contém o index.json, como https://raw.githubusercontent.com/you/Cathode-devices/main/. Apps protegidos continuam protegidos, diga o que disser a lista.</string>
     <string name="settings_checking">Verificando…</string>
     <string name="settings_use_lists">Usar estas listas</string>
     <string name="settings_reset">Voltar ao padrão</string>
@@ -1474,7 +1474,7 @@
     <string name="connect_check_restart">Algumas TVs desligam a depuração ao reiniciar. Ative de novo.</string>
     <string name="connect_cant_reach">Não alcanço a TV</string>
     <string name="connect_off_wifi">Este celular não está no Wi-Fi. Entre no mesmo Wi-Fi da TV e tente de novo.</string>
-    <string name="connect_off_wifi_waiting">Este celular não está no Wi-Fi. Entre no mesmo Wi-Fi da TV. O Tellyscope segue assim que você entrar.</string>
+    <string name="connect_off_wifi_waiting">Este celular não está no Wi-Fi. Entre no mesmo Wi-Fi da TV. O Cathode segue assim que você entrar.</string>
     <string name="connect_waiting_wifi">Aguardando o Wi-Fi…</string>
     <string name="connect_tv_silent">Este celular está no Wi-Fi, mas a TV não respondeu.</string>
     <string name="connect_check_on">A TV está ligada? Algumas saem do Wi-Fi ao dormir.</string>
@@ -1544,7 +1544,7 @@
     <string name="scan_back">Voltar</string>
     <string name="scan_title">Adicione sua TV</string>
     <string name="scan_no_lan">Você não está no Wi-Fi, então só aparecem TVs que se anunciam. Entre no Wi-Fi da sua TV.</string>
-    <string name="scan_vpn">Uma VPN está ligada, então o Tellyscope não consegue procurar no seu Wi-Fi. TVs que se anunciam ainda aparecem. Adicione sua TV pelo endereço IP ou permita o acesso à rede local no app da VPN.</string>
+    <string name="scan_vpn">Uma VPN está ligada, então o Cathode não consegue procurar no seu Wi-Fi. TVs que se anunciam ainda aparecem. Adicione sua TV pelo endereço IP ou permita o acesso à rede local no app da VPN.</string>
     <string name="scan_same_wifi">Mantenha o celular e a TV no mesmo Wi-Fi.</string>
     <string name="scan_add_by_ip">Adicionar por IP</string>
     <string name="scan_cant_find">Não acha sua TV?</string>
@@ -1557,10 +1557,10 @@
     <string name="scan_continue">Continuar</string>
     <string name="scan_looking_first">Procurando sua TV…</string>
     <string name="scan_looking_more">Procurando mais TVs…</string>
-    <string name="scan_none_yet">Nenhuma TV ainda. O Tellyscope busca de novo em instantes.</string>
+    <string name="scan_none_yet">Nenhuma TV ainda. O Cathode busca de novo em instantes.</string>
     <string name="scan_again">Buscar de novo</string>
     <string name="scan_off_wifi_title">Este celular não está no Wi-Fi</string>
-    <string name="scan_off_wifi_text">Entre no mesmo Wi-Fi da sua TV. O Tellyscope procura de novo assim que você entrar.</string>
+    <string name="scan_off_wifi_text">Entre no mesmo Wi-Fi da sua TV. O Cathode procura de novo assim que você entrar.</string>
     <string name="scan_open_wifi">Abrir ajustes do Wi-Fi</string>
     <string name="scan_ip_hint">Veja na TV em Configurações → Rede → seu Wi-Fi.</string>
     <!-- %1$s is the phone's address range, in CIDR form -->
@@ -1627,14 +1627,14 @@
 
     <!-- Nearby devices permission (also shown on the welcome screen) -->
     <string name="permission_title">Encontre TVs no seu Wi-Fi</string>
-    <string name="permission_local_network_text">O Android pergunta antes de um app falar com outros dispositivos no seu Wi-Fi. O Tellyscope só conecta às TVs que você escolher.</string>
-    <string name="permission_denied">Sem isso, o Tellyscope não vê nenhuma TV. Em Configurações, abra Permissões → Dispositivos por perto e escolha Permitir.</string>
+    <string name="permission_local_network_text">O Android pergunta antes de um app falar com outros dispositivos no seu Wi-Fi. O Cathode só conecta às TVs que você escolher.</string>
+    <string name="permission_denied">Sem isso, o Cathode não vê nenhuma TV. Em Configurações, abra Permissões → Dispositivos por perto e escolha Permitir.</string>
     <string name="permission_open_settings">Abrir Configurações</string>
     <string name="permission_ask_again">Pedir de novo</string>
 
     <!-- Update dialog -->
     <!-- The argument is the version, e.g. 0.3.0. -->
-    <string name="update_title">🎉 Saiu o Tellyscope %1$s</string>
+    <string name="update_title">🎉 Saiu o Cathode %1$s</string>
     <string name="update_no_notes">Sem notas da versão.</string>
     <!-- Last line when the release notes are cut short. -->
     <string name="update_more_notes">…e mais no GitHub</string>
@@ -1644,10 +1644,10 @@
 
     <!-- Welcome -->
     <string name="welcome_skip">Pular</string>
-    <string name="welcome_title">Boas-vindas ao Tellyscope</string>
+    <string name="welcome_title">Boas-vindas ao Cathode</string>
     <string name="welcome_text">Veja o que roda na sua Android TV e desative os apps que você não precisa. Tudo pelo celular, por Wi-Fi.</string>
     <string name="welcome_step_1">Ative a depuração na sua TV. A próxima tela mostra como, para a sua marca.</string>
-    <string name="welcome_step_2">O Tellyscope acha a TV no seu Wi-Fi.</string>
+    <string name="welcome_step_2">O Cathode acha a TV no seu Wi-Fi.</string>
     <string name="welcome_step_3">Digite o código que a TV mostra, ou escolha Permitir quando ela pedir.</string>
     <string name="mirror_channel">Espelhamento</string>
     <string name="mirror_note">Espelhando em %1$s</string>
