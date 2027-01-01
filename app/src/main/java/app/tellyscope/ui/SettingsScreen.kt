@@ -63,6 +63,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
+import app.tellyscope.data.CathodeThemeMode
 import app.tellyscope.data.RELEASES
 import app.tellyscope.data.sourceName
 import androidx.compose.ui.res.stringResource
@@ -113,13 +114,34 @@ fun SettingsScreen(
     sourceCheck: SourceCheck? = null,
     /** Cancel in the own-lists dialog, to stop a check still running. */
     onCancelSource: () -> Unit = {},
+    themeMode: CathodeThemeMode = CathodeThemeMode.DARK,
+    onThemeMode: (CathodeThemeMode) -> Unit = {},
 ) {
     var editing by rememberSaveable { mutableStateOf(false) }
     var advanced by rememberSaveable { mutableStateOf(false) }
+    var pickingTheme by rememberSaveable { mutableStateOf(false) }
     val browser = LocalUriHandler.current
     val context = LocalContext.current
     val open = { url: String -> runCatching { browser.openUri(url) }; Unit }
     if (editing) SourceDialog(listSource, sourceCheck, onSave = onListSource, onDone = { editing = false }, onDismiss = { editing = false; onCancelSource() })
+    if (pickingTheme) {
+        AlertDialog(
+            onDismissRequest = { pickingTheme = false },
+            title = { Text("Appearance") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    CathodeThemeMode.entries.forEach { mode ->
+                        ListItem(
+                            headlineContent = { Text(mode.label) },
+                            trailingContent = { if (mode == themeMode) Text("Selected", color = MaterialTheme.colorScheme.primary) },
+                            modifier = Modifier.clickable { onThemeMode(mode); pickingTheme = false },
+                        )
+                    }
+                }
+            },
+            confirmButton = { TextButton(onClick = { pickingTheme = false }) { Text("Close") } },
+        )
+    }
     Scaffold(
         snackbarHost = { SnackbarHost(snackbar) },
         topBar = {
@@ -138,6 +160,12 @@ fun SettingsScreen(
         ) {
             item {
                 AppCard {
+                    SettingsRow(
+                        "Appearance",
+                        themeMode.label,
+                        Modifier.clickable { pickingTheme = true },
+                    )
+                    HorizontalDivider(color = MaterialTheme.colorScheme.surface)
                     if (checkUpdates != null) SettingsRow(
                         stringResource(R.string.settings_check_updates),
                         stringResource(if (alphaBuild) R.string.settings_check_updates_alpha else R.string.settings_check_updates_release),

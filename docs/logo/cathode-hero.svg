@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5430" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FF5430" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E1E26" stroke-width="1"/>
+    </pattern>
+    <style>
+      .pulse {
+        transform-origin: 274px 180px;
+        animation: cathodePulse 2.1s ease-in-out infinite;
+      }
+      .halo {
+        transform-origin: 274px 180px;
+        animation: haloPulse 2.1s ease-in-out infinite;
+      }
+      .scanbar {
+        animation: scanMove 4.5s linear infinite;
+      }
+      .blink {
+        animation: blinkDot 1.6s ease-in-out infinite;
+      }
+      @keyframes cathodePulse {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.22); opacity: 0.85; }
+      }
+      @keyframes haloPulse {
+        0%, 100% { transform: scale(0.95); opacity: 0.45; }
+        50% { transform: scale(1.38); opacity: 0.9; }
+      }
+      @keyframes scanMove {
+        0% { transform: translateY(-100px); }
+        100% { transform: translateY(420px); }
+      }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <!-- Obsidian canvas -->
+  <rect width="1200" height="360" rx="24" fill="#0D0D10"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)" opacity="0.55"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#262630" stroke-width="2"/>
+
+  <!-- Subtle animated CRT scanline sweep -->
+  <rect class="scanbar" x="0" y="0" width="1200" height="90" fill="url(#scan)"/>
+
+  <!-- Soft orange glow halo behind CRT beam dot -->
+  <circle class="halo" cx="274" cy="180" r="110" fill="url(#glow)"/>
+
+  <!-- Cathode CRT logo mark -->
+  <g transform="translate(178, 86)">
+    <!-- Bunny-ear antennas -->
+    <path d="M108,58 L70,22 M108,58 L146,22" stroke="#F4F4F5" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <!-- Angled legs -->
+    <path d="M58,158 L46,182 M158,158 L170,182" stroke="#F4F4F5" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <!-- Chassis -->
+    <rect x="24" y="56" width="168" height="106" rx="30" fill="#F4F4F5"/>
+    <!-- Screen bezel -->
+    <rect x="44" y="74" width="106" height="70" rx="18" fill="#0D0D10"/>
+    <!-- Dials -->
+    <circle cx="170" cy="96" r="9" fill="#0D0D10"/>
+    <circle cx="170" cy="123" r="9" fill="#0D0D10"/>
+    <!-- Bold rounded C -->
+    <path d="M112,94.5 A21,21 0 1,0 112,123.5" stroke="#F4F4F5" stroke-width="10.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- Pulsing Signal Orange Cathode Dot -->
+  <circle class="pulse" cx="274" cy="180" r="10.5" fill="#FF5430"/>
+
+  <!-- Wordmark & hook -->
+  <text x="415" y="162" fill="#F4F4F6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-2.5">cathode</text>
+  <text x="418" y="212" fill="#B6B6C6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="500">Your TV shipped with ads, bloat, and dead buttons. Take it back.</text>
+
+  <!-- Live status pill -->
+  <rect x="418" y="236" width="320" height="36" rx="18" fill="#18181F" stroke="#2D2D38" stroke-width="1.5"/>
+  <circle class="blink" cx="440" cy="254" r="5" fill="#FF5430"/>
+  <text x="456" y="259" fill="#E5E5ED" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">v2.0.0 · NO ROOT · NO PC · ZERO ADS</text>
+
+  <!-- Accent corner indicator -->
+  <text x="1152" y="328" text-anchor="end" fill="#525262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">BUILT ON TELLYSCOPE · GPL-3.0</text>
+</svg>

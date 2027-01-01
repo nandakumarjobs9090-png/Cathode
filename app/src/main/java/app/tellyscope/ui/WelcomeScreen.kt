@@ -4,6 +4,7 @@ package app.tellyscope.ui
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -16,6 +17,7 @@ import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
@@ -26,16 +28,17 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import app.tellyscope.R
+import app.tellyscope.ui.theme.CathodePalette
 import app.tellyscope.ui.theme.SmallNumber
 
 /**
- * Shown once, before the first scan. Skip and Continue both move on: Skip only passes over
- * the reading. [askLocalNetwork] adds the line about the Android 17+ permission that follows.
+ * Cathode 2.0 onboarding screen featuring the obsidian CRT emblem, signal-orange badge,
+ * and a clean 3-step setup card deck.
  */
 @Composable
 fun WelcomeScreen(askLocalNetwork: Boolean, onContinue: () -> Unit, onSkip: () -> Unit) {
@@ -48,29 +51,68 @@ fun WelcomeScreen(askLocalNetwork: Boolean, onContinue: () -> Unit, onSkip: () -
         },
     ) { pad ->
         Column(
-            Modifier.fillMaxSize().padding(pad).verticalScroll(rememberScrollState()).padding(horizontal = PageMargin, vertical = 48.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp),
+            Modifier
+                .fillMaxSize()
+                .padding(pad)
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = PageMargin, vertical = 40.dp),
+            verticalArrangement = Arrangement.spacedBy(18.dp),
         ) {
-            // The launcher icon's own teal in both themes, like the home screen and the splash.
-            Box(
-                Modifier.size(72.dp).clip(MaterialTheme.shapes.extraLarge).background(colorResource(R.color.splash_icon_background)),
-                contentAlignment = Alignment.Center,
-            ) {
-                // The foreground keeps its art inside the adaptive-icon safe zone; oversize it so the art fills the tile.
-                Image(painterResource(R.drawable.ic_launcher_foreground), contentDescription = null, Modifier.requiredSize(108.dp))
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                Box(
+                    Modifier
+                        .size(72.dp)
+                        .clip(MaterialTheme.shapes.extraLarge)
+                        .background(CathodePalette.Obsidian)
+                        .border(1.dp, CathodePalette.Hairline, MaterialTheme.shapes.extraLarge),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Image(
+                        painterResource(R.drawable.ic_launcher_foreground),
+                        contentDescription = null,
+                        Modifier.requiredSize(104.dp),
+                    )
+                }
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Box(Modifier.size(8.dp).clip(CircleShape).background(CathodePalette.SignalOrange))
+                        Text(
+                            "CATHODE 2.0",
+                            style = MaterialTheme.typography.labelLarge.copy(fontFamily = FontFamily.Monospace),
+                            color = CathodePalette.SignalOrange,
+                        )
+                    }
+                    Text(
+                        "Take your TV back.",
+                        style = MaterialTheme.typography.headlineMedium,
+                    )
+                }
             }
-            Text(stringResource(R.string.welcome_title), style = MaterialTheme.typography.headlineMedium)
             Text(
-                stringResource(R.string.welcome_text),
+                "Debloat, cast, wake over LAN, switch HDMI inputs, tune overscan, lock down apps, and peek your TV screen — all from your phone. No root, no PC.",
                 style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            AppCard(Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    steps.forEachIndexed { i, step ->
-                        Row {
-                            Text("${i + 1}", Modifier.alignByBaseline(), style = SmallNumber, color = MaterialTheme.colorScheme.primary)
+            val deck = listOf(
+                Triple("01", "Enable ADB on your TV", "Settings → About → press Build 7 times, then enable Network or Wireless debugging."),
+                Triple("02", "Connect over Wi-Fi", "Cathode finds TVs automatically on your LAN — approve the prompt or enter the 6-digit code."),
+                Triple("03", "Tune, automate & lock", "Debloat safely with Undo, swap launchers, clone .cathode profiles, and run Routines."),
+            )
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                deck.forEach { (num, title, body) ->
+                    AppCard(Modifier.fillMaxWidth()) {
+                        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.Top) {
+                            Text(
+                                num,
+                                style = SmallNumber.copy(fontFamily = FontFamily.Monospace),
+                                color = CathodePalette.SignalOrange,
+                                modifier = Modifier.padding(top = 2.dp),
+                            )
                             Spacer(Modifier.width(12.dp))
-                            Text(stringResource(step), Modifier.alignByBaseline(), style = MaterialTheme.typography.bodyLarge)
+                            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                Text(title, style = MaterialTheme.typography.titleSmall)
+                                Text(body, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
                         }
                     }
                 }
@@ -85,9 +127,3 @@ fun WelcomeScreen(askLocalNetwork: Boolean, onContinue: () -> Unit, onSkip: () -
         }
     }
 }
-
-private val steps = listOf(
-    R.string.welcome_step_1,
-    R.string.welcome_step_2,
-    R.string.welcome_step_3,
-)

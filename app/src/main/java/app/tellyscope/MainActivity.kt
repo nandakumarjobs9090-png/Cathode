@@ -17,6 +17,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
@@ -54,6 +55,8 @@ import app.tellyscope.data.FoldBook
 import app.tellyscope.data.ProfilePlan
 import app.tellyscope.data.RemapBook
 import app.tellyscope.data.RoutineBook
+import app.tellyscope.data.CathodeThemeMode
+import app.tellyscope.data.ThemeBook
 import app.tellyscope.data.SeenBook
 import app.tellyscope.data.UiText
 import app.tellyscope.data.KeyHaptics
@@ -131,8 +134,17 @@ class MainActivity : ComponentActivity() {
         // Existing installs with a saved TV never see the welcome; the marker keeps it to once.
         val welcomed = File(filesDir, "welcomed")
         val showWelcome = scenario == null && !welcomed.exists() && File(filesDir, "devices.tsv").length() == 0L
+        val themeBook = ThemeBook(File(filesDir, "theme.properties"))
         setContent {
-            TellyscopeTheme {
+            var themeMode by remember { mutableStateOf(themeBook.get()) }
+            val sysDark = isSystemInDarkTheme()
+            val useDark = when (themeMode) {
+                CathodeThemeMode.DARK -> true
+                CathodeThemeMode.LIGHT -> false
+                CathodeThemeMode.SYSTEM, CathodeThemeMode.DYNAMIC -> sysDark
+            }
+            val useDynamic = themeMode == CathodeThemeMode.DYNAMIC
+            TellyscopeTheme(dark = useDark, dynamic = useDynamic) {
                 var welcome by rememberSaveable { mutableStateOf(showWelcome) }
                 if (welcome) {
                     val done = { welcomed.createNewFile(); welcome = false }
@@ -172,7 +184,16 @@ class MainActivity : ComponentActivity() {
                                 sharedUrlState.value = null
                             }
                         }
-                        CompositionLocalProvider(LocalNow provides now) { TellyscopeApp(vm) }
+                        CompositionLocalProvider(LocalNow provides now) {
+                            TellyscopeApp(
+                                vm,
+                                themeMode = themeMode,
+                                onThemeMode = {
+                                    themeMode = it
+                                    themeBook.set(it)
+                                },
+                            )
+                        }
                     }
                 }
             }
@@ -223,7 +244,11 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun TellyscopeApp(vm: TellyscopeViewModel) {
+fun TellyscopeApp(
+    vm: TellyscopeViewModel,
+    themeMode: CathodeThemeMode = CathodeThemeMode.DARK,
+    onThemeMode: (CathodeThemeMode) -> Unit = {},
+) {
     val state by vm.state.collectAsStateWithLifecycle()
     val browser = LocalUriHandler.current
     val context = LocalContext.current
@@ -438,6 +463,8 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
             snackbar = snackbar,
             sourceCheck = state.sourceCheck,
             onCancelSource = vm::cancelListSource,
+            themeMode = themeMode,
+            onThemeMode = onThemeMode,
         )
     } else if (state.device.launcher != null) {
         BackHandler { vm.closeLauncherFlow() }
@@ -633,6 +660,8 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
                     saveRemap = vm::saveRemap,
                     deleteRemap = vm::deleteRemap,
                     toggleRemap = vm::setRemapEnabled,
+                    remapApps = state.device.apps,
+                    remapRoutines = vm::routines,
                 ),
             )
         }

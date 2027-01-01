@@ -175,6 +175,7 @@ import app.tellyscope.adb.HidDevice
 import app.tellyscope.adb.PeekFrame
 import app.tellyscope.adb.RemapTrigger
 import app.tellyscope.data.ButtonRemap
+import app.tellyscope.data.Routine
 import app.tellyscope.adb.NowPlaying
 import app.tellyscope.adb.RemoteKey
 import app.tellyscope.data.RemotePad
@@ -283,6 +284,8 @@ data class RemoteActions(
     val saveRemap: (ButtonRemap) -> Unit = {},
     val deleteRemap: (String) -> Unit = {},
     val toggleRemap: (String, Boolean) -> Unit = { _, _ -> },
+    val remapApps: List<AppInfo> = emptyList(),
+    val remapRoutines: () -> List<Routine> = { emptyList() },
 )
 
 /** A held key repeats after this, then every [REPEAT_EVERY_MS], or slower if the TV is slower. */
@@ -462,6 +465,31 @@ fun RemoteScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         if (!talkBack) ModeButton(pad, pointer = uhid != false, onPick = actions.pad, tip = state.modeTip, onTipSeen = actions.modeTipSeen)
                         HeaderMenu(screenControl, screenOff, live, showTip = state.screenOffTip && (talkBack || !state.modeTip), actions, onRestart = { confirmReboot = true }, onButtons = { editing = true })
+                    }
+                }
+                // Cathode 2.0 dedicated HDMI 1–4 / TV input strip.
+                if (!typing) {
+                    Row(
+                        Modifier.fillMaxWidth().padding(top = 6.dp, bottom = 2.dp),
+                        horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        HdmiInput.entries.forEach { input ->
+                            Surface(
+                                onClick = { actions.switchInput(input) },
+                                enabled = live,
+                                shape = MaterialTheme.shapes.small,
+                                color = MaterialTheme.colorScheme.surfaceContainerHigh,
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                            ) {
+                                Text(
+                                    input.label,
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = if (live) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                        }
                     }
                 }
                 // Once the D-pad is full size, the height left over is shared out evenly above, between and
@@ -1231,6 +1259,8 @@ private fun HeaderMenu(screenControl: Boolean, off: Boolean, live: Boolean, show
             onDelete = actions.deleteRemap,
             onToggle = actions.toggleRemap,
             onDismiss = { showRemapper = false },
+            apps = actions.remapApps,
+            routines = actions.remapRoutines(),
         )
     }
 }

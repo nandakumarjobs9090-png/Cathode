@@ -1,0 +1,62 @@
+name: Build Cathode APK
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    name: Build & Publish Cathode-2.0.0.apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build Cathode APK (github debug)
+        run: ./gradlew :app:assembleGithubDebug --console=plain
+
+      - name: Prepare Cathode-2.0.0.apk
+        run: |
+          APK=$(find app/build/outputs/apk/github/debug -name "*.apk" | head -n 1)
+          echo "Found APK: $APK"
+          cp "$APK" Cathode-2.0.0.apk
+          ls -lh Cathode-2.0.0.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cathode-2.0.0-apk
+          path: Cathode-2.0.0.apk
+          retention-days: 30
+
+      - name: Publish GitHub Release v2.0.0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "$TAG" != v* ]]; then
+            TAG="v2.0.0"
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Cathode-2.0.0.apk --clobber
+          else
+            gh release create "$TAG" Cathode-2.0.0.apk \
+              --title "Cathode $TAG" \
+              --notes "One-click installable APK for Cathode 2.0 (built on Tellyscope, GPL-3.0). Built automatically via GitHub Actions."
+          fi

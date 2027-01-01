@@ -42,6 +42,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.PrimaryScrollableTabRow
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
@@ -209,7 +210,7 @@ fun AdvancedScreen(
             HardwareDialog(diagnostics) { showHardware = false }
         }
         if (showLogcat && diagnostics != null) {
-            LogcatDialog(diagnostics) { showLogcat = false }
+            LogcatDialog(diagnostics, ui.network?.sockets.orEmpty()) { showLogcat = false }
         }
     }
 }
@@ -298,18 +299,71 @@ private fun HardwareDialog(diagnostics: DiagnosticsActions, onDismiss: () -> Uni
 }
 
 @Composable
-private fun LogcatDialog(diagnostics: DiagnosticsActions, onDismiss: () -> Unit) {
+private fun LogcatDialog(
+    diagnostics: DiagnosticsActions,
+    sockets: List<Socket>,
+    onDismiss: () -> Unit,
+) {
     var log by remember { mutableStateOf<String?>(null) }
+    var query by remember { mutableStateOf("") }
+    var level by remember { mutableStateOf("ALL") }
+    var showAudit by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) { log = diagnostics.loadLogcat() }
+    val filtered = remember(log, query, level) {
+        val raw = log.orEmpty()
+        if (raw.isBlank()) emptyList()
+        else raw.lineSequence().filter { line ->
+            val levelOk = when (level) {
+                "W" -> line.contains(" W ") || line.contains(" W/") || line.contains(" E ") || line.contains(" E/")
+                "E" -> line.contains(" E ") || line.contains(" E/") || line.contains(" F/")
+                else -> true
+            }
+            val queryOk = query.isBlank() || line.contains(query, ignoreCase = true)
+            levelOk && queryOk
+        }.toList()
+    }
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("Recent Logcat (last 120 lines)") },
+        title = { Text(if (showAudit) "Outbound Connections Audit" else "Logcat & Telemetry") },
         text = {
-            Box(Modifier.heightIn(max = 320.dp)) {
-                Text(
-                    log?.ifBlank { "No logcat output returned." } ?: "Reading logcat…",
-                    style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
-                )
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    FilledTonalButton(onClick = { showAudit = false }) { Text("Logcat") }
+                    FilledTonalButton(onClick = { showAudit = true }) { Text("Connections (${sockets.size})") }
+                }
+                if (showAudit) {
+                    Box(Modifier.heightIn(max = 300.dp)) {
+                        if (sockets.isEmpty()) {
+                            Text("No active outbound connections reported.", style = MaterialTheme.typography.bodySmall)
+                        } else {
+                            Text(
+                                sockets.take(40).joinToString("\n") { "${it.app} → ${it.remote} (${it.state})" },
+                                style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
+                            )
+                        }
+                    }
+                } else {
+                    OutlinedTextField(
+                        value = query,
+                        onValueChange = { query = it },
+                        label = { Text("Filter tag / package") },
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        listOf("ALL" to "All", "W" to "Warn+", "E" to "Error").forEach { (key, label) ->
+                            FilledTonalButton(onClick = { level = key }) { Text(if (level == key) "● $label" else label) }
+                        }
+                    }
+                    Box(Modifier.heightIn(max = 260.dp)) {
+                        Text(
+                            if (log == null) "Reading logcat…"
+                            else if (filtered.isEmpty()) "No matching log lines."
+                            else filtered.joinToString("\n"),
+                            style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
+                        )
+                    }
+                }
             }
         },
         confirmButton = { TextButton(onClick = onDismiss) { Text("Close") } },

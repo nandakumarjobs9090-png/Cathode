@@ -52,8 +52,10 @@ import app.tellyscope.adb.PeekFrame
 import app.tellyscope.adb.RemapTrigger
 import app.tellyscope.adb.RemoteKey
 import app.tellyscope.adb.ReverseCast
+import app.tellyscope.data.AppInfo
 import app.tellyscope.data.ButtonRemap
 import app.tellyscope.data.RemapTarget
+import app.tellyscope.data.Routine
 import app.tellyscope.ui.theme.CathodePalette
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -168,12 +170,16 @@ internal fun ButtonRemapperDialog(
     onDelete: (String) -> Unit,
     onToggle: (String, Boolean) -> Unit,
     onDismiss: () -> Unit,
+    apps: List<AppInfo> = emptyList(),
+    routines: List<Routine> = emptyList(),
 ) {
     val scope = rememberCoroutineScope()
     var list by remember { mutableStateOf(rules()) }
     var listening by remember { mutableStateOf(false) }
     var captured by remember { mutableStateOf<RemapTrigger?>(null) }
     var captureStatus by remember { mutableStateOf<String?>(null) }
+    var pickApp by remember { mutableStateOf(false) }
+    var pickRoutine by remember { mutableStateOf(false) }
 
     fun refresh() {
         list = rules()
@@ -231,6 +237,26 @@ internal fun ButtonRemapperDialog(
                             onSave(ButtonRemap.fromTrigger(UUID.randomUUID().toString(), trig, RemapTarget.SwitchInput(HdmiInput.HDMI_1)))
                             captured = null; captureStatus = "Saved rule."; refresh()
                         }) { Text("HDMI 1") }
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        if (apps.isNotEmpty()) FilledTonalButton(onClick = { pickApp = !pickApp; pickRoutine = false }) { Text("Pick app") }
+                        if (routines.isNotEmpty()) FilledTonalButton(onClick = { pickRoutine = !pickRoutine; pickApp = false }) { Text("Pick routine") }
+                    }
+                    if (pickApp) {
+                        apps.filter { it.enabled && it.opens }.take(10).forEach { app ->
+                            TextButton(onClick = {
+                                onSave(ButtonRemap.fromTrigger(UUID.randomUUID().toString(), trig, RemapTarget.OpenApp(app.packageName)))
+                                captured = null; pickApp = false; captureStatus = "Mapped to ${app.label}."; refresh()
+                            }) { Text(app.label, maxLines = 1, overflow = TextOverflow.Ellipsis) }
+                        }
+                    }
+                    if (pickRoutine) {
+                        routines.forEach { routine ->
+                            TextButton(onClick = {
+                                onSave(ButtonRemap.fromTrigger(UUID.randomUUID().toString(), trig, RemapTarget.RunRoutine(routine.id, routine.name)))
+                                captured = null; pickRoutine = false; captureStatus = "Mapped to ${routine.name}."; refresh()
+                            }) { Text(routine.name) }
+                        }
                     }
                 }
                 if (list.isNotEmpty()) {

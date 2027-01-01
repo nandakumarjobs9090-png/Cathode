@@ -5,6 +5,11 @@ package app.tellyscope.ui
 import android.graphics.BitmapFactory
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -322,13 +327,23 @@ fun ForgetDialog(name: String, onForget: () -> Unit, onDismiss: () -> Unit) {
 
 @Composable
 internal fun StateDot(state: DeviceState) {
+    val pulsing = state == DeviceState.Waiting || state == DeviceState.Found || state == DeviceState.NeedsPairing
+    val alpha = if (pulsing) {
+        val inf = rememberInfiniteTransition(label = "cathode-pulse")
+        inf.animateFloat(
+            initialValue = 0.35f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(tween(650), RepeatMode.Reverse),
+            label = "cathode-pulse-alpha",
+        ).value
+    } else 1f
     val c = when (state) {
         DeviceState.Online -> MaterialTheme.colorScheme.primary
         DeviceState.Waiting, DeviceState.Found, DeviceState.NeedsPairing -> MaterialTheme.colorScheme.tertiary
         DeviceState.Offline -> MaterialTheme.colorScheme.outline
         DeviceState.NotAllowed -> MaterialTheme.colorScheme.error
     }
-    Box(Modifier.size(10.dp).clip(CircleShape).background(c))
+    Box(Modifier.size(10.dp).clip(CircleShape).background(c.copy(alpha = c.alpha * alpha)))
 }
 
 /** The TV refused (revoked access, a reset, or Deny); retrying stopped so the prompt doesn't nag. */
