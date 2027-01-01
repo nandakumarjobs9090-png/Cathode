@@ -29,7 +29,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
 
       - name: Build Cathode APK (github debug)
-        run: ./gradlew :app:assembleGithubDebug --console=plain
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleGithubDebug --console=plain
 
       - name: Prepare Cathode-2.0.0.apk
         run: |
